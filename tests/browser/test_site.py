@@ -211,6 +211,46 @@ def test_the_dashboard_shows_the_published_numbers_on_seven_pages(visit, longest
     assert longest(page) < CALM
 
 
+# The options of an open filter that a person can see and press. A script can scroll inside a box that hides its content, a person cannot.
+IN_SIGHT = """() => [...document.querySelectorAll('[role=option]')].filter((o) => {
+    const r = o.getBoundingClientRect(), hit = document.elementFromPoint(r.left + 30, r.top + r.height / 2);
+    return hit && o.contains(hit);
+}).map((o) => o.innerText.trim())"""
+REPORT_PAGES = json.loads((SITE / "report" / "data" / "audit.nusabi.json").read_text())["report"]["pages"]
+FILTERS = {p["name"]: [v["id"] for v in p["visuals"] if v["type"] == "slicer"] for p in REPORT_PAGES}
+
+
+@pytest.mark.parametrize("path, width, height", [("/report", 1210, 756), ("/report", 390, 844), ("/report/?edit", 1440, 900)], ids=["reading", "phone", "editor"])
+def test_every_filter_can_be_used_with_the_mouse_alone(visit, path, width, height):
+    """Every list has to open in full view, on top of what stands below it, and a press on an option has to change the filter."""
+    page = visit(path, width, height)
+    page.wait_for_selector("[data-visual-id]", timeout=90_000)
+    tried = 0
+    for name, filters in FILTERS.items():
+        if not filters:
+            continue
+        page.get_by_role("tab", name=name, exact=True).click()
+        for f in filters:
+            button = page.locator(f"[data-visual-id={f}] button[aria-haspopup=listbox]")
+            button.wait_for(timeout=90_000)
+            page.wait_for_function("f => document.querySelector(`[data-visual-id=${f}]`).dataset.status === 'ready'", arg=f, timeout=60_000)
+            button.evaluate("b => b.scrollIntoView({ block: 'center' })")
+            page.wait_for_timeout(400)
+            before, box = button.inner_text(), button.bounding_box()
+            page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+            page.wait_for_timeout(300)
+            there, seen = page.locator("[role=option]").count(), page.evaluate(IN_SIGHT)
+            assert len(seen) >= min(there, 5), f"{f}: {there} options, and a person can press {len(seen)}"
+            choice = page.locator("[role=option]").nth(1)
+            spot, text = choice.bounding_box(), choice.inner_text().strip()
+            page.mouse.click(spot["x"] + 40, spot["y"] + spot["height"] / 2)
+            page.wait_for_function("([f, t]) => document.querySelector(`[data-visual-id=${f}] button[aria-haspopup=listbox]`).innerText.includes(t)", arg=[f, text], timeout=30_000)
+            assert text not in before
+            page.keyboard.press("Escape")
+            tried += 1
+    assert tried == sum(len(f) for f in FILTERS.values()) == 5
+
+
 def test_another_test_changes_the_key_figures_and_the_sentences(visit):
     wrong = next(t for t in R["tests"] if t["id"] == "cost_times_discount")
     page = visit("/report")

@@ -173,6 +173,21 @@ index cd0f135..55d4ae1 100644
 +  'palette.periksa': 'Pemeriksaan',
 +  'palette.jalur': 'Jalur',
    'palette.cetak': 'Cetak',
+diff --git a/src/index.css b/src/index.css
+index 21726ce..7fc351f 100644
+--- a/src/index.css
++++ b/src/index.css
+@@ -158,2 +158,10 @@ body {
+ 
++/* Slicer dropdown: daftar pilihannya lebih tinggi daripada kotaknya. Selama daftar terbuka, kotak tidak memotongnya dan daftar berada di atas visual di bawahnya. */
++[data-testid='visual-slicer']:has([aria-haspopup='listbox'][aria-expanded='true']) {
++  overflow: visible;
++}
++.react-grid-item:has([aria-haspopup='listbox'][aria-expanded='true']) {
++  z-index: 40;
++}
++
+ /* Slider dua sisi */
 diff --git a/src/report/migrate.test.ts b/src/report/migrate.test.ts
 index 9271037..64727fe 100644
 --- a/src/report/migrate.test.ts
@@ -1116,7 +1131,7 @@ index 0000000..08cf52d
 +  );
 +}
 diff --git a/src/visuals/SlicerVisual.tsx b/src/visuals/SlicerVisual.tsx
-index 812f256..a2c8c5a 100644
+index 812f256..f62fc4e 100644
 --- a/src/visuals/SlicerVisual.tsx
 +++ b/src/visuals/SlicerVisual.tsx
 @@ -44,2 +44,3 @@ function ListSlicer({ visual, queries, results, env, dropdown }: VisualBodyProps
@@ -1128,6 +1143,11 @@ index 812f256..a2c8c5a 100644
 -    if (single) commit(selected.has(k) ? [] : [v]);
 +    if (single) commit(selected.has(k) && !required ? [] : [v]);
      else commit(selected.has(k) ? current.filter((x) => selectionKey([x]) !== k) : [...current, v]);
+@@ -80,3 +81,3 @@ function ListSlicer({ visual, queries, results, env, dropdown }: VisualBodyProps
+         aria-label={env.t('slicer.search')}
+-        className="input h-8 text-sm"
++        className="input h-8 shrink-0 text-sm"
+       />
 @@ -102,3 +103,3 @@ function ListSlicer({ visual, queries, results, env, dropdown }: VisualBodyProps
      <div ref={rootRef} className="relative flex h-full flex-col gap-1 p-2 text-sm">
 -      {selected.size > 0 && (
