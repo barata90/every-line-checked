@@ -15,7 +15,7 @@ from audit.paths import SITE
 
 NUMBERS = ["ai.summary", "ai.verdict", "audit.review", "audit.actions", "audit.evidence", "nusabi.report", "powerbi.build"]
 DOCUMENTS = ["reports.committee", "reports.workbook", "reports.briefing"]
-PAGES = ["home", "tests_page", "review_page", "ai_page", "your_file", "plan_page", "training", "evidence_page", "nusabi_page", "skills", "downloads"]
+PAGES = ["home", "tests_page", "review_page", "ai_page", "your_file", "plan_page", "training", "evidence_page", "nusabi_page", "skills", "downloads", "not_found"]
 
 
 def run(name):
