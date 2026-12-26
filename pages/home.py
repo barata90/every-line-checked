@@ -122,7 +122,7 @@ def main():
 <section><div class="wrap split late">
 <div class="head"><h2>From {i["lines"] / 1e6:.1f} million lines to 50 letters</h2><p>A test with too many false alarms is soon ignored. So most of the work went into the lines that are fine.</p><p class="quiet">The full text of the test is {code("sql/invoices/paid_twice.sql", "one readable SQL file")}.</p></div>
 <div>{ledger(r)}
-<p class="note" style="margin-top:20px">This is the main test. Four more are in use, and they leave their own questions: {others(r)}. A line can stand in more than one test, so these amounts must not be added up. <a href="/tests">All tests with their results</a></p></div>
+<p class="note" style="margin-top:20px">This is the main test. Four more are in use. Three of them leave their own questions: {others(r)}. The fourth looks for bills from the future, and the reviewer stopped all {n(next(t["found"] for t in r["tests"] if t["id"] == "future_date"))} of them. A line can stand in more than one test, so these amounts must not be added up. <a href="/tests">All tests with their results</a></p></div>
 </div>
 <div class="wrap split" style="margin-top:var(--space)">
 <div><h3>Switch the rules off and see what happens</h3><p style="margin:10px 0 20px">Five rules clear a repeated line without asking anybody. Each one was itself tested first.</p>{switches(r)}</div>
