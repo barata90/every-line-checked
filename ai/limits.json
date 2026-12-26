@@ -1,0 +1,31 @@
+{
+  "written": "2026-12-26",
+  "note": "Written before any of the three pilots was run on its test data. The document pilot had been tried on the 40 tuning reports only.",
+  "rank": {
+    "name": "Choose what to check first",
+    "limits": [
+      {"id": "money_found", "text": "Checking the 5% of lines with the highest score finds at least half of the money that the reviewer later refused", "at_least": 0.5},
+      {"id": "against_largest", "text": "It finds at least 1.5 times as many refused lines as checking the largest amounts first", "at_least": 1.5},
+      {"id": "worst_month", "text": "In its worst month it still finds at least 30% of the refused money", "at_least": 0.3},
+      {"id": "fair", "text": "No kind of customer gets more than 1.5 times the average rate of false alarms", "at_most": 1.5}
+    ]
+  },
+  "read": {
+    "name": "Read audit reports",
+    "limits": [
+      {"id": "findings", "text": "The number of findings is right in at least 95% of the reports", "at_least": 0.95},
+      {"id": "amounts", "text": "Both amounts are right in at least 95% of the reports", "at_least": 0.95},
+      {"id": "passed", "text": "Of the answers that pass the automatic checks, at least 99% are fully right", "at_least": 0.99},
+      {"id": "worst_programme", "text": "No programme with 20 reports or more is below 90% for the number of findings", "at_least": 0.9},
+      {"id": "repeat", "text": "Asked again with the examples in another order, at least 95% of the answers stay the same", "at_least": 0.95}
+    ]
+  },
+  "draft": {
+    "name": "Write the first draft of a question",
+    "limits": [
+      {"id": "numbers", "text": "At most 1% of the drafts hold a number that is not in the evidence", "at_most": 0.01},
+      {"id": "accuse", "text": "No draft calls the case fraud, theft, an error or a finding", "at_most": 0.0},
+      {"id": "complete", "text": "At least 95% of the drafts say what was seen, what the rule is and what is asked for", "at_least": 0.95}
+    ]
+  }
+}
