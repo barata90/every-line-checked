@@ -910,7 +910,7 @@
   },
   {
    "share": 0.03,
-   "model": NaN,
+   "model": 0.3840636948041555,
    "model_lines": 0.42906605113636365,
    "largest": 0.8131314020085801,
    "largest_lines": 0.08811257102272728,
@@ -919,7 +919,7 @@
   },
   {
    "share": 0.05,
-   "model": NaN,
+   "model": 0.5403543390648009,
    "model_lines": 0.5272105823863636,
    "largest": 0.8718236303823845,
    "largest_lines": 0.13263494318181818,
@@ -928,47 +928,47 @@
   },
   {
    "share": 0.075,
-   "model": NaN,
+   "model": 0.6491378627027882,
    "model_lines": 0.5952592329545454,
    "largest": 0.9088098944655433,
    "largest_lines": 0.17693536931818182,
-   "model_times_amount": NaN,
+   "model_times_amount": 0.9380340542636194,
    "model_times_amount_lines": 0.32612748579545453
   },
   {
    "share": 0.1,
-   "model": NaN,
+   "model": 0.7098858261668186,
    "model_lines": 0.6424005681818182,
    "largest": 0.9278500411110981,
    "largest_lines": 0.20960582386363635,
-   "model_times_amount": NaN,
+   "model_times_amount": 0.9551137759216531,
    "model_times_amount_lines": 0.41068892045454547
   },
   {
    "share": 0.15,
-   "model": NaN,
+   "model": 0.8180117924705312,
    "model_lines": 0.70849609375,
    "largest": 0.9518138604505502,
    "largest_lines": 0.2746803977272727,
-   "model_times_amount": NaN,
+   "model_times_amount": 0.9752712193078654,
    "model_times_amount_lines": 0.5412375710227273
   },
   {
    "share": 0.2,
-   "model": NaN,
+   "model": 0.8800674287151198,
    "model_lines": 0.7564808238636364,
-   "largest": NaN,
+   "largest": 0.9649893269279607,
    "largest_lines": 0.3327858664772727,
-   "model_times_amount": NaN,
+   "model_times_amount": 0.9844971853863516,
    "model_times_amount_lines": 0.6407137784090909
   },
   {
    "share": 0.3,
-   "model": NaN,
+   "model": 0.9216750910420374,
    "model_lines": 0.8281693892045454,
-   "largest": NaN,
+   "largest": 0.9800111615731674,
    "largest_lines": 0.43998579545454547,
-   "model_times_amount": NaN,
+   "model_times_amount": 0.992288792213662,
    "model_times_amount_lines": 0.7640713778409091
   }
  ],

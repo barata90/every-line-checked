@@ -6,9 +6,10 @@
 import json
 
 from audit.invoices import MONTHLY, TRIED, connect, head, one
-from audit.paths import DATA, EVIDENCE, SITE, SQL
+from audit.paths import DATA, EVIDENCE, ROOT, SITE, SQL
 from audit.purchases import TESTS
 from audit.results import rows
+from nusabi.tables import NAMES
 
 OUT = SITE / "data"
 # One bit for each reason why a repeated payment can be fine. A line can have several of them.
@@ -79,8 +80,45 @@ def review_desk(review):
     out = []
     for r in review["list"]:
         d = drafts.get(r["request"])
-        out.append(r | {"months": [[m["month"][:7], round(m["paid"], 2), round(m["again"], 2)] for m in r["months"]], "draft": d and {"text": d["draft"], "passed": d["passed"], "failed": d["failed"]}})
+        out.append(r | {"state": NAMES.get(r["state"], r["state"] or "not given"), "months": [[m["month"][:7], round(m["paid"], 2), round(m["again"], 2)] for m in r["months"]], "draft": d and {"text": d["draft"], "passed": d["passed"], "read": d["read"]}})
     save("review", out)
+
+
+def ai_pages():
+    """What the page about the three pilots needs: the curve of the first, some answers of the second, one letter of each kind of the third."""
+    from ai.draft import ACCUSING, GUESSING, ask
+    from ai.score_read import judge, official
+    from ai.summary import answers
+
+    rank, read, draft = (json.loads((DATA / "ai" / f"{n}.json").read_text()) for n in ("rank", "read", "draft"))
+    found = {r["report"]: r for r in judge(answers("read-granite-test"), official("test"))}
+    quiz = []
+    for report, note in QUIZ.items():
+        r = found[report]
+        quiz.append({"report": report, "programme": r["programme"], "proof": r["answer"]["proof"], "columns": r["answer"]["columns"], "totals": r["answer"]["totals"], "says": [r["answer"][k] for k in ("findings", "monetary_effect", "recovery")], "official": list(r["official"].values()), "right": r["right"], "passed": r["passed"], "failed": r["failed"], "note": note})
+    full = {(c["kind"], c["id"]): c for c in json.loads((ROOT / "ai" / "cases.json").read_text())}
+    kinds, letters = {}, []
+    for c in draft["cases"]:
+        k = kinds.setdefault(c["kind"], [])
+        k.append(c)
+    for name in ("paid_twice", "order_after_invoice", "records_and_releases", "paid_without_delivery", "one_account_orders_and_receives", "more_invoices_than_deliveries"):
+        bad = next((c for c in kinds[name] if c["read"]["verdict"] == "change"), None) if name in ("one_account_orders_and_receives", "more_invoices_than_deliveries") else None
+        c = bad or next(c for c in kinds[name] if c["read"]["verdict"] == "fine")
+        letters.append({"kind": name, "name": head(SQL / ("invoices" if name == "paid_twice" else "purchases") / f"{name}.sql")["name"], "id": c["id"], "to": c["to"], "facts": c["facts"], "source": ask(full[(name, c["id"])]), "draft": c["draft"], "read": c["read"], **draft["read"]["kinds"][name]})
+    save("ai", {"curve": rank["curve"], "quiz": quiz, "fates": read["fates"], "letters": letters, "rules": {"accuse": ACCUSING.pattern, "guess": GUESSING.pattern}, "drafts": {"all": draft["drafts"], "change": draft["read"]["change"]}})
+
+
+# Eight answers of the second pilot for the visitor to judge: four right, four wrong, and what each one teaches.
+QUIZ = {
+    "RH2019BE003": "The deduction of US$9,856 stands between the two amounts, and the model did not mix them up.",
+    "RH2021LR003": "The total row holds four amounts. The model took the deduction instead of the amount to recover. No check noticed it, because both amounts stand in the report.",
+    "HC2017LR013": "The model is right: the nine amounts add up to a negative total. The check stopped it only because that total is not written in the row it copied. A person needs one minute for it.",
+    "SL2024LR017": "The table was missing in the part of the report that the model got. It then gave US$12,345, an amount from the invented example in its own instructions. The check stopped it.",
+    "SL2019SP001": "The third amount is an adjustment, and the model left it alone.",
+    "SL2025SP005": "One digit is lost. The report writes US$25,702,332 with a space inside the number. The check stopped it, because the shorter number stands nowhere in the report.",
+    "SL2023LR002": "Look at the row again: the second amount is US$0. The model repeated the first one. No check noticed it.",
+    "LI2017BE032": "Eight findings, and a deduction of US$856 that the model kept apart.",
+}
 
 
 def main():
@@ -90,6 +128,7 @@ def main():
     tests(con, results)
     codes(con)
     review_desk(review)
+    ai_pages()
     save("evidence", json.loads((EVIDENCE / "files.json").read_text()))
     for f in sorted(OUT.glob("*.json")):
         print(f.name, f.stat().st_size)

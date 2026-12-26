@@ -48,7 +48,8 @@ def summary(rows):
 
 
 def load(folder):
-    return [json.loads(line) for f in sorted(Path(folder).rglob("*.jsonl")) for line in f.read_text().splitlines()]
+    files = [Path(folder)] if Path(folder).is_file() else sorted(Path(folder).rglob("*.jsonl"))
+    return [json.loads(line) for f in files for line in f.read_text().splitlines()]
 
 
 if __name__ == "__main__":

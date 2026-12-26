@@ -20,11 +20,6 @@
   "paid_twice": {
    "found": 59118,
    "by_status": {
-    "open": {
-     "n": 2796,
-     "money": 19773054.11,
-     "requests": 1360
-    },
     "stopped": {
      "n": 45686,
      "money": 0.0,
@@ -44,6 +39,11 @@
      "n": 520,
      "money": 3595283.7,
      "requests": 268
+    },
+    "open": {
+     "n": 2796,
+     "money": 19773054.11,
+     "requests": 1360
     }
    },
    "why": [
@@ -594,7 +594,7 @@
    {
     "id": "above_month",
     "assumption": "Only the part above the agreed cost of that month",
-    "note": "If no monthly cost was agreed, the whole line counts.",
+    "note": "If a bill is not for a month, the whole line counts.",
     "money": 13518743.530000016,
     "biggest_pair": 5263502.279999999
    },
@@ -619,28 +619,28 @@
    {
     "pattern": "Another month was never paid",
     "ask": "Ask which month the second line is for. It may carry a wrong date.",
-    "requests": 610,
-    "lines": 1068,
-    "repeated": 5720281.59,
-    "above_month": 5221425.849999997,
+    "requests": 608,
+    "lines": 1064,
+    "repeated": 5715896.72,
+    "above_month": 5216886.969999997,
     "above_year": 0.0
    },
    {
     "pattern": "The month is above the agreement, the year is not",
     "ask": "Ask for both bills, and for the list of places behind the equal lines.",
-    "requests": 228,
-    "lines": 900,
-    "repeated": 10232493.97,
-    "above_month": 4887668.320000004,
+    "requests": 229,
+    "lines": 978,
+    "repeated": 11423659.87,
+    "above_month": 5778005.930000004,
     "above_year": 0.0
    },
    {
-    "pattern": "No monthly cost was agreed",
+    "pattern": "The bill is not for a month",
     "ask": "Ask for both invoices and for the proof of delivery.",
-    "requests": 500,
-    "lines": 695,
-    "repeated": 2651197.23,
-    "above_month": 2349955.4900000007,
+    "requests": 501,
+    "lines": 621,
+    "repeated": 1464416.2,
+    "above_month": 1464156.7599999993,
     "above_year": 2670.73
    }
   ]

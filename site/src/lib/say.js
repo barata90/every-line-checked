@@ -53,3 +53,26 @@ export const keep = {
     }
   },
 };
+
+/** Charts are drawn in real pixels, so that their text is as large on a phone as on a desk. */
+export const width = (box, most = 860) => Math.max(300, Math.min(most, box.clientWidth || most));
+export function onResize(draw) {
+  let [last, wait] = [innerWidth, 0];
+  addEventListener('resize', () => {
+    if (innerWidth === last) return;
+    last = innerWidth;
+    clearTimeout(wait);
+    wait = setTimeout(draw, 160);
+  });
+}
+
+/** Round steps for an axis from zero to `top`: at most four of them. */
+export function ticks(top) {
+  const raw = top / 4;
+  const unit = 10 ** Math.floor(Math.log10(raw));
+  const step = [1, 2, 2.5, 5, 10].map((k) => k * unit).find((k) => k >= raw);
+  const out = [];
+  for (let v = step; v <= top * 1.0001; v += step) out.push(v);
+  return out;
+}
+export const short = (v) => (v >= 1e6 ? `${Number((v / 1e6).toFixed(2))}M` : v >= 1e3 ? `${Number((v / 1e3).toFixed(1))}k` : `${Number(v.toFixed(1))}`);

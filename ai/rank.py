@@ -137,8 +137,8 @@ def main():
         row = {"share": share}
         for name in ("model", "largest", "model_times_amount"):
             keep = top(ways[name], share)
-            row[name] = float(t.cut.values[keep].sum() / t.cut.sum())
-            row[name + "_lines"] = float(t.refused.values[keep].sum() / t.refused.sum())
+            row[name] = float(np.nansum(t.cut.values[keep]) / t.cut.sum())  # four lines have no decision yet
+            row[name + "_lines"] = float(t.refused.fillna(False).values[keep].sum() / t.refused.sum())
         curve.append(row)
     out["curve"] = curve
     bins = np.minimum((t.score.rank(pct=True, method="first") * 10).astype(int), 9)

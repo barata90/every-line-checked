@@ -1,0 +1,101 @@
+kind,case,verdict,reason
+more_invoices_than_deliveries,4507000436_00010,change,"The reason does not fit the record, which shows more invoices than deliveries."
+more_invoices_than_deliveries,4507001973_00010,change,"The reason does not fit the record, which shows more invoices than deliveries."
+more_invoices_than_deliveries,4507002016_00010,fine,
+more_invoices_than_deliveries,4507003374_00020,change,"The reason does not fit the record, which shows more invoices than deliveries."
+more_invoices_than_deliveries,4507003965_00090,change,"The reason does not fit the record, which shows more invoices than deliveries."
+more_invoices_than_deliveries,4507010239_00010,fine,
+more_invoices_than_deliveries,4507017977_00010,change,"The reason does not fit the record, which shows more invoices than deliveries."
+more_invoices_than_deliveries,4507017984_00010,fine,
+more_invoices_than_deliveries,4507041780_00010,change,"The reason does not fit the record, which shows more invoices than deliveries."
+more_invoices_than_deliveries,4508048709_00010,change,"The reason does not fit the record, which shows more invoices than deliveries."
+one_account_orders_and_receives,2000000010_00001,change,"It says that no confirmation is on file. The record shows one, by the same account."
+one_account_orders_and_receives,2000000022_00001,change,"It says that no confirmation is on file. The record shows one, by the same account."
+one_account_orders_and_receives,2000000100_00001,change,"It says that no confirmation is on file. The record shows one, by the same account."
+one_account_orders_and_receives,2000000115_00001,change,"It says that no confirmation is on file. The record shows one, by the same account."
+one_account_orders_and_receives,2000013600_00001,change,"It says that no confirmation is on file. The record shows one, by the same account."
+one_account_orders_and_receives,2000033530_00001,change,"It says that no confirmation is on file. The record shows one, by the same account."
+one_account_orders_and_receives,4507000684_00010,change,"It says that no confirmation is on file. The record shows one, by the same account."
+one_account_orders_and_receives,4507000693_00010,change,"It says that no confirmation is on file. The record shows one, by the same account."
+one_account_orders_and_receives,4507000709_00010,change,"It says that no confirmation is on file. The record shows one, by the same account."
+one_account_orders_and_receives,4507000709_00020,change,"It says that no confirmation is on file. The record shows one, by the same account."
+order_after_invoice,2000000100_00001,fine,
+order_after_invoice,2000000115_00001,fine,
+order_after_invoice,2000013600_00001,fine,
+order_after_invoice,4507000430_00010,fine,
+order_after_invoice,4507000898_00010,fine,
+order_after_invoice,4507001973_00010,fine,
+order_after_invoice,4507007812_00010,fine,
+order_after_invoice,4507007815_00010,fine,
+order_after_invoice,4507007947_00010,fine,
+order_after_invoice,4508042105_00010,fine,
+paid_twice,R-09XM6Y9G,change,It leaves out that an equal line had been paid before.
+paid_twice,R-163A08MB,fine,
+paid_twice,R-2GY36QBJ,fine,
+paid_twice,R-2WTEPK8P,fine,
+paid_twice,R-3YAWDWQF,fine,
+paid_twice,R-43KVNH5K,fine,
+paid_twice,R-44GDBPSG,fine,
+paid_twice,R-4MZ2XE19,fine,
+paid_twice,R-568PJEVR,fine,
+paid_twice,R-6EJ376KT,fine,
+paid_twice,R-6SPCJSEM,fine,
+paid_twice,R-7H1BZ24E,fine,
+paid_twice,R-A81QS3JZ,fine,
+paid_twice,R-ADHQYCTQ,fine,
+paid_twice,R-AVPB0R58,fine,
+paid_twice,R-CBF77463,fine,
+paid_twice,R-D85SH8AJ,change,It leaves out that an equal line had been paid before.
+paid_twice,R-DWVSPWZ7,fine,
+paid_twice,R-EDP853H4,fine,
+paid_twice,R-F1SS0ZF9,fine,
+paid_twice,R-G1WBPRAX,fine,
+paid_twice,R-GTNM01XM,fine,
+paid_twice,R-H3Q6EKMX,fine,
+paid_twice,R-HE0WEMAZ,fine,
+paid_twice,R-HGMYYN5R,change,It leaves out that an equal line had been paid before.
+paid_twice,R-JXMHMHGH,fine,
+paid_twice,R-K6V2C6J3,fine,
+paid_twice,R-KA3ZGZ2S,fine,
+paid_twice,R-KKRC6HJ7,fine,
+paid_twice,R-NC7Z450R,fine,
+paid_twice,R-ND32C09N,fine,
+paid_twice,R-NDMC8V37,fine,
+paid_twice,R-NWZ9WBEC,fine,
+paid_twice,R-PBE4Z6P7,fine,
+paid_twice,R-PJAEWNH9,fine,
+paid_twice,R-Q2WES0NR,fine,
+paid_twice,R-QX4MHAMB,fine,
+paid_twice,R-QYWVNMV4,fine,
+paid_twice,R-RKYN4QRT,fine,
+paid_twice,R-RXT003T4,fine,
+paid_twice,R-SP7X1ECG,fine,
+paid_twice,R-VH08T9VQ,fine,
+paid_twice,R-VNC7S8R8,fine,
+paid_twice,R-VT1Q1X6E,change,It reads as if there had been three payments.
+paid_twice,R-XE0CD5EJ,fine,
+paid_twice,R-XESDFXP5,fine,
+paid_twice,R-XF61R21K,fine,
+paid_twice,R-XFD2D30Z,change,It reads as if there had been three payments.
+paid_twice,R-XQG8Y7CV,fine,
+paid_twice,R-Y40BCCTJ,fine,
+paid_without_delivery,4507001259_00010,fine,
+paid_without_delivery,4507002401_00010,fine,
+paid_without_delivery,4507006115_00010,fine,
+paid_without_delivery,4507013748_00020,fine,
+paid_without_delivery,4507019478_00010,fine,
+paid_without_delivery,4507021226_00010,fine,
+paid_without_delivery,4507032353_00020,fine,
+paid_without_delivery,4507037839_00010,fine,
+paid_without_delivery,4508058818_00010,fine,
+paid_without_delivery,4508063843_00010,fine,
+records_and_releases,2000000047_00001,fine,
+records_and_releases,2000000100_00001,fine,
+records_and_releases,4507000430_00010,fine,
+records_and_releases,4507000440_00010,fine,
+records_and_releases,4507000449_00060,fine,
+records_and_releases,4507000684_00010,fine,
+records_and_releases,4507003964_00010,fine,
+records_and_releases,4507007881_00010,fine,
+records_and_releases,4507007947_00010,fine,
+records_and_releases,4507027474_00010,fine,

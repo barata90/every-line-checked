@@ -79,7 +79,8 @@ def check(draft, case):
 
 def score(folder):
     cases = {(c["kind"], c["id"]): c for c in json.loads((HERE / "cases.json").read_text())}
-    rows = [json.loads(line) for f in sorted(Path(folder).rglob("*.jsonl")) for line in f.read_text().splitlines()]
+    files = [Path(folder)] if Path(folder).is_file() else sorted(Path(folder).rglob("*.jsonl"))
+    rows = [json.loads(line) for f in files for line in f.read_text().splitlines()]
     out = []
     for r in rows:
         c = cases[(r["kind"], r["id"])]

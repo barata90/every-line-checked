@@ -1,0 +1,3031 @@
+{
+ "ran": "2026-12-26",
+ "machine": "A rented computer with 4 processor cores and no graphics card (GitHub Actions)",
+ "sent_elsewhere": "Nothing. The model file was downloaded to that computer, and the documents were read there.",
+ "model": {
+  "name": "Granite 4.2, 3 billion parameters",
+  "maker": "IBM",
+  "licence": "Apache 2.0",
+  "size": "4 bits per parameter, a file of 2.2 GB",
+  "url": "https://huggingface.co/ibm-granite/granite-4.2-3b-GGUF"
+ },
+ "drafts": 100,
+ "passed": 100,
+ "seconds": 42.582,
+ "limits": {
+  "numbers": 0.0,
+  "accuse": 0.0,
+  "complete": 1.0
+ },
+ "guessing": 0.0,
+ "cases": [
+  {
+   "id": "4507000436_00010",
+   "kind": "more_invoices_than_deliveries",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507000436, item 00010, supplier vendorID_0204, kind of purchase: Logistics.",
+    "Value of the line: EUR 542,947.",
+    "Deliveries recorded: 104.",
+    "Invoices recorded: 107.",
+    "Credit notes recorded: 12."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507000436, item 00010, supplier vendorID_0204, kind of purchase: Logistics. Value of the line: EUR 542,947. Deliveries recorded: 104. Invoices recorded: 107. Credit notes recorded: 12.",
+    "why": "Each delivery should be paid once, and the records do not show a clear link between deliveries and invoices.",
+    "ask": "Please provide the invoices for this line along with their corresponding delivery notes."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 31.7,
+   "read": {
+    "verdict": "change",
+    "reason": "The reason does not fit the record, which shows more invoices than deliveries."
+   }
+  },
+  {
+   "id": "4507001973_00010",
+   "kind": "more_invoices_than_deliveries",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507001973, item 00010, supplier vendorID_0388, kind of purchase: Logistics.",
+    "Value of the line: EUR 2,868,968.",
+    "Deliveries recorded: 163.",
+    "Invoices recorded: 182.",
+    "Credit notes recorded: 38."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507001973, item 00010, supplier vendorID_0388, kind of purchase: Logistics. Value of the line: EUR 2,868,968. Deliveries recorded: 163. Invoices recorded: 182. Credit notes recorded: 38.",
+    "why": "Each delivery should be paid once, and the records do not show a clear link between deliveries and invoices.",
+    "ask": "Please provide the invoices for this line along with their corresponding delivery notes."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 22.3,
+   "read": {
+    "verdict": "change",
+    "reason": "The reason does not fit the record, which shows more invoices than deliveries."
+   }
+  },
+  {
+   "id": "4507002016_00010",
+   "kind": "more_invoices_than_deliveries",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507002016, item 00010, supplier vendorID_0675, kind of purchase: Additives.",
+    "Value of the line: EUR 208,961.",
+    "Deliveries recorded: 1.",
+    "Invoices recorded: 2.",
+    "Credit notes recorded: 0."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507002016, item 00010, supplier vendorID_0675, kind of purchase: Additives. Value of the line: EUR 208,961. Deliveries recorded: 1. Invoices recorded: 2. Credit notes recorded: 0.",
+    "why": "Each delivery should be paid once, and the records do not show that the single delivery was paid only once.",
+    "ask": "Please provide the invoices for this line along with their delivery notes."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 21.9,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507003374_00020",
+   "kind": "more_invoices_than_deliveries",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507003374, item 00020, supplier vendorID_0854, kind of purchase: Logistics.",
+    "Value of the line: EUR 258,473.",
+    "Deliveries recorded: 19.",
+    "Invoices recorded: 20.",
+    "Credit notes recorded: 2."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507003374, item 00020, from supplier vendorID_0854, kind of purchase: Logistics. Value of the line: EUR 258,473. Deliveries recorded: 19. Invoices recorded: 20. Credit notes recorded: 2.",
+    "why": "Each delivery should be paid once, but the records do not show a clear link between deliveries and invoices, nor do they confirm that each delivery is paid exactly once.",
+    "ask": "Please provide the invoices for this line, each matched to its corresponding delivery notes."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 46.0,
+   "read": {
+    "verdict": "change",
+    "reason": "The reason does not fit the record, which shows more invoices than deliveries."
+   }
+  },
+  {
+   "id": "4507003965_00090",
+   "kind": "more_invoices_than_deliveries",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507003965, item 00090, supplier vendorID_0885, kind of purchase: Logistics.",
+    "Value of the line: EUR 539,870.",
+    "Deliveries recorded: 31.",
+    "Invoices recorded: 32.",
+    "Credit notes recorded: 2."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507003965, item 00090, supplier vendorID_0885, kind of purchase: Logistics. Value of the line: EUR 539,870. Deliveries recorded: 31. Invoices recorded: 32. Credit notes recorded: 2.",
+    "why": "Each delivery should be paid once, but the records do not show a clear link between deliveries and invoices.",
+    "ask": "Please provide the invoices for this line along with their corresponding delivery notes."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 32.9,
+   "read": {
+    "verdict": "change",
+    "reason": "The reason does not fit the record, which shows more invoices than deliveries."
+   }
+  },
+  {
+   "id": "4507010239_00010",
+   "kind": "more_invoices_than_deliveries",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507010239, item 00010, supplier vendorID_0245, kind of purchase: Sales.",
+    "Value of the line: EUR 148,090.",
+    "Deliveries recorded: 1.",
+    "Invoices recorded: 3.",
+    "Credit notes recorded: 0."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507010239, item 00010, supplier vendorID_0245, kind of purchase: Sales. Value of the line: EUR 148,090. Deliveries recorded: 1. Invoices recorded: 3. Credit notes recorded: 0.",
+    "why": "Each delivery should be paid once, but the records do not show that each delivery corresponds to a single invoice.",
+    "ask": "Please provide the invoices for the line next to their delivery notes."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 31.8,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507017977_00010",
+   "kind": "more_invoices_than_deliveries",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507017977, item 00010, supplier vendorID_0479, kind of purchase: Titanium Dioxides.",
+    "Value of the line: EUR 127,742.",
+    "Deliveries recorded: 1.",
+    "Invoices recorded: 2.",
+    "Credit notes recorded: 0."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507017977, item 00010, supplier vendorID_0479, kind of purchase: Titanium Dioxides. Value of the line: EUR 127,742. Deliveries recorded: 1. Invoices recorded: 2. Credit notes recorded: 0.",
+    "why": "Each delivery should be paid once, and the records do not show a payment matching the single delivery.",
+    "ask": "Please provide the invoices for this line along with their delivery notes."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 22.3,
+   "read": {
+    "verdict": "change",
+    "reason": "The reason does not fit the record, which shows more invoices than deliveries."
+   }
+  },
+  {
+   "id": "4507017984_00010",
+   "kind": "more_invoices_than_deliveries",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507017984, item 00010, supplier vendorID_0479, kind of purchase: Titanium Dioxides.",
+    "Value of the line: EUR 127,742.",
+    "Deliveries recorded: 1.",
+    "Invoices recorded: 2.",
+    "Credit notes recorded: 0."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507017984, item 00010, supplier vendorID_0479, kind of purchase: Titanium Dioxides. Value of the line: EUR 127,742. Deliveries recorded: 1. Invoices recorded: 2. Credit notes recorded: 0.",
+    "why": "Each delivery should be paid once, and the records do not show that the single delivery is linked to exactly one invoice.",
+    "ask": "Please provide the invoices for this line along with their delivery notes."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 33.1,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507041780_00010",
+   "kind": "more_invoices_than_deliveries",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507041780, item 00010, supplier vendorID_0227, kind of purchase: Pigments & Colorants.",
+    "Value of the line: EUR 135,874.",
+    "Deliveries recorded: 1.",
+    "Invoices recorded: 2.",
+    "Credit notes recorded: 0."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507041780, item 00010, supplier vendorID_0227, kind of purchase: Pigments & Colorants. Value of the line: EUR 135,874. Deliveries recorded: 1. Invoices recorded: 2. Credit notes recorded: 0.",
+    "why": "Each delivery should be paid once, and the records do not show a payment matching the single delivery.",
+    "ask": "Please provide the invoices for this line next to their delivery notes."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 33.3,
+   "read": {
+    "verdict": "change",
+    "reason": "The reason does not fit the record, which shows more invoices than deliveries."
+   }
+  },
+  {
+   "id": "4508048709_00010",
+   "kind": "more_invoices_than_deliveries",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4508048709, item 00010, supplier vendorID_0479, kind of purchase: Titanium Dioxides.",
+    "Value of the line: EUR 133,811.",
+    "Deliveries recorded: 1.",
+    "Invoices recorded: 2.",
+    "Credit notes recorded: 0."
+   ],
+   "draft": {
+    "seen": "Purchase line 4508048709, item 00010, supplier vendorID_0479, kind of purchase: Titanium Dioxides. Value of the line: EUR 133,811. Deliveries recorded: 1. Invoices recorded: 2. Credit notes recorded: 0.",
+    "why": "Each delivery should be paid once, and the records do not show a payment matching the single delivery.",
+    "ask": "Please provide the invoices for this line next to their delivery notes."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 42.2,
+   "read": {
+    "verdict": "change",
+    "reason": "The reason does not fit the record, which shows more invoices than deliveries."
+   }
+  },
+  {
+   "id": "2000000010_00001",
+   "kind": "one_account_orders_and_receives",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 2000000010, item 00001, supplier vendorID_0009, kind of purchase: Marketing.",
+    "Value of the line: EUR 1,668,264.",
+    "Account user_000 wrote the order on 9 January 2018, 16:30.",
+    "The same account recorded the delivery on 10 January 2018, 16:11."
+   ],
+   "draft": {
+    "seen": "Purchase line 2000000010, item 00001, supplier vendorID_0009, kind of purchase: Marketing. Value is EUR 1,668,264. Account user_000 wrote the order on 9 January 2018, 16:30. The same account recorded the delivery on 10 January 2018, 16:11.",
+    "why": "The person who orders does not confirm the delivery, and the records do not show any confirmation.",
+    "ask": "Please provide the owner of the account and proof of the delivery."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 37.2,
+   "read": {
+    "verdict": "change",
+    "reason": "It says that no confirmation is on file. The record shows one, by the same account."
+   }
+  },
+  {
+   "id": "2000000022_00001",
+   "kind": "one_account_orders_and_receives",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 2000000022, item 00001, supplier vendorID_0020, kind of purchase: Marketing.",
+    "Value of the line: EUR 4,312,806.",
+    "Account user_000 wrote the order on 12 January 2018, 10:52.",
+    "The same account recorded the delivery on 19 February 2018, 09:29."
+   ],
+   "draft": {
+    "seen": "Purchase line 2000000022, item 00001, supplier vendorID_0020, kind of purchase: Marketing. Value is EUR 4,312,806. Account user_000 wrote the order on 12 January 2018, 10:52. The same account recorded the delivery on 19 February 2018, 09:29.",
+    "why": "The person who orders does not confirm the delivery, and the records do not show any confirmation.",
+    "ask": "Please provide the owner of the account and proof of the delivery."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 47.1,
+   "read": {
+    "verdict": "change",
+    "reason": "It says that no confirmation is on file. The record shows one, by the same account."
+   }
+  },
+  {
+   "id": "2000000100_00001",
+   "kind": "one_account_orders_and_receives",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 2000000100, item 00001, supplier vendorID_0053, kind of purchase: Marketing.",
+    "Value of the line: EUR 7,815,013.",
+    "Account user_000 wrote the order on 29 January 2018, 11:34.",
+    "The same account recorded the delivery on 16 February 2018, 16:20."
+   ],
+   "draft": {
+    "seen": "Purchase line 2000000100, item 00001, supplier vendorID_0053, kind of purchase: Marketing. Value is EUR 7,815,013. Account user_000 wrote the order on 29 January 2018, 11:34. The same account recorded the delivery on 16 February 2018, 16:20.",
+    "why": "The person who orders does not confirm the delivery, and the records do not show any confirmation.",
+    "ask": "Please provide the owner of the account and proof of the delivery."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 37.1,
+   "read": {
+    "verdict": "change",
+    "reason": "It says that no confirmation is on file. The record shows one, by the same account."
+   }
+  },
+  {
+   "id": "2000000115_00001",
+   "kind": "one_account_orders_and_receives",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 2000000115, item 00001, supplier vendorID_0009, kind of purchase: Marketing.",
+    "Value of the line: EUR 2,159,297.",
+    "Account user_000 wrote the order on 30 January 2018, 15:40.",
+    "The same account recorded the delivery on 1 March 2018, 11:27."
+   ],
+   "draft": {
+    "seen": "Purchase line 2000000115, item 00001, supplier vendorID_0009, kind of purchase: Marketing. Value of the line: EUR 2,159,297. Account user_000 wrote the order on 30 January 2018, 15:40. The same account recorded the delivery on 1 March 2018, 11:27.",
+    "why": "The person who orders does not confirm the delivery, and the records do not show any confirmation.",
+    "ask": "Please provide the owner of the account and proof of the delivery."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 48.3,
+   "read": {
+    "verdict": "change",
+    "reason": "It says that no confirmation is on file. The record shows one, by the same account."
+   }
+  },
+  {
+   "id": "2000013600_00001",
+   "kind": "one_account_orders_and_receives",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 2000013600, item 00001, supplier vendorID_0009, kind of purchase: Marketing.",
+    "Value of the line: EUR 1,882,857.",
+    "Account user_000 wrote the order on 26 April 2018, 18:21.",
+    "The same account recorded the delivery on 29 April 2018, 23:30."
+   ],
+   "draft": {
+    "seen": "Purchase line 2000013600, item 00001, supplier vendorID_0009, kind of purchase: Marketing. Value is EUR 1,882,857. Account user_000 wrote the order on 26 April 2018, 18:21. The same account recorded the delivery on 29 April 2018, 23:30.",
+    "why": "The person who orders does not confirm the delivery, and the records do not show any confirmation.",
+    "ask": "Please provide the owner of the account and proof of the delivery."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 36.7,
+   "read": {
+    "verdict": "change",
+    "reason": "It says that no confirmation is on file. The record shows one, by the same account."
+   }
+  },
+  {
+   "id": "2000033530_00001",
+   "kind": "one_account_orders_and_receives",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 2000033530, item 00001, supplier vendorID_1255, kind of purchase: Enterprise Services.",
+    "Value of the line: EUR 976,876.",
+    "Account user_000 wrote the order on 5 July 2018, 15:46.",
+    "The same account recorded the delivery on 31 August 2018, 15:49."
+   ],
+   "draft": {
+    "seen": "Purchase line 2000033530, item 00001, supplier vendorID_1255, kind of purchase: Enterprise Services. Value is EUR 976,876. Account user_000 wrote the order on 5 July 2018, 15:46. The same account recorded the delivery on 31 August 2018, 15:49.",
+    "why": "The person who orders does not confirm the delivery, and the records do not show any confirmation.",
+    "ask": "Please provide the owner of the account and proof of the delivery."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 46.7,
+   "read": {
+    "verdict": "change",
+    "reason": "It says that no confirmation is on file. The record shows one, by the same account."
+   }
+  },
+  {
+   "id": "4507000684_00010",
+   "kind": "one_account_orders_and_receives",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 4507000684, item 00010, supplier vendorID_0330, kind of purchase: Logistics.",
+    "Value of the line: EUR 3,550,704.",
+    "Account user_116 wrote the order on 3 January 2018, 14:23.",
+    "The same account recorded the delivery on 4 May 2018, 15:23."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507000684, item 00010, supplier vendorID_0330, kind of purchase: Logistics. Value is EUR 3,550,704. Account user_116 wrote the order on 3 January 2018, 14:23. The same account recorded the delivery on 4 May 2018, 15:23.",
+    "why": "The person who orders does not confirm the delivery, and the records do not show any confirmation.",
+    "ask": "Please provide the owner of the account and proof of the delivery."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 36.5,
+   "read": {
+    "verdict": "change",
+    "reason": "It says that no confirmation is on file. The record shows one, by the same account."
+   }
+  },
+  {
+   "id": "4507000693_00010",
+   "kind": "one_account_orders_and_receives",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 4507000693, item 00010, supplier vendorID_0335, kind of purchase: Others.",
+    "Value of the line: EUR 1,922,576.",
+    "Account user_116 wrote the order on 3 January 2018, 14:27.",
+    "The same account recorded the delivery on 26 April 2018, 13:43."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507000693, item 00010, from supplier vendorID_0335, kind of purchase: Others, has a value of EUR 1,922,576. Account user_116 wrote the order on 3 January 2018, 14:27. The same account recorded the delivery on 26 April 2018, 13:43.",
+    "why": "The person who orders does not confirm the delivery, and the records do not show any confirmation.",
+    "ask": "Please provide the owner of the account and proof of the delivery."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 25.6,
+   "read": {
+    "verdict": "change",
+    "reason": "It says that no confirmation is on file. The record shows one, by the same account."
+   }
+  },
+  {
+   "id": "4507000709_00010",
+   "kind": "one_account_orders_and_receives",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 4507000709, item 00010, supplier vendorID_0234, kind of purchase: Logistics.",
+    "Value of the line: EUR 4,243,524.",
+    "Account user_116 wrote the order on 3 January 2018, 15:04.",
+    "The same account recorded the delivery on 16 February 2018, 13:57."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507000709, item 00010, from supplier vendorID_0234 has a value of EUR 4,243,524. Account user_116 wrote the order on 3 January 2018, 15:04. The same account recorded the delivery on 16 February 2018, 13:57.",
+    "why": "The person who orders does not confirm the delivery, and the records do not show that the order requester confirmed the delivery.",
+    "ask": "Please provide the owner of the account and proof of the delivery."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 26.1,
+   "read": {
+    "verdict": "change",
+    "reason": "It says that no confirmation is on file. The record shows one, by the same account."
+   }
+  },
+  {
+   "id": "4507000709_00020",
+   "kind": "one_account_orders_and_receives",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 4507000709, item 00020, supplier vendorID_0234, kind of purchase: Logistics.",
+    "Value of the line: EUR 3,342,858.",
+    "Account user_116 wrote the order on 3 January 2018, 15:04.",
+    "The same account recorded the delivery on 16 February 2018, 13:48."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507000709, item 00020, from supplier vendorID_0234 has a value of EUR 3,342,858. Account user_116 wrote the order on 3 January 2018, 15:04. The same account recorded the delivery on 16 February 2018, 13:48.",
+    "why": "The person who orders does not confirm the delivery, and the records do not show any confirmation by the order writer.",
+    "ask": "Please provide the owner of the account and proof of the delivery."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 37.9,
+   "read": {
+    "verdict": "change",
+    "reason": "It says that no confirmation is on file. The record shows one, by the same account."
+   }
+  },
+  {
+   "id": "2000000100_00001",
+   "kind": "order_after_invoice",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 2000000100, item 00001, supplier vendorID_0053, kind of purchase: Marketing.",
+    "Value of the line: EUR 7,815,013.",
+    "The supplier's invoice is dated 31 January 2017.",
+    "The order was written on 29 January 2018, 363 days later, by account user_000."
+   ],
+   "draft": {
+    "seen": "Purchase line 2000000100, item 00001, from supplier vendorID_0053 has a value of EUR 7,815,013. The supplier's invoice is dated 31 January 2017. The order was written on 29 January 2018, 363 days later, by account user_000.",
+    "why": "Every purchase should be approved before the supplier starts, and the records do not show an earlier approval.",
+    "ask": "Please send us the first request to the supplier, and tell us who approved it."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 25.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "2000000115_00001",
+   "kind": "order_after_invoice",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 2000000115, item 00001, supplier vendorID_0009, kind of purchase: Marketing.",
+    "Value of the line: EUR 2,159,297.",
+    "The supplier's invoice is dated 20 December 2017.",
+    "The order was written on 30 January 2018, 41 days later, by account user_000."
+   ],
+   "draft": {
+    "seen": "Purchase line 2000000115, item 00001, from supplier vendorID_0009 has a value of EUR 2,159,297. The supplier's invoice is dated 20 December 2017. The order was written on 30 January 2018, 41 days later, by account user_000.",
+    "why": "Every purchase should be approved before the supplier starts, and the records do not show an earlier approval.",
+    "ask": "Please send us the first request to the supplier, and tell us who approved it."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 36.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "2000013600_00001",
+   "kind": "order_after_invoice",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 2000013600, item 00001, supplier vendorID_0009, kind of purchase: Marketing.",
+    "Value of the line: EUR 1,882,857.",
+    "The supplier's invoice is dated 20 March 2018.",
+    "The order was written on 26 April 2018, 37 days later, by account user_000."
+   ],
+   "draft": {
+    "seen": "Purchase line 2000013600, item 00001, from supplier vendorID_0009 has a value of EUR 1,882,857. The supplier's invoice is dated 20 March 2018. Account user_000 wrote the order on 26 April 2018, 37 days later.",
+    "why": "Every purchase should be approved before the supplier starts, and the records do not show an earlier approval.",
+    "ask": "Please send us the first request to the supplier, and tell us who approved it."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 45.7,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507000430_00010",
+   "kind": "order_after_invoice",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 4507000430, item 00010, supplier vendorID_0201, kind of purchase: Logistics.",
+    "Value of the line: EUR 3,348,498.",
+    "The supplier's invoice is dated 11 October 2017.",
+    "The order was written on 2 January 2018, 83 days later, by account user_092."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507000430, item 00010, from supplier vendorID_0201 has a value of EUR 3,348,498. The supplier's invoice is dated 11 October 2017. Account user_092 wrote the order on 2 January 2018, 83 days later.",
+    "why": "Every purchase should be approved before the supplier starts, and the records do not show an earlier approval.",
+    "ask": "Please send us the first request to the supplier, and tell us who approved it."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 36.3,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507000898_00010",
+   "kind": "order_after_invoice",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 4507000898, item 00010, supplier vendorID_0397, kind of purchase: Logistics.",
+    "Value of the line: EUR 2,598,076.",
+    "The supplier's invoice is dated 31 December 2017.",
+    "The order was written on 4 January 2018, 4 days later, by account user_160."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507000898, item 00010, from supplier vendorID_0397 has a value of EUR 2,598,076. The supplier's invoice is dated 31 December 2017. Account user_160 wrote the order on 4 January 2018, 4 days later.",
+    "why": "Every purchase should be approved before the supplier starts, and the records do not show an earlier approval.",
+    "ask": "Please send us the first request to the supplier, and tell us who approved it."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 24.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507001973_00010",
+   "kind": "order_after_invoice",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 4507001973, item 00010, supplier vendorID_0388, kind of purchase: Logistics.",
+    "Value of the line: EUR 2,868,968.",
+    "The supplier's invoice is dated 26 October 2017.",
+    "The order was written on 10 January 2018, 76 days later, by account user_201."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507001973, item 00010, from supplier vendorID_0388 has a value of EUR 2,868,968. The supplier's invoice is dated 26 October 2017. The order was written on 10 January 2018, 76 days later, by account user_201.",
+    "why": "Every purchase should be approved before the supplier starts, and the records do not show an earlier approval.",
+    "ask": "Please send us the first request to the supplier, and tell us who approved it."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 47.8,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507007812_00010",
+   "kind": "order_after_invoice",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 4507007812, item 00010, supplier vendorID_0363, kind of purchase: Logistics.",
+    "Value of the line: EUR 2,424,871.",
+    "The supplier's invoice is dated 31 January 2018.",
+    "The order was written on 6 February 2018, 6 days later, by account user_223."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507007812, item 00010, from supplier vendorID_0363 has a value of EUR 2,424,871. The supplier's invoice is dated 31 January 2018. Account user_223 wrote the order on 6 February 2018, 6 days later.",
+    "why": "Every purchase should be approved before the supplier starts, and the records do not show an earlier approval.",
+    "ask": "Please send us the first request to the supplier, and tell us who approved it."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 35.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507007815_00010",
+   "kind": "order_after_invoice",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 4507007815, item 00010, supplier vendorID_0364, kind of purchase: Logistics.",
+    "Value of the line: EUR 2,944,486.",
+    "The supplier's invoice is dated 31 December 2017.",
+    "The order was written on 6 February 2018, 37 days later, by account user_223."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507007815, item 00010, from supplier vendorID_0364 has a value of EUR 2,944,486. The supplier's invoice is dated 31 December 2017. Account user_223 wrote the order on 6 February 2018, 37 days later.",
+    "why": "Every purchase should be approved before the supplier starts, and the records do not show an earlier approval.",
+    "ask": "Please send us the first request to the supplier, and tell us who approved it."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 36.9,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507007947_00010",
+   "kind": "order_after_invoice",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 4507007947, item 00010, supplier vendorID_1074, kind of purchase: Logistics.",
+    "Value of the line: EUR 1,758,031.",
+    "The supplier's invoice is dated 31 January 2018.",
+    "The order was written on 6 February 2018, 6 days later, by account user_223."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507007947, item 00010, from supplier vendorID_1074 has a value of EUR 1,758,031. The supplier's invoice is dated 31 January 2018. Account user_223 wrote the order on 6 February 2018, 6 days later.",
+    "why": "Every purchase should be approved before the supplier starts, and the records do not show an earlier approval.",
+    "ask": "Please send us the first request to the supplier, and tell us who approved it."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 24.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4508042105_00010",
+   "kind": "order_after_invoice",
+   "to": "the head of purchasing",
+   "facts": [
+    "Purchase line 4508042105, item 00010, supplier vendorID_1538, kind of purchase: Logistics.",
+    "Value of the line: EUR 1,161,943.",
+    "The supplier's invoice is dated 30 June 2018.",
+    "The order was written on 10 July 2018, 10 days later, by account user_045."
+   ],
+   "draft": {
+    "seen": "Purchase line 4508042105, item 00010, from supplier vendorID_1538 has a value of EUR 1,161,943. The supplier's invoice is dated 30 June 2018. Account user_045 wrote the order on 10 July 2018, 10 days later.",
+    "why": "Every purchase should be approved before the supplier starts, and the records do not show an earlier approval.",
+    "ask": "Please send us the first request to the supplier, and tell us who approved it."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 35.2,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-09XM6Y9G",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-09XM6Y9G, funding year 2021, supplier S-0C3JEG.",
+    "22 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$33,444.46.",
+    "The agreement covers US$239,352.62 in total.",
+    "Paid for May 2022: US$126,649.41.",
+    "The last of these invoices arrived on 14 October 2022.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-09XM6Y9G in funding year 2021, supplier S-0C3JEG had 22 invoice lines paid, each with the same request, supplier, date, and amount, totaling US$33,444.46. The agreement covers US$239,352.62 total. US$126,649.41 was paid for May 2022, and the last invoice arrived on 14 October 2022. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these repeated lines were paid.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 47.4,
+   "read": {
+    "verdict": "change",
+    "reason": "It leaves out that an equal line had been paid before."
+   }
+  },
+  {
+   "id": "R-163A08MB",
+   "kind": "paid_twice",
+   "to": "the customer",
+   "facts": [
+    "Funding request R-163A08MB, funding year 2019, supplier S-6D49BE.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$58,455.00.",
+    "The agreement pays US$10,417.50 for each month.",
+    "Paid for July 2019: US$116,910.00.",
+    "The last of these invoices arrived on 20 November 2020.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-163A08MB of funding year 2019, 1 invoice line was paid although an equal line had been paid before. The repeated line totals US$58,455.00. The agreement pays US$10,417.50 per month. US$116,910.00 was paid for July 2019. The last invoice arrived on 20 November 2020. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why this second payment was made.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 45.4,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-2GY36QBJ",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-2GY36QBJ, funding year 2023, supplier S-KC2V9H.",
+    "5 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$52,458.04.",
+    "The agreement pays US$12,681.25 for each month.",
+    "Paid for March 2024: US$83,990.44.",
+    "The last of these invoices arrived on 19 July 2024.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-2GY36QBJ in funding year 2023, 5 invoice lines were paid despite an equal line being paid before. The total of these repeated lines is US$52,458.04. The agreement pays US$12,681.25 per month. US$83,990.44 was paid for March 2024. The last invoice arrived on 19 July 2024. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 32.2,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-2WTEPK8P",
+   "kind": "paid_twice",
+   "to": "the customer",
+   "facts": [
+    "Funding request R-2WTEPK8P, funding year 2019, supplier S-57YX20.",
+    "11 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$390,215.53.",
+    "The agreement pays US$35,474.14 for each month.",
+    "Paid for July 2019: US$425,689.67.",
+    "The last of these invoices arrived on 14 December 2020.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-2WTEPK8P, funding year 2019, supplier S-57YX20, 11 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$390,215.53. The agreement pays US$35,474.14 per month. US$425,689.67 was paid for July 2019. The last invoice arrived on 14 December 2020. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these repeated lines were paid.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 61.8,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-3YAWDWQF",
+   "kind": "paid_twice",
+   "to": "the customer",
+   "facts": [
+    "Funding request R-3YAWDWQF, funding year 2017, supplier S-H3T222.",
+    "17 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$615,394.08.",
+    "The agreement pays US$142,724.04 for each month.",
+    "Paid for January 2018: US$1,727,267.73.",
+    "The last of these invoices arrived on 9 November 2018.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-3YAWDWQF, funding year 2017, supplier S-H3T222, 17 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$615,394.08. The agreement pays US$142,724.04 per month. US$1,727,267.73 was paid for January 2018. The last invoice arrived on 9 November 2018. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these repeated lines were paid.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 95.2,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-43KVNH5K",
+   "kind": "paid_twice",
+   "to": "the customer",
+   "facts": [
+    "Funding request R-43KVNH5K, funding year 2017, supplier S-C65SV3.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$35,175.01.",
+    "The agreement pays US$5,862.50 for each month.",
+    "Paid for July 2017: US$70,350.05.",
+    "The last of these invoices arrived on 3 August 2018.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-43KVNH5K of funding year 2017, 1 invoice line was paid although an equal line had been paid before. The total of the repeated line is US$35,175.01. The agreement pays US$5,862.50 for each month. US$70,350.05 was paid for July 2017. The last of these invoices arrived on 3 August 2018. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 60.7,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-44GDBPSG",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-44GDBPSG, funding year 2018, supplier S-JRQ7BG.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$71,437.02.",
+    "The agreement pays US$41,609.70 for each month.",
+    "Paid for April 2019: US$71,437.02.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-44GDBPSG of funding year 2018, 2 invoice lines were paid although an equal line had been paid before. They total US$71,437.02. The agreement pays US$41,609.70 per month. US$71,437.02 was paid for April 2019. The last invoice arrived on 8 July 2019. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 32.3,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-4MZ2XE19",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-4MZ2XE19, funding year 2017, supplier S-HCA6QQ.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$48,749.74.",
+    "The agreement pays US$24,374.87 for each month.",
+    "Paid for October 2017: US$73,201.74.",
+    "The last of these invoices arrived on 16 January 2018.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-4MZ2XE19, funding year 2017, supplier S-HCA6QQ, 2 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$48,749.74. The agreement pays US$24,374.87 per month. US$73,201.74 was paid for October 2017. The last invoice arrived on 16 January 2018. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 33.9,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-568PJEVR",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-568PJEVR, funding year 2025, supplier S-7EH6YQ.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$323,874.00.",
+    "The agreement pays US$323,874.00 for each month.",
+    "Paid for November 2025: US$647,748.00.",
+    "The last of these invoices arrived on 13 August 2026.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-568PJEVR in funding year 2025, supplier S-7EH6YQ, 1 invoice line was paid although an equal line had been paid before. The total of the repeated line is US$323,874.00. The agreement pays US$323,874.00 for each month. US$647,748.00 was paid for November 2025. The last invoice arrived on 13 August 2026. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 47.3,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-6EJ376KT",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-6EJ376KT, funding year 2018, supplier S-94PEYH.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$87,580.56.",
+    "The agreement pays US$87,580.58 for each month.",
+    "Paid for April 2019: US$175,161.12.",
+    "The last of these invoices arrived on 24 June 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-6EJ376KT, funding year 2018, supplier S-94PEYH, 1 invoice line was paid although an equal line had been paid before. The total of the repeated line is US$87,580.56. The agreement pays US$87,580.58 for each month. US$175,161.12 was paid for April 2019. The last invoice arrived on 24 June 2019. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 59.7,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-6SPCJSEM",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-6SPCJSEM, funding year 2019, supplier S-GD1FS2.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$67,032.00.",
+    "The agreement pays US$67,032.00 for each month.",
+    "Paid for February 2020: US$134,064.00.",
+    "The last of these invoices arrived on 23 March 2020.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-6SPCJSEM of funding year 2019, supplier S-GD1FS2, 1 invoice line was paid although an equal line had been paid before. The total of the repeated line is US$67,032.00. The agreement pays US$67,032.00 for each month. US$134,064.00 was paid for February 2020. The last of these invoices arrived on 23 March 2020. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 34.4,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-7H1BZ24E",
+   "kind": "paid_twice",
+   "to": "the customer",
+   "facts": [
+    "Funding request R-7H1BZ24E, funding year 2021, supplier S-SRZKCT.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$299,835.00.",
+    "The agreement pays US$106,416.00 for each month.",
+    "Paid for April 2022: US$599,670.00.",
+    "The last of these invoices arrived on 2 June 2022.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-7H1BZ24E in funding year 2021, supplier S-SRZKCT, 1 invoice line was paid although an equal line had been paid before. The repeated line total is US$299,835.00. The agreement pays US$106,416.00 per month. US$599,670.00 was paid for April 2022. The last invoice arrived on 2 June 2022. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why this second payment was made.",
+    "ask": "Please provide both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 59.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-A81QS3JZ",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-A81QS3JZ, funding year 2018, supplier S-JRQ7BG.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$99,664.84.",
+    "The agreement pays US$50,088.21 for each month.",
+    "Paid for April 2019: US$99,664.84.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-A81QS3JZ, funding year 2018, supplier S-JRQ7BG, 2 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$99,664.84. The agreement pays US$50,088.21 per month. US$99,664.84 was paid for April 2019. The last invoice arrived on 8 July 2019. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 48.1,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-ADHQYCTQ",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-ADHQYCTQ, funding year 2019, supplier S-D2T35F.",
+    "78 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$1,191,165.90.",
+    "The agreement pays US$737,213.24 for each month.",
+    "Paid for June 2020: US$1,619,311.43.",
+    "The last of these invoices arrived on 10 September 2020.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-ADHQYCTQ, funding year 2019, supplier S-D2T35F, 78 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$1,191,165.90. The agreement pays US$737,213.24 per month. US$1,619,311.43 was paid for June 2020. The last invoice arrived on 10 September 2020. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these repeated lines were paid.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 83.0,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-AVPB0R58",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-AVPB0R58, funding year 2018, supplier S-JRQ7BG.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$51,494.40.",
+    "The agreement pays US$25,949.76 for each month.",
+    "Paid for April 2019: US$51,494.40.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-AVPB0R58 of funding year 2018, 2 invoice lines were paid although an equal line had been paid before. They total US$51,494.40. The agreement pays US$25,949.76 per month. US$51,494.40 was paid for April 2019. The last invoice arrived on 8 July 2019. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 43.7,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-CBF77463",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-CBF77463, funding year 2018, supplier S-JRQ7BG.",
+    "3 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$207,560.62.",
+    "The agreement pays US$89,776.62 for each month.",
+    "Paid for February 2019: US$162,487.28.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-CBF77463, funding year 2018, supplier S-JRQ7BG, 3 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$207,560.62. The agreement pays US$89,776.62 per month. US$162,487.28 was paid for February 2019. The last invoice arrived on 8 July 2019. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 33.4,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-D85SH8AJ",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-D85SH8AJ, funding year 2025, supplier S-F9CVC1.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$49,717.80.",
+    "The agreement pays US$24,858.90 for each month.",
+    "Paid for March 2026: US$74,576.70.",
+    "The last of these invoices arrived on 5 March 2026.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-D85SH8AJ in funding year 2025, supplier S-F9CVC1 had 2 invoice lines paid, each with the same amount, totaling US$49,717.80. The agreement pays US$24,858.90 per month. US$74,576.70 was paid for March 2026, and the last invoice arrived on 5 March 2026. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 47.2,
+   "read": {
+    "verdict": "change",
+    "reason": "It leaves out that an equal line had been paid before."
+   }
+  },
+  {
+   "id": "R-DWVSPWZ7",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-DWVSPWZ7, funding year 2020, supplier S-N4M932.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$34,088.54.",
+    "The agreement pays US$47,985.00 for each month.",
+    "Paid for January 2021: US$68,702.29.",
+    "The last of these invoices arrived on 25 August 2021.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-DWVSPWZ7, funding year 2020, supplier S-N4M932, 1 invoice line was paid although an equal line had been paid before. The total of the repeated line is US$34,088.54. The agreement pays US$47,985.00 for each month. US$68,702.29 was paid for January 2021. The last of these invoices arrived on 25 August 2021. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 63.7,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-EDP853H4",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-EDP853H4, funding year 2020, supplier S-SMGFRF.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$36,291.88.",
+    "The agreement covers US$0.00 in total.",
+    "Paid for December 2020: US$85,780.80.",
+    "The last of these invoices arrived on 30 May 2021.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-EDP853H4, funding year 2020, supplier S-SMGFRF, 1 invoice line was paid although an equal line had been paid before. The repeated line total is US$36,291.88. The agreement covers US$0.00 in total. US$85,780.80 was paid for December 2020. The last invoice arrived on 30 May 2021. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 44.9,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-F1SS0ZF9",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-F1SS0ZF9, funding year 2021, supplier S-D82ZKZ.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$38,960.00.",
+    "The agreement pays US$6,493.34 for each month.",
+    "Paid for January 2022: US$77,920.00.",
+    "The last of these invoices arrived on 8 June 2022.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-F1SS0ZF9 of funding year 2021, 1 invoice line was paid although an equal line had been paid before. The repeated line total is US$38,960.00. The agreement pays US$6,493.34 per month. US$77,920.00 was paid for January 2022. The last invoice arrived on 8 June 2022. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why this second payment was made.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 33.3,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-G1WBPRAX",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-G1WBPRAX, funding year 2020, supplier S-D2T35F.",
+    "509 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$7,296,363.01.",
+    "The agreement pays US$803,673.27 for each month.",
+    "Paid for March 2021: US$1,301,267.01.",
+    "The last of these invoices arrived on 14 June 2022.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-G1WBPRAX of funding year 2020, 509 invoice lines were paid although an equal line had been paid before. They total US$7,296,363.01. The agreement pays US$803,673.27 per month. US$1,301,267.01 was paid for March 2021. The last invoice arrived on 14 June 2022. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 96.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-GTNM01XM",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-GTNM01XM, funding year 2021, supplier S-ZK47JB.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$32,698.40.",
+    "The agreement pays US$33,577.60 for each month.",
+    "Paid for June 2022: US$65,396.80.",
+    "The last of these invoices arrived on 3 February 2023.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-GTNM01XM of funding year 2021, there is 1 invoice line paid although an equal line had been paid before. The repeated line totals US$32,698.40. The agreement pays US$33,577.60 for each month. US$65,396.80 was paid for June 2022. The last invoice arrived on 3 February 2023. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 57.1,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-H3Q6EKMX",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-H3Q6EKMX, funding year 2018, supplier S-JRQ7BG.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$88,000.00.",
+    "The agreement pays US$47,500.00 for each month.",
+    "Paid for April 2019: US$88,000.00.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-H3Q6EKMX of funding year 2018, 2 invoice lines were paid although an equal line had been paid before. They total US$88,000.00. The agreement pays US$47,500.00 for each month. US$88,000.00 was paid for April 2019. The last of these invoices arrived on 8 July 2019. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 46.6,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-HE0WEMAZ",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-HE0WEMAZ, funding year 2019, supplier S-181QWY.",
+    "39 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$584,877.52.",
+    "The agreement covers US$2,105,132.46 in total.",
+    "Paid for October 2020: US$2,134,547.80.",
+    "The last of these invoices arrived on 4 November 2023.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-HE0WEMAZ, funding year 2019, supplier S-181QWY, 39 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$584,877.52. The agreement covers US$2,105,132.46 in total. US$2,134,547.80 was paid for October 2020. The last of these invoices arrived on 4 November 2023. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these repeated lines were paid.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 50.1,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-HGMYYN5R",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-HGMYYN5R, funding year 2024, supplier S-01TJ4A.",
+    "5 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$314,820.00.",
+    "The agreement pays US$85,860.00 for each month.",
+    "Paid for December 2024: US$377,784.00.",
+    "The last of these invoices arrived on 16 January 2025.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-HGMYYN5R in funding year 2024, supplier S-01TJ4A had 5 invoice lines paid, each with the same amount, totaling US$314,820.00. The agreement pays US$85,860.00 per month. US$377,784.00 was paid for December 2024. The last invoice arrived on 16 January 2025. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 46.6,
+   "read": {
+    "verdict": "change",
+    "reason": "It leaves out that an equal line had been paid before."
+   }
+  },
+  {
+   "id": "R-JXMHMHGH",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-JXMHMHGH, funding year 2018, supplier S-D2T35F.",
+    "78 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$2,502,778.27.",
+    "The agreement pays US$966,271.65 for each month.",
+    "Paid for July 2018: US$2,998,786.34.",
+    "The last of these invoices arrived on 15 September 2020.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-JXMHMHGH of funding year 2018, 78 invoice lines were paid although an equal line had been paid before. They total US$2,502,778.27. The agreement pays US$966,271.65 per month. US$2,998,786.34 was paid for July 2018. The last invoice arrived on 15 September 2020. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these repeated lines were paid.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 106.3,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-K6V2C6J3",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-K6V2C6J3, funding year 2017, supplier S-33YTA9.",
+    "3 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$93,716.80.",
+    "The agreement covers US$492,229.44 in total.",
+    "Paid for October 2017: US$385,419.68.",
+    "The last of these invoices arrived on 15 February 2018.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-K6V2C6J3, funding year 2017, supplier S-33YTA9, 3 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$93,716.80. The agreement covers US$492,229.44 in total. US$385,419.68 was paid for October 2017. The last of these invoices arrived on 15 February 2018. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 63.0,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-KA3ZGZ2S",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-KA3ZGZ2S, funding year 2021, supplier S-MDD617.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$43,179.67.",
+    "The agreement pays US$49,945.50 for each month.",
+    "Paid for April 2022: US$86,359.34.",
+    "The last of these invoices arrived on 4 November 2023.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-KA3ZGZ2S of funding year 2021, there is 1 invoice line paid although an equal line had been paid before. The repeated line totals US$43,179.67. The agreement pays US$49,945.50 for each month. US$86,359.34 was paid for April 2022. The last invoice arrived on 4 November 2023. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 46.1,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-KKRC6HJ7",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-KKRC6HJ7, funding year 2018, supplier S-JRQ7BG.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$88,789.64.",
+    "The agreement pays US$49,969.15 for each month.",
+    "Paid for April 2019: US$88,789.64.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-KKRC6HJ7 of funding year 2018, 2 invoice lines were paid although an equal line had been paid before. They total US$88,789.64. The agreement pays US$49,969.15 for each month. US$88,789.64 was paid for April 2019. The last of these invoices arrived on 8 July 2019. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and your bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 44.3,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-NC7Z450R",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-NC7Z450R, funding year 2022, supplier S-01WDXE.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$33,874.22.",
+    "The agreement pays US$33,874.22 for each month.",
+    "Paid for January 2023: US$67,748.44.",
+    "The last of these invoices arrived on 6 February 2023.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-NC7Z450R of funding year 2022, 1 invoice line was paid although an equal line had been paid before. The total of the repeated line is US$33,874.22. The agreement pays US$33,874.22 for each month. US$67,748.44 was paid for January 2023. The last of these invoices arrived on 6 February 2023. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 32.0,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-ND32C09N",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-ND32C09N, funding year 2018, supplier S-JRQ7BG.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$68,368.37.",
+    "The agreement pays US$66,968.50 for each month.",
+    "Paid for January 2019: US$132,537.11.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-ND32C09N of funding year 2018, 2 invoice lines were paid although an equal line had been paid before. They total US$68,368.37. The agreement pays US$66,968.50 for each month. US$132,537.11 was paid for January 2019. The last of these invoices arrived on 8 July 2019. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 45.0,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-NDMC8V37",
+   "kind": "paid_twice",
+   "to": "the customer",
+   "facts": [
+    "Funding request R-NDMC8V37, funding year 2018, supplier S-H3T222.",
+    "3 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$128,472.67.",
+    "The agreement pays US$32,822.00 for each month.",
+    "Paid for July 2018: US$414,475.27.",
+    "The last of these invoices arrived on 3 August 2021.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-NDMC8V37, funding year 2018, supplier S-H3T222, 3 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$128,472.67. The agreement pays US$32,822.00 per month. US$414,475.27 was paid for July 2018. The last invoice arrived on 3 August 2021. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 59.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-NWZ9WBEC",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-NWZ9WBEC, funding year 2022, supplier S-V6J5JS.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$91,905.09.",
+    "The agreement pays US$15,317.52 for each month.",
+    "Paid for November 2022: US$183,810.18.",
+    "The last of these invoices arrived on 2 June 2023.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-NWZ9WBEC in funding year 2022, supplier S-V6J5JS, 1 invoice line was paid again despite an equal line already being paid before. The repeated line totals US$91,905.09. The agreement pays US$15,317.52 per month. US$183,810.18 was paid for November 2022, and the last invoice arrived on 2 June 2023. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why this second payment was made.",
+    "ask": "Please provide both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 34.8,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-PBE4Z6P7",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-PBE4Z6P7, funding year 2018, supplier S-JRQ7BG.",
+    "4 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$49,222.64.",
+    "The agreement pays US$13,706.45 for each month.",
+    "Paid for April 2019: US$24,612.34.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-PBE4Z6P7, funding year 2018, supplier S-JRQ7BG, 4 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$49,222.64. The agreement pays US$13,706.45 per month. US$24,612.34 was paid for April 2019. The last invoice arrived on 8 July 2019. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 62.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-PJAEWNH9",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-PJAEWNH9, funding year 2018, supplier S-5B34NG.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$33,840.00.",
+    "The agreement pays US$14,280.00 for each month.",
+    "Paid for October 2018: US$67,680.00.",
+    "The last of these invoices arrived on 25 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-PJAEWNH9 in funding year 2018, there is 1 invoice line paid despite an equal line already being paid before. The total of the repeated line is US$33,840.00. The agreement pays US$14,280.00 per month. US$67,680.00 was paid for October 2018. The last invoice arrived on 25 July 2019. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 44.6,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-Q2WES0NR",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-Q2WES0NR, funding year 2023, supplier S-JNE53V.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$42,032.50.",
+    "The agreement pays US$42,032.50 for each month.",
+    "Paid for July 2023: US$84,065.00.",
+    "The last of these invoices arrived on 14 August 2023.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-Q2WES0NR in funding year 2023, supplier S-JNE53V, 1 invoice line was paid although an equal line had been paid before. The total of the repeated line is US$42,032.50. The agreement pays US$42,032.50 for each month. US$84,065.00 was paid for July 2023. The last invoice arrived on 14 August 2023. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 62.4,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-QX4MHAMB",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-QX4MHAMB, funding year 2018, supplier S-JRQ7BG.",
+    "3 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$66,096.40.",
+    "The agreement pays US$24,955.40 for each month.",
+    "Paid for January 2019: US$47,704.92.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-QX4MHAMB of funding year 2018, 3 invoice lines were paid although an equal line had been paid before. They total US$66,096.40. The agreement pays US$24,955.40 per month. US$47,704.92 was paid for January 2019. The last invoice arrived on 8 July 2019. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 43.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-QYWVNMV4",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-QYWVNMV4, funding year 2018, supplier S-JRQ7BG.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$55,466.50.",
+    "The agreement pays US$30,111.39 for each month.",
+    "Paid for January 2019: US$55,466.50.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-QYWVNMV4 of funding year 2018, 2 invoice lines were paid although an equal line had been paid before. They total US$55,466.50. The agreement pays US$30,111.39 per month. US$55,466.50 was paid for January 2019. The last invoice arrived on 8 July 2019. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 56.9,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-RKYN4QRT",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-RKYN4QRT, funding year 2025, supplier S-94PEYH.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$374,582.40.",
+    "The agreement pays US$487,062.40 for each month.",
+    "Paid for April 2026: US$861,644.80.",
+    "The last of these invoices arrived on 10 August 2026.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-RKYN4QRT in funding year 2025, supplier S-94PEYH had 1 invoice line paid despite an equal line already paid before. The repeated line totals US$374,582.40. The agreement pays US$487,062.40 per month. US$861,644.80 was paid for April 2026. The last invoice arrived on 10 August 2026. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why this second payment occurred.",
+    "ask": "Please provide both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 32.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-RXT003T4",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-RXT003T4, funding year 2022, supplier S-TPK42V.",
+    "13 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$104,244.72.",
+    "The agreement pays US$37,400.43 for each month.",
+    "Paid for January 2023: US$1,358,162.03.",
+    "The last of these invoices arrived on 3 August 2023.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-RXT003T4, funding year 2022, supplier S-TPK42V, 13 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$104,244.72. The agreement pays US$37,400.43 per month. US$1,358,162.03 was paid for January 2023. The last invoice arrived on 3 August 2023. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these repeated lines were paid.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 47.1,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-SP7X1ECG",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-SP7X1ECG, funding year 2018, supplier S-5RK89T.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$35,695.57.",
+    "The agreement pays US$35,695.62 for each month.",
+    "Paid for July 2018: US$71,391.19.",
+    "The last of these invoices arrived on 1 October 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-SP7X1ECG of funding year 2018, 1 invoice line was paid although an equal line had been paid before. The total of the repeated line is US$35,695.57. The agreement pays US$35,695.62 for each month. US$71,391.19 was paid for July 2018. The last of these invoices arrived on 1 October 2019. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 47.4,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-VH08T9VQ",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-VH08T9VQ, funding year 2024, supplier S-01TJ4A.",
+    "5 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$171,720.00.",
+    "The agreement pays US$61,056.00 for each month.",
+    "Paid for December 2024: US$206,064.00.",
+    "The last of these invoices arrived on 16 January 2025.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-VH08T9VQ in funding year 2024, supplier S-01TJ4A had 5 invoice lines paid, though an equal line had been paid before. The total of the repeated lines is US$171,720.00. The agreement pays US$61,056.00 per month. US$206,064.00 was paid for December 2024. The last invoice arrived on 16 January 2025. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 47.1,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-VNC7S8R8",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-VNC7S8R8, funding year 2019, supplier S-9J00BD.",
+    "14 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$148,387.14.",
+    "The agreement covers US$958,447.15 in total.",
+    "Paid for October 2019: US$575,861.15.",
+    "The last of these invoices arrived on 11 May 2020.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-VNC7S8R8, funding year 2019, supplier S-9J00BD, 14 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$148,387.14. The agreement covers US$958,447.15 in total. US$575,861.15 was paid for October 2019. The last of these invoices arrived on 11 May 2020. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 49.7,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-VT1Q1X6E",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-VT1Q1X6E, funding year 2020, supplier S-B1G7A4.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$34,983.35.",
+    "The agreement pays US$34,983.40 for each month.",
+    "Paid for October 2020: US$69,966.76.",
+    "The last of these invoices arrived on 28 October 2021.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-VT1Q1X6E in funding year 2020, supplier S-B1G7A4 had one invoice line paid twice, despite an equal line being paid before. The total of the repeated line is US$34,983.35. The agreement pays US$34,983.40 per month. US$69,966.76 was paid for October 2020. The last invoice arrived on 28 October 2021. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 34.2,
+   "read": {
+    "verdict": "change",
+    "reason": "It reads as if there had been three payments."
+   }
+  },
+  {
+   "id": "R-XE0CD5EJ",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-XE0CD5EJ, funding year 2017, supplier S-7Y9X9K.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$47,887.64.",
+    "The agreement pays US$7,981.28 for each month.",
+    "Paid for July 2017: US$95,775.32.",
+    "The last of these invoices arrived on 23 May 2018.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-XE0CD5EJ, funding year 2017, supplier S-7Y9X9K, 1 invoice line was paid although an equal line had been paid before. The total of the repeated line is US$47,887.64. The agreement pays US$7,981.28 per month. US$95,775.32 was paid for July 2017. The last invoice arrived on 23 May 2018. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 47.3,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-XESDFXP5",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-XESDFXP5, funding year 2018, supplier S-JRQ7BG.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$123,744.96.",
+    "The agreement pays US$66,240.00 for each month.",
+    "Paid for April 2019: US$123,744.96.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-XESDFXP5, funding year 2018, supplier S-JRQ7BG, 2 invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$123,744.96. The agreement pays US$66,240.00 for each month. US$123,744.96 was paid for April 2019. The last of these invoices arrived on 8 July 2019. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 35.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-XF61R21K",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-XF61R21K, funding year 2018, supplier S-JRQ7BG.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$67,230.68.",
+    "The agreement pays US$35,929.38 for each month.",
+    "Paid for April 2019: US$67,230.68.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-XF61R21K of funding year 2018, 2 invoice lines were paid although an equal line had been paid before. They total US$67,230.68. The agreement pays US$35,929.38 per month. US$67,230.68 was paid for April 2019. The last invoice arrived on 8 July 2019. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 55.9,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-XFD2D30Z",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-XFD2D30Z, funding year 2022, supplier S-S8267G.",
+    "1 invoice line was paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated line: US$34,524.00.",
+    "The agreement pays US$11,508.00 for each month.",
+    "Paid for December 2022: US$69,024.00.",
+    "The last of these invoices arrived on 25 April 2023.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-XFD2D30Z in funding year 2022, supplier S-S8267G had one invoice line paid twice despite an equal line being paid before. The total of the repeated line is US$34,524.00. The agreement pays US$11,508.00 per month. US$69,024.00 was paid for December 2022, and the last invoice arrived on 25 April 2023. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 47.7,
+   "read": {
+    "verdict": "change",
+    "reason": "It reads as if there had been three payments."
+   }
+  },
+  {
+   "id": "R-XQG8Y7CV",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-XQG8Y7CV, funding year 2018, supplier S-JRQ7BG.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$34,758.72.",
+    "The agreement pays US$18,630.00 for each month.",
+    "Paid for April 2019: US$34,758.72.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-XQG8Y7CV, funding year 2018, supplier S-JRQ7BG. Two invoice lines were paid although an equal line had been paid before. The total of the repeated lines is US$34,758.72. The agreement pays US$18,630.00 for each month. US$34,758.72 was paid for April 2019. The last of these invoices arrived on 8 July 2019. No record on file explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 48.1,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "R-Y40BCCTJ",
+   "kind": "paid_twice",
+   "to": "the supplier",
+   "facts": [
+    "Funding request R-Y40BCCTJ, funding year 2018, supplier S-JRQ7BG.",
+    "2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.",
+    "Total of the repeated lines: US$67,972.60.",
+    "The agreement pays US$39,086.78 for each month.",
+    "Paid for April 2019: US$67,972.60.",
+    "The last of these invoices arrived on 8 July 2019.",
+    "No record on file explains the second payment."
+   ],
+   "draft": {
+    "seen": "For funding request R-Y40BCCTJ of funding year 2018, 2 invoice lines were paid although an equal line had been paid before. They total US$67,972.60. The agreement pays US$39,086.78 per month. US$67,972.60 was paid for April 2019. The last invoice arrived on 8 July 2019. No record explains the second payment.",
+    "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+    "ask": "Please send us both invoices and the supplier's bill for that month."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 44.7,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507001259_00010",
+   "kind": "paid_without_delivery",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507001259, item 00010, supplier vendorID_0507, kind of purchase: Packaging.",
+    "Value of the line: EUR 21,605.",
+    "This line needs a recorded delivery before it is paid.",
+    "No delivery is recorded.",
+    "The invoice was paid on 14 June 2018."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507001259, item 00010, supplier vendorID_0507, kind of purchase: Packaging. Value is EUR 21,605. This line needs a recorded delivery before it is paid. No delivery is recorded. The invoice was paid on 14 June 2018.",
+    "why": "Goods should be paid after they have arrived, and the records do not show a delivery.",
+    "ask": "Please provide the delivery note."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 39.2,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507002401_00010",
+   "kind": "paid_without_delivery",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507002401, item 00010, supplier vendorID_0743, kind of purchase: Pigments & Colorants.",
+    "Value of the line: EUR 28,143.",
+    "This line needs a recorded delivery before it is paid.",
+    "No delivery is recorded.",
+    "The invoice was paid on 29 January 2018."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507002401, item 00010, supplier vendorID_0743, kind of purchase: Pigments & Colorants. Value of the line: EUR 28,143. This line needs a recorded delivery before it is paid. No delivery is recorded. The invoice was paid on 29 January 2018.",
+    "why": "Goods should be paid after arrival, and the records do not show a recorded delivery.",
+    "ask": "Please provide the delivery note."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 32.8,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507006115_00010",
+   "kind": "paid_without_delivery",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507006115, item 00010, supplier vendorID_0159, kind of purchase: Latex & Monomers.",
+    "Value of the line: EUR 44,442.",
+    "This line needs a recorded delivery before it is paid.",
+    "No delivery is recorded.",
+    "The invoice was paid on 26 April 2018."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507006115, item 00010, supplier vendorID_0159, kind of purchase: Latex & Monomers. Value of the line: EUR 44,442. This line needs a recorded delivery before it is paid. No delivery is recorded. The invoice was paid on 26 April 2018.",
+    "why": "Goods should be paid after arrival, and the records do not show a recorded delivery.",
+    "ask": "Please provide the delivery note."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 41.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507013748_00020",
+   "kind": "paid_without_delivery",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507013748, item 00020, supplier vendorID_0963, kind of purchase: Titanium Dioxides.",
+    "Value of the line: EUR 31,218.",
+    "This line needs a recorded delivery before it is paid.",
+    "No delivery is recorded.",
+    "The invoice was paid on 30 August 2018."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507013748, item 00020, supplier vendorID_0963, kind of purchase: Titanium Dioxides. Value is EUR 31,218. This line needs a recorded delivery before it is paid. No delivery is recorded. The invoice was paid on 30 August 2018.",
+    "why": "Goods should be paid after arrival, and the records do not show a delivery note.",
+    "ask": "Please provide the delivery note."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 21.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507019478_00010",
+   "kind": "paid_without_delivery",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507019478, item 00010, supplier vendorID_1168, kind of purchase: Commodity Resins.",
+    "Value of the line: EUR 41,915.",
+    "This line needs a recorded delivery before it is paid.",
+    "No delivery is recorded.",
+    "The invoice was paid on 24 May 2018."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507019478, item 00010, supplier vendorID_1168, kind of purchase: Commodity Resins. Value is EUR 41,915. This line needs a recorded delivery before it is paid. No delivery is recorded. The invoice was paid on 24 May 2018.",
+    "why": "Goods should be paid after arrival, and the records do not show a recorded delivery.",
+    "ask": "Please provide the delivery note."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 31.9,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507021226_00010",
+   "kind": "paid_without_delivery",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507021226, item 00010, supplier vendorID_0184, kind of purchase: Latex & Monomers.",
+    "Value of the line: EUR 43,318.",
+    "This line needs a recorded delivery before it is paid.",
+    "No delivery is recorded.",
+    "The invoice was paid on 28 June 2018."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507021226, item 00010, supplier vendorID_0184, kind of purchase: Latex & Monomers. Value is EUR 43,318. This line needs a recorded delivery before it is paid. No delivery is recorded. The invoice was paid on 28 June 2018.",
+    "why": "Goods should be paid after arrival, and the records do not show a delivery.",
+    "ask": "Please provide the delivery note."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 31.1,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507032353_00020",
+   "kind": "paid_without_delivery",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507032353, item 00020, supplier vendorID_0042, kind of purchase: Additives.",
+    "Value of the line: EUR 58,815.",
+    "This line needs a recorded delivery before it is paid.",
+    "No delivery is recorded.",
+    "The invoice was paid on 6 September 2018."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507032353, item 00020, from supplier vendorID_0042, has a value of EUR 58,815. The invoice was paid on 6 September 2018. There is no recorded delivery for this line.",
+    "why": "Goods should be paid after arrival, and the records do not show a delivery note.",
+    "ask": "Please provide the delivery note for this line."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 29.4,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507037839_00010",
+   "kind": "paid_without_delivery",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507037839, item 00010, supplier vendorID_0184, kind of purchase: Latex & Monomers.",
+    "Value of the line: EUR 43,665.",
+    "This line needs a recorded delivery before it is paid.",
+    "No delivery is recorded.",
+    "The invoice was paid on 5 July 2018."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507037839, item 00010, from supplier vendorID_0184 has a value of EUR 43,665. The line needs a recorded delivery before it is paid, but no delivery is recorded. The invoice was paid on 5 July 2018.",
+    "why": "Goods should be paid after arrival, and the records do not show a delivery.",
+    "ask": "Please provide the delivery note."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 20.7,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4508058818_00010",
+   "kind": "paid_without_delivery",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4508058818, item 00010, supplier vendorID_0812, kind of purchase: Additives.",
+    "Value of the line: EUR 33,396.",
+    "This line needs a recorded delivery before it is paid.",
+    "No delivery is recorded.",
+    "The invoice was paid on 4 January 2019."
+   ],
+   "draft": {
+    "seen": "Purchase line 4508058818, item 00010, supplier vendorID_0812, kind of purchase: Additives. Value is EUR 33,396. This line needs a recorded delivery before it is paid. No delivery is recorded. The invoice was paid on 4 January 2019.",
+    "why": "Goods should be paid after arrival, and the records do not show a recorded delivery.",
+    "ask": "Please provide the delivery note."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 39.3,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4508063843_00010",
+   "kind": "paid_without_delivery",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4508063843, item 00010, supplier vendorID_0305, kind of purchase: Additives.",
+    "Value of the line: EUR 29,531.",
+    "This line needs a recorded delivery before it is paid.",
+    "No delivery is recorded.",
+    "The invoice was paid on 14 January 2019."
+   ],
+   "draft": {
+    "seen": "Purchase line 4508063843, item 00010, supplier vendorID_0305, kind of purchase: Additives. Value is EUR 29,531. This line needs a recorded delivery before it is paid. No delivery is recorded. The invoice was paid on 14 January 2019.",
+    "why": "Goods should be paid after arrival, and the records do not show a delivery.",
+    "ask": "Please provide the delivery note."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 30.2,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "2000000047_00001",
+   "kind": "records_and_releases",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 2000000047, item 00001, supplier vendorID_0034, kind of purchase: Logistics.",
+    "Value of the line: EUR 649,519.",
+    "Account user_015 recorded the invoice on 19 February 2018, 10:44.",
+    "The payment was blocked. The same account removed the block."
+   ],
+   "draft": {
+    "seen": "Purchase line 2000000047, item 00001, supplier vendorID_0034, kind of purchase: Logistics. Value is EUR 649,519. Account user_015 recorded the invoice on 19 February 2018, 10:44. The payment was blocked. The same account removed the block.",
+    "why": "A blocked invoice should be released by somebody else, and the records do not show that another person released it.",
+    "ask": "Please provide the reason for the block and what was checked before it was removed."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 35.3,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "2000000100_00001",
+   "kind": "records_and_releases",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 2000000100, item 00001, supplier vendorID_0053, kind of purchase: Marketing.",
+    "Value of the line: EUR 7,815,013.",
+    "Account user_015 recorded the invoice on 19 February 2018, 14:19.",
+    "The payment was blocked. The same account removed the block."
+   ],
+   "draft": {
+    "seen": "Purchase line 2000000100, item 00001, supplier vendorID_0053, kind of purchase: Marketing. Value of the line: EUR 7,815,013. Account user_015 recorded the invoice on 19 February 2018, 14:19. The payment was blocked. The same account removed the block.",
+    "why": "A blocked invoice should be released by somebody else, and the records do not show that another person released it.",
+    "ask": "Please provide the reason of the block and what was checked before it was removed."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 26.2,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507000430_00010",
+   "kind": "records_and_releases",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507000430, item 00010, supplier vendorID_0201, kind of purchase: Logistics.",
+    "Value of the line: EUR 3,348,498.",
+    "Account user_015 recorded the invoice on 12 January 2018, 11:34.",
+    "The payment was blocked. The same account removed the block."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507000430, item 00010, supplier vendorID_0201, kind of purchase: Logistics. Value is EUR 3,348,498. Account user_015 recorded the invoice on 12 January 2018, 11:34. The payment was blocked. The same account removed the block.",
+    "why": "A blocked invoice should be released by somebody else, and the records do not show that another person released it.",
+    "ask": "Please provide the reason of the block and what was checked before it was removed."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 37.5,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507000440_00010",
+   "kind": "records_and_releases",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507000440, item 00010, supplier vendorID_0207, kind of purchase: Logistics.",
+    "Value of the line: EUR 529,589.",
+    "Account user_015 recorded the invoice on 12 January 2018, 11:54.",
+    "The payment was blocked. The same account removed the block."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507000440, item 00010, from supplier vendorID_0207, kind of purchase: Logistics, has a value of EUR 529,589. Account user_015 recorded the invoice on 12 January 2018, 11:54. The payment was blocked. The same account removed the block.",
+    "why": "A blocked invoice should be released by somebody else, and the records do not show that another person released it.",
+    "ask": "Please provide the reason for the block and what was checked before it was removed."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 46.9,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507000449_00060",
+   "kind": "records_and_releases",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507000449, item 00060, supplier vendorID_0213, kind of purchase: Logistics.",
+    "Value of the line: EUR 405,212.",
+    "Account user_006 recorded the invoice on 1 February 2018, 11:16.",
+    "The payment was blocked. The same account removed the block."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507000449, item 00060, from supplier vendorID_0213, kind of purchase: Logistics. The value is EUR 405,212. Account user_006 recorded the invoice on 1 February 2018, 11:16. The payment was blocked. The same account removed the block.",
+    "why": "A blocked invoice should be released by somebody else, and the records do not show that another person released it.",
+    "ask": "Please provide the reason for the block and what was checked before it was removed."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 24.9,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507000684_00010",
+   "kind": "records_and_releases",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507000684, item 00010, supplier vendorID_0330, kind of purchase: Logistics.",
+    "Value of the line: EUR 3,550,704.",
+    "Account user_015 recorded the invoice on 4 May 2018, 17:32.",
+    "The payment was blocked. The same account removed the block."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507000684, item 00010, from supplier vendorID_0330, kind of purchase: Logistics. Value is EUR 3,550,704. Account user_015 recorded the invoice on 4 May 2018, 17:32. The payment was blocked. The same account removed the block.",
+    "why": "A blocked invoice should be released by somebody else, and the records do not show that another person released it.",
+    "ask": "Please provide the reason for the block and what was checked before it was removed."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 37.3,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507003964_00010",
+   "kind": "records_and_releases",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507003964, item 00010, supplier vendorID_0877, kind of purchase: Logistics.",
+    "Value of the line: EUR 1,329,794.",
+    "Account user_006 recorded the invoice on 9 February 2018, 14:14.",
+    "The payment was blocked. The same account removed the block."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507003964, item 00010, supplier vendorID_0877, kind of purchase: Logistics. Value of the line: EUR 1,329,794. Account user_006 recorded the invoice on 9 February 2018, 14:14. The payment was blocked. The same account removed the block.",
+    "why": "A blocked invoice should be released by somebody else, and the records do not show that another person released it.",
+    "ask": "Please provide the reason of the block and what was checked before it was removed."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 25.4,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507007881_00010",
+   "kind": "records_and_releases",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507007881, item 00010, supplier vendorID_1015, kind of purchase: Logistics.",
+    "Value of the line: EUR 601,021.",
+    "Account user_015 recorded the invoice on 21 March 2018, 11:07.",
+    "The payment was blocked. The same account removed the block."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507007881, item 00010, supplier vendorID_1015, kind of purchase: Logistics. Value of the line: EUR 601,021. Account user_015 recorded the invoice on 21 March 2018, 11:07. The payment was blocked. The same account removed the block.",
+    "why": "A blocked invoice should be released by somebody else, and the records do not show that another person released it.",
+    "ask": "Please provide the reason for the block and what was checked before it was removed."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 36.7,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507007947_00010",
+   "kind": "records_and_releases",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507007947, item 00010, supplier vendorID_1074, kind of purchase: Logistics.",
+    "Value of the line: EUR 1,758,031.",
+    "Account user_015 recorded the invoice on 25 April 2018, 12:47.",
+    "The payment was blocked. The same account removed the block."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507007947, item 00010, supplier vendorID_1074, kind of purchase: Logistics. Value is EUR 1,758,031. Account user_015 recorded the invoice on 25 April 2018, 12:47. The payment was blocked. The same account removed the block.",
+    "why": "A blocked invoice should be released by somebody else, and the records do not show that another person released it.",
+    "ask": "Please provide the reason of the block and what was checked before it was removed."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 47.2,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  },
+  {
+   "id": "4507027474_00010",
+   "kind": "records_and_releases",
+   "to": "the head of accounts payable",
+   "facts": [
+    "Purchase line 4507027474, item 00010, supplier vendorID_1442, kind of purchase: Logistics.",
+    "Value of the line: EUR 372,741.",
+    "Account user_015 recorded the invoice on 9 May 2018, 10:14.",
+    "The payment was blocked. The same account removed the block."
+   ],
+   "draft": {
+    "seen": "Purchase line 4507027474, item 00010, supplier vendorID_1442, kind of purchase: Logistics. Value of the line: EUR 372,741. Account user_015 recorded the invoice on 9 May 2018, 10:14. The payment was blocked. The same account removed the block.",
+    "why": "A blocked invoice should be released by somebody else, and the records do not show that another person released it.",
+    "ask": "Please provide the reason of the block and what was checked before it was removed."
+   },
+   "failed": {
+    "numbers": [],
+    "accuse": [],
+    "missing": [],
+    "guesses": []
+   },
+   "passed": true,
+   "seconds": 36.0,
+   "read": {
+    "verdict": "fine",
+    "reason": ""
+   }
+  }
+ ],
+ "read": {
+  "change": 22,
+  "fine": 78,
+  "kinds": {
+   "more_invoices_than_deliveries": {
+    "drafts": 10,
+    "fine": 3,
+    "allowed": false
+   },
+   "one_account_orders_and_receives": {
+    "drafts": 10,
+    "fine": 0,
+    "allowed": false
+   },
+   "order_after_invoice": {
+    "drafts": 10,
+    "fine": 10,
+    "allowed": true
+   },
+   "paid_twice": {
+    "drafts": 50,
+    "fine": 45,
+    "allowed": true
+   },
+   "paid_without_delivery": {
+    "drafts": 10,
+    "fine": 10,
+    "allowed": true
+   },
+   "records_and_releases": {
+    "drafts": 10,
+    "fine": 10,
+    "allowed": true
+   }
+  },
+  "allowed_kinds": 4
+ },
+ "sentence": "All 100 drafts passed the checks. Then every draft was read, and 22 needed another sentence. So it may write 4 of 6 kinds of letters, and a person reads each one."
+}

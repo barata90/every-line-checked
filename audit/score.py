@@ -73,14 +73,14 @@ def reconcile(con):
 
 LEVELS = [
     ("repeated", "Every repeated line is a mistake", "The highest answer. It counts each repeated line in full."),
-    ("above_month", "Only the part above the agreed cost of that month", "If no monthly cost was agreed, the whole line counts."),
+    ("above_month", "Only the part above the agreed cost of that month", "If a bill is not for a month, the whole line counts."),
     ("above_year", "Only the part above the agreed cost of the whole year", "The lowest answer. A month that was billed twice stays hidden if another month was never billed."),
 ]
 PATTERNS = {
     "More was paid than agreed for the whole year": "Ask for the money above the agreement. This is the clearest case.",
     "Another month was never paid": "Ask which month the second line is for. It may carry a wrong date.",
     "The month is above the agreement, the year is not": "Ask for both bills, and for the list of places behind the equal lines.",
-    "No monthly cost was agreed": "Ask for both invoices and for the proof of delivery.",
+    "The bill is not for a month": "Ask for both invoices and for the proof of delivery.",
 }
 
 

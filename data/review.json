@@ -224,8 +224,8 @@
    "above_year": 0.0,
    "months_paid": 12,
    "empty_months": 0.0,
-   "pattern": "No monthly cost was agreed",
-   "ask": "Ask for both invoices and for the proof of delivery.",
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "August 2019",
@@ -341,7 +341,7 @@
    "above_year": 0.0,
    "months_paid": 3,
    "empty_months": 9.0,
-   "pattern": "No monthly cost was agreed",
+   "pattern": "The bill is not for a month",
    "ask": "Ask for both invoices and for the proof of delivery.",
    "months": [
     {
@@ -1290,7 +1290,7 @@
    "above_year": 2670.73,
    "months_paid": 9,
    "empty_months": 3.0,
-   "pattern": "No monthly cost was agreed",
+   "pattern": "The bill is not for a month",
    "ask": "Ask for both invoices and for the proof of delivery.",
    "months": [
     {
@@ -3522,7 +3522,7 @@
    "above_year": 0.0,
    "months_paid": 11,
    "empty_months": 1.0,
-   "pattern": "No monthly cost was agreed",
+   "pattern": "The bill is not for a month",
    "ask": "Ask for both invoices and for the proof of delivery.",
    "months": [
     {
@@ -4070,7 +4070,7 @@
    "above_year": 0.0,
    "months_paid": 4,
    "empty_months": 8.0,
-   "pattern": "No monthly cost was agreed",
+   "pattern": "The bill is not for a month",
    "ask": "Ask for both invoices and for the proof of delivery.",
    "months": [
     {

@@ -41,39 +41,39 @@
     "id": "findings",
     "text": "The number of findings is right in at least 95% of the reports",
     "at_least": 0.95,
-    "value": null,
-    "passed": null
+    "value": 0.972972972972973,
+    "passed": true
    },
    {
     "id": "amounts",
     "text": "Both amounts are right in at least 95% of the reports",
     "at_least": 0.95,
-    "value": null,
-    "passed": null
+    "value": 0.8348348348348348,
+    "passed": false
    },
    {
     "id": "passed",
     "text": "Of the answers that pass the automatic checks, at least 99% are fully right",
     "at_least": 0.99,
-    "value": null,
-    "passed": null
+    "value": 0.921146953405018,
+    "passed": false
    },
    {
     "id": "worst_programme",
     "text": "No programme with 20 reports or more is below 90% for the number of findings",
     "at_least": 0.9,
-    "value": null,
-    "passed": null
+    "value": 0.9473684210526315,
+    "passed": true
    },
    {
     "id": "repeat",
     "text": "Asked again with the examples in another order, at least 95% of the answers stay the same",
     "at_least": 0.95,
-    "value": null,
-    "passed": null
+    "value": 0.96,
+    "passed": true
    }
   ],
-  "run": false,
+  "run": true,
   "approved": false
  },
  "draft": {
@@ -83,25 +83,35 @@
     "id": "numbers",
     "text": "At most 1% of the drafts hold a number that is not in the evidence",
     "at_most": 0.01,
-    "value": null,
-    "passed": null
+    "value": 0.0,
+    "passed": true
    },
    {
     "id": "accuse",
     "text": "No draft calls the case fraud, theft, an error or a finding",
     "at_most": 0.0,
-    "value": null,
-    "passed": null
+    "value": 0.0,
+    "passed": true
    },
    {
     "id": "complete",
     "text": "At least 95% of the drafts say what was seen, what the rule is and what is asked for",
     "at_least": 0.95,
-    "value": null,
-    "passed": null
+    "value": 1.0,
+    "passed": true
    }
   ],
-  "run": false,
-  "approved": false
+  "run": true,
+  "approved": true,
+  "allowed": [
+   "order_after_invoice",
+   "paid_twice",
+   "paid_without_delivery",
+   "records_and_releases"
+  ],
+  "not_allowed": [
+   "more_invoices_than_deliveries",
+   "one_account_orders_and_receives"
+  ]
  }
 }

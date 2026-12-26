@@ -58,7 +58,8 @@ def pilots():
     }
     out = []
     for key, x in v.items():
-        stamp = '<span class="stamp yes">Approved, with a person</span>' if x["approved"] else '<span class="stamp no">Not approved</span>' if x["run"] else '<span class="stamp wait-for">Test is running</span>'
+        some = f" for {len(x['allowed'])} of {len(x['allowed']) + len(x['not_allowed'])} kinds" if x.get("not_allowed") else ""
+        stamp = f'<span class="stamp yes">Approved{some}, with a person</span>' if x["approved"] else '<span class="stamp no">Not approved</span>' if x["run"] else '<span class="stamp wait-for">Test is running</span>'
         met = sum(bool(a["passed"]) for a in x["limits"])
         why = words[key][1] or said(key)
         out.append(f"<div><h3>{x['name']}</h3><p>{words[key][0]}</p>{stamp}<p class='small'>{met} of {len(x['limits'])} limits met. {why}</p></div>")
@@ -121,7 +122,7 @@ def main():
 <div class="head"><h2>How much could be lost? It depends on one assumption.</h2><p>A repeated line is not always a loss. So the amount is counted three times, each time with a different assumption, and all three are written down.</p></div>
 <div><div class="choices" role="radiogroup" aria-label="Assumption" id="levels">{levels(r)}</div>
 <div class="says" id="levels-says" aria-live="polite" style="margin-top:22px"></div>
-<div class="scroll" style="margin-top:30px"><table class="bars" id="patterns"><caption>What kind of question is it?</caption><thead><tr><th scope="col">What the records show</th><th scope="col" class="r">Requests</th><th scope="col" class="r">Amount</th></tr></thead><tbody></tbody></table></div></div>
+<div class="scroll" style="margin-top:30px"><table class="bars folds" id="patterns"><caption>What kind of question is it?</caption><thead><tr><th scope="col">What the records show</th><th scope="col" class="r">Requests</th><th scope="col" class="r">Amount</th></tr></thead><tbody></tbody></table></div></div>
 </div></section>
 
 <section><div class="wrap split">

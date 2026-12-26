@@ -1,0 +1,131 @@
+{
+ "ran": "2026-12-26",
+ "machine": "A rented computer with 4 processor cores and no graphics card (GitHub Actions)",
+ "sent_elsewhere": "Nothing. The model file was downloaded to that computer, and the documents were read there.",
+ "model": {
+  "name": "Granite 4.2, 3 billion parameters",
+  "maker": "IBM",
+  "licence": "Apache 2.0",
+  "size": "4 bits per parameter, a file of 2.2 GB",
+  "url": "https://huggingface.co/ibm-granite/granite-4.2-3b-GGUF"
+ },
+ "choice": [
+  {
+   "model": "Granite 4.2, 3 billion parameters",
+   "reports": 40,
+   "findings": 1.0,
+   "amounts": 0.9,
+   "right": 0.9
+  },
+  {
+   "model": "Ministral 3, 3 billion parameters",
+   "reports": 40,
+   "findings": 0.95,
+   "amounts": 0.875,
+   "right": 0.85
+  }
+ ],
+ "limits": {
+  "findings": 0.972972972972973,
+  "amounts": 0.8348348348348348,
+  "passed": 0.921146953405018,
+  "worst_programme": 0.9473684210526315,
+  "repeat": 0.96
+ },
+ "summary": {
+  "reports": 333,
+  "findings": 0.972972972972973,
+  "effect": 0.9039039039039038,
+  "recovery": 0.8918918918918919,
+  "amounts": 0.8348348348348348,
+  "right": 0.8258258258258259,
+  "passed": 279,
+  "passed_share": 0.8378378378378378,
+  "passed_right": 0.921146953405018,
+  "passed_findings": 0.985663082437276,
+  "programmes": {
+   "E-Rate": {
+    "reports": 158,
+    "findings": 0.9746835443037974,
+    "amounts": 0.8544303797468354,
+    "right": 0.8544303797468354
+   },
+   "High Cost": {
+    "reports": 76,
+    "findings": 0.9473684210526315,
+    "amounts": 0.75,
+    "right": 0.7105263157894737
+   },
+   "Lifeline": {
+    "reports": 33,
+    "findings": 1.0,
+    "amounts": 0.8181818181818182,
+    "right": 0.8181818181818182
+   },
+   "Rural Health Care": {
+    "reports": 64,
+    "findings": 0.984375,
+    "amounts": 0.890625,
+    "right": 0.890625
+   },
+   "Supply Chain": {
+    "reports": 2,
+    "findings": 1.0,
+    "amounts": 1.0,
+    "right": 1.0
+   }
+  },
+  "seconds": 58.15735735735736
+ },
+ "fates": {
+  "right and passed": 257,
+  "wrong and stopped": 36,
+  "right and stopped": 18,
+  "wrong and passed": 22
+ },
+ "repeated": 100,
+ "miscounted": {
+  "all": 9,
+  "no_answer": 3,
+  "report_agrees_with_model": 6,
+  "list": [
+   {
+    "report": "HC2017LR004",
+    "report_says": "13",
+    "table_says": "12",
+    "what_the_report_says": "thirteen detailed audit findings, and findings 1 to 13 stand in its table"
+   },
+   {
+    "report": "HC2017LR029",
+    "report_says": "9",
+    "table_says": "8",
+    "what_the_report_says": "nine detailed audit findings, but only findings 1 to 8 stand in its table"
+   },
+   {
+    "report": "HC2019LR003",
+    "report_says": "0",
+    "table_says": "1",
+    "what_the_report_says": "no finding, and one other matter"
+   },
+   {
+    "report": "HC2022LR031",
+    "report_says": "0",
+    "table_says": "1",
+    "what_the_report_says": "no finding, and one other matter"
+   },
+   {
+    "report": "SL2017LR072",
+    "report_says": "3",
+    "table_says": "1",
+    "what_the_report_says": "three detailed audit findings, and findings 1 to 3 stand in its text"
+   },
+   {
+    "report": "SL2018LR005",
+    "report_says": "2",
+    "table_says": "3",
+    "what_the_report_says": "two detailed audit findings, and findings 1 and 2 stand in its text"
+   }
+  ]
+ },
+ "sentence": "It counts the findings right in 97% of 333 reports, but it copies a wrong amount in 17 of 100. So it stays switched off."
+}

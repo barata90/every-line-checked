@@ -45,6 +45,10 @@ def verdicts():
             passed = None if v is None else (v >= x["at_least"] if "at_least" in x else v <= x["at_most"])
             rows.append(x | {"value": v, "passed": passed})
         out[key] = {"name": limits[key]["name"], "limits": rows, "run": bool(got), "approved": bool(got) and all(r["passed"] for r in rows)}
+    # A limit can be met and still not be enough. Reading every draft showed two kinds of letters that no check had stopped.
+    if out["draft"]["approved"]:
+        kinds = json.loads((DATA / "ai" / "draft.json").read_text())["read"]["kinds"]
+        out["draft"] |= {"allowed": [k for k, v in kinds.items() if v["allowed"]], "not_allowed": [k for k, v in kinds.items() if not v["allowed"]]}
     return out
 
 

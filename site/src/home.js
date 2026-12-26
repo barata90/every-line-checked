@@ -1,4 +1,4 @@
-import { $, $$, calm, day, days, esc, exact, fewest, json, many, month, n, pct, says, usd } from './lib/say.js';
+import { $, $$, calm, day, days, esc, exact, fewest, json, many, month, n, onResize, pct, says, usd, width } from './lib/say.js';
 import { at, HEX, lineAt, Sheet } from './lib/paper.js';
 
 const NAMES = ['no question', 'refused or reduced by the reviewer', 'repeated, a record explains it', 'repeated, cannot be checked', 'a question to ask'];
@@ -269,7 +269,7 @@ function cases(data) {
     $$('button', steps).forEach((b, i) => b.addEventListener('click', () => ((now = i), show())));
     box.innerHTML = `<h3>${esc(k.title)}</h3><dl class="facts">${k.facts(c).map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>
       ${given ? '<div class="says" aria-live="polite"></div>' : ''}
-      <div class="row">${given ? (now < order.length - 1 ? '<button type="button" class="main" data-next>Next case</button>' : '<button type="button" data-again>Start again</button>') : '<button type="button" class="main" data-a="ask">Ask about it</button><button type="button" data-a="leave">Leave it</button>'}</div>`;
+      <div class="row">${given ? (now < order.length - 1 ? '<button type="button" class="main" data-next>Next case</button>' : '<button type="button" data-again>Start again</button>') : '<button type="button" data-a="ask">Ask about it</button><button type="button" data-a="leave">Leave it</button>'}</div>`;
     if (given) says($('.says', box), k.main, [`${given === k.right ? 'You decided the same.' : `You chose to ${given === 'ask' ? 'ask about it' : 'leave it'}.`} ${k.why(c, data)}`]);
     $$('[data-a]', box).forEach((b) =>
       b.addEventListener('click', () => {
@@ -314,7 +314,7 @@ function exposure({ exposure: { levels, patterns, back } }) {
       ],
       `${now.note} The range goes from ${usd(by('above_year').money)} to ${usd(high.money)}. Only the invoices can make it smaller. ${usd(back)} of the same kind has already been paid back, so the test does find real mistakes.`,
     );
-    body.innerHTML = patterns.map((p) => `<tr><td><b>${esc(p.pattern)}</b><br>${esc(p.ask)}</td><td class="r">${n(p.requests)}</td><td class="r">${usd(p[id])}</td></tr>`).join('');
+    body.innerHTML = patterns.map((p) => `<tr><td><b>${esc(p.pattern)}</b><br>${esc(p.ask)}</td><td class="r">${n(p.requests)} requests</td><td class="r">${usd(p[id])}</td></tr>`).join('');
   };
   $$('#levels input').forEach((b) => b.addEventListener('change', draw));
   draw();
@@ -322,15 +322,17 @@ function exposure({ exposure: { levels, patterns, back } }) {
 
 /* ---------------------------------------------------------------- is the control getting worse? */
 
+let mode = 'all';
 function trend(data) {
   const [box, text] = [$('#trend'), $('#trend-says')];
-  const [w, h, l, r, t, b] = [760, 380, 52, 22, 26, 40];
+  const w = width(box, 760);
+  const [h, l, r, t, b] = [w < 520 ? 300 : 380, 46, 20, 30, 34];
   const rows = data.trend.map((y) => ({ year: y.y, all: y.stopped / y.n, fair: y.unexplained_stopped / y.unexplained, n: { all: y.n, fair: y.unexplained }, s: { all: y.stopped, fair: y.unexplained_stopped } }));
   const x = (i) => l + (i * (w - l - r)) / (rows.length - 1);
   const y = (v) => t + (1 - (v - 0.4) / 0.6) * (h - t - b);
-  let mode = 'all';
+  const each = (w - l - r) / (rows.length - 1) < 44 ? 2 : 1;
   const path = (k) => rows.map((d, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)} ${y(d[k]).toFixed(1)}`).join('');
-  box.innerHTML = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="trend-says">${[0.4, 0.6, 0.8, 1].map((v) => `<path d="M${l} ${y(v)}H${w - r}" stroke="#bcd6c5"/><text x="${l - 10}" y="${y(v) + 5}" text-anchor="end">${v * 100}%</text>`).join('')}${rows.map((d, i) => `<text x="${x(i)}" y="${h - 12}" text-anchor="middle">${d.year}</text>`).join('')}
+  box.innerHTML = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="trend-says">${[0.4, 0.6, 0.8, 1].map((v) => `<path d="M${l} ${y(v)}H${w - r}" stroke="#bcd6c5"/><text x="${l - 10}" y="${y(v) + 5}" text-anchor="end">${v * 100}%</text>`).join('')}${rows.map((d, i) => (i % each ? '' : `<text x="${x(i)}" y="${h - 8}" text-anchor="middle">${d.year}</text>`)).join('')}
     <path class="ghost" fill="none" stroke="#a9d3b9" stroke-width="3"/><path class="line" fill="none" stroke-width="4" stroke-linejoin="round"/>${rows.map((_, i) => `<g class="pt" data-i="${i}"><rect x="${x(i) - 30}" y="${t}" width="60" height="${h - t - b}" fill="transparent"/><circle r="6.5" stroke="#fff" stroke-width="2.5"/><text text-anchor="middle" font-weight="700" style="fill:#0d3324"></text></g>`).join('')}</svg><div class="tip" hidden></div>`;
   const tip = $('.tip', box);
   const current = rows.map((d) => d.all);
@@ -342,7 +344,7 @@ function trend(data) {
       $('circle', g).setAttribute('cy', y(current[i]));
       $('text', g).setAttribute('x', x(i));
       $('text', g).setAttribute('y', y(current[i]) - 15);
-      $('text', g).textContent = pct(rows[i][mode]);
+      $('text', g).textContent = i % each && i !== rows.length - 1 ? '' : pct(rows[i][mode]);
     });
   };
   const go = (next) => {
@@ -382,8 +384,8 @@ function trend(data) {
     g.addEventListener('pointerenter', show);
     g.addEventListener('pointerleave', () => (tip.hidden = true));
   });
-  $$('[data-trend]').forEach((bt) => bt.addEventListener('click', () => go(bt.dataset.trend)));
-  go('all');
+  $$('[data-trend]').forEach((bt) => (bt.onclick = () => go(bt.dataset.trend)));
+  go(mode);
 }
 
 wall();
@@ -392,4 +394,5 @@ json('/data/home.json').then((data) => {
   cases(data);
   exposure(data);
   trend(data);
+  onResize(() => trend(data));
 });
