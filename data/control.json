@@ -1,0 +1,132 @@
+{
+ "checked": "2026-12-26T02:17+00:00",
+ "invoices": {
+  "table": "jpiu-tj8h",
+  "column": "approved_inv_line_amt",
+  "publisher": {
+   "rows": 3258830,
+   "sum": "23187759625.48"
+  },
+  "here": {
+   "rows": 3258830,
+   "sum": "23187759625.48"
+  },
+  "equal": true,
+  "files": [
+   {
+    "file": "part_000.csv",
+    "rows": 250000,
+    "sha256": "b490c735ecdc0814520e8b2f379416734e83aa20823a1e4e591682117b7beb3a"
+   },
+   {
+    "file": "part_001.csv",
+    "rows": 250000,
+    "sha256": "7836264b81c3f9351e65c29ec9c2688062c4f2236befd3f582a780f394833468"
+   },
+   {
+    "file": "part_002.csv",
+    "rows": 250000,
+    "sha256": "3dadfac504bb20a58024b1969c404cb9b40ba1d910e20540f6b3972209f5fdf0"
+   },
+   {
+    "file": "part_003.csv",
+    "rows": 250000,
+    "sha256": "ffaf4a91aed32d3af53bf63dccfec0c431e36a53e0f8861d9f2f19ad92be797d"
+   },
+   {
+    "file": "part_004.csv",
+    "rows": 250000,
+    "sha256": "e1a8e7efaeb1b7f2d64aee42391e8c001758f4f742397d8199e4aa38c3b0396d"
+   },
+   {
+    "file": "part_005.csv",
+    "rows": 250000,
+    "sha256": "e3e2987674e98135c694d09b7544947607fc313362a9a062c014989ec8f45145"
+   },
+   {
+    "file": "part_006.csv",
+    "rows": 250000,
+    "sha256": "897adf09e492ed6274949bf1e7fe3a014e692f60e86864dd320d05675bd21a37"
+   },
+   {
+    "file": "part_007.csv",
+    "rows": 250000,
+    "sha256": "84be7333cf6224a7f933b9f956921575ffa12a15328847440658ed37941e2834"
+   },
+   {
+    "file": "part_008.csv",
+    "rows": 250000,
+    "sha256": "ab7b6f8586061dcd30296cc1587fc10fa2a2c15a52801dc3b381477f7646647b"
+   },
+   {
+    "file": "part_009.csv",
+    "rows": 250000,
+    "sha256": "6d07f870765c2329bed59aca544b8cb14b88861cc4c06bd834d917a85dc5a413"
+   },
+   {
+    "file": "part_010.csv",
+    "rows": 250000,
+    "sha256": "b8f53b107a19a8498e97581f19de1b0c259290e20aaebb2e94f0a6920556bf12"
+   },
+   {
+    "file": "part_011.csv",
+    "rows": 250000,
+    "sha256": "29e2f1884220490693ac482031144bf5b4eef0e7437da5889a60bcc0f193e0c2"
+   },
+   {
+    "file": "part_012.csv",
+    "rows": 250000,
+    "sha256": "9a3beeb9bc564a67ac7fffcb2e9947af570eaeb7bc088978bd0b64ff7c612ad4"
+   },
+   {
+    "file": "part_013.csv",
+    "rows": 8830,
+    "sha256": "859cba6885498134406595d573c9eaa76e9f10fe2ec4bb317e5e48f50866eb11"
+   }
+  ]
+ },
+ "agreements": {
+  "table": "qdmp-ygft",
+  "column": "total_authorized_disbursement",
+  "publisher": {
+   "rows": 656641,
+   "sum": "19895271111.85"
+  },
+  "here": {
+   "rows": 656641,
+   "sum": "19895271111.85"
+  },
+  "equal": true,
+  "files": [
+   {
+    "file": "part_000.csv",
+    "rows": 200000,
+    "sha256": "fe357d18d3bfe68079947aeafbd1767fd80302e948b34b31e085a77e8afc2f0e"
+   },
+   {
+    "file": "part_001.csv",
+    "rows": 200000,
+    "sha256": "db65bf849e2a8ecc65f058eef91ab5f7fcec457e8bd44a8a9f3df526d5c4ea8f"
+   },
+   {
+    "file": "part_002.csv",
+    "rows": 200000,
+    "sha256": "6818d41af60b1db2e11948b24713fc65a7fa40ee7021b53da5bd85e6056dad7d"
+   },
+   {
+    "file": "part_003.csv",
+    "rows": 56641,
+    "sha256": "9195220531d999d5232afc7c258cc6a83251a4b1a14a75f50ba00520f476c84e"
+   }
+  ]
+ },
+ "purchases": {
+  "publisher": {
+   "md5": "4eb909242351193a61e1c15b9c3cc814"
+  },
+  "here": {
+   "md5": "4eb909242351193a61e1c15b9c3cc814"
+  },
+  "equal": true
+ }
+}
