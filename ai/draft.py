@@ -20,19 +20,31 @@ RULES = """You write the first draft of a short, polite letter with a question. 
 Do not guess a reason. Do not accuse anybody. There may be a good explanation. Copy every number, date and code exactly as written.
 Use plain words and full sentences. Answer with JSON only:
 "seen": what the records show, with the code of the case and the amount, two to four sentences.
-"why": why this needs a question, one sentence, based on what should be true.
+"why": what should be true, and that the records do not show it. One sentence. Never write what the case may indicate, suggest or mean.
 "ask": what you ask for, one or two sentences."""
 
-EXAMPLE = (
-    "To: the supplier\nFacts:\n- Funding request R-AAAAAAAA, funding year 2019, supplier S-BBBBBB.\n- 2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.\n- Total of the repeated lines: US$8,400.00.\n- The agreement pays US$4,200.00 for each month.\n- Paid for March 2020: US$8,400.00.\nWhat should be true: Payments are made once for each service delivered.\nWhat to ask for: Both invoices, and the supplier's bill for that month.",
-    {
-        "seen": "For funding request R-AAAAAAAA of funding year 2019, 2 invoice lines were paid although an equal line had been paid before. They add up to US$8,400.00. The agreement pays US$4,200.00 for each month, and US$8,400.00 was paid for March 2020.",
-        "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
-        "ask": "Please send us both invoices and your bill for that month.",
-    },
-)
+EXAMPLES = [  # invented cases, none of them from the test
+    (
+        "To: the supplier\nFacts:\n- Funding request R-AAAAAAAA, funding year 2019, supplier S-BBBBBB.\n- 2 invoice lines were paid although an equal line had been paid before: same request, same supplier, same date and same amount.\n- Total of the repeated lines: US$8,400.00.\n- The agreement pays US$4,200.00 for each month.\n- Paid for March 2020: US$8,400.00.\n- The last of these invoices arrived on 2 May 2020.\n- No record on file explains the second payment.\nWhat should be true: Payments are made once for each service delivered.\nWhat to ask for: Both invoices, and the supplier's bill for that month.",
+        {
+            "seen": "For funding request R-AAAAAAAA of funding year 2019, 2 invoice lines were paid although an equal line had been paid before. They add up to US$8,400.00. The agreement pays US$4,200.00 for each month, and US$8,400.00 was paid for March 2020. The last of these invoices arrived on 2 May 2020.",
+            "why": "Each service should be paid once, and the records do not show why these lines were paid again.",
+            "ask": "Please send us both invoices and your bill for that month.",
+        },
+    ),
+    (
+        "To: the head of purchasing\nFacts:\n- Purchase line 4000000001, item 00010, supplier vendorID_9999, kind of purchase: Office.\n- Value of the line: EUR 12,300.\n- The supplier's invoice is dated 3 May 2018.\n- The order was written on 20 June 2018, 48 days later, by account user_999.\nWhat should be true: Every purchase is approved before the supplier starts.\nWhat to ask for: The first request to the supplier, and who approved it.",
+        {
+            "seen": "Purchase line 4000000001, item 00010, from supplier vendorID_9999 has a value of EUR 12,300. The supplier's invoice is dated 3 May 2018. Account user_999 wrote the order on 20 June 2018, 48 days later.",
+            "why": "Every purchase should be approved before the supplier starts, and the records do not show an earlier approval.",
+            "ask": "Please send us the first request to the supplier, and tell us who approved it.",
+        },
+    ),
+]
 SHAPE = {"type": "object", "properties": {"seen": {"type": "string"}, "why": {"type": "string"}, "ask": {"type": "string"}}, "required": ["seen", "why", "ask"], "additionalProperties": False}
 ACCUSING = re.compile(r"\b(fraud\w*|theft|thie\w+|st[eo]l\w*|illegal\w*|crim\w+|guilt\w*|mistak\w+|errors?|erroneous\w*|wrong\w*|violat\w+|misconduct|improper\w*|suspicious\w*|abus\w+|finding|findings|negligen\w+|irregular\w*|unauthori[sz]ed|overcharg\w*|false\w*|corrupt\w*)\b", re.I)
+
+GUESSING = re.compile(r"\b(may indicate|might indicate|indicates?|suggests?|suggesting|implies|implying|appears? to|seems? to|possibl[ey]|probabl[ey]|likely|duplicate payments?|premature|suspect\w*)\b", re.I)
 
 
 def ask(case):
@@ -40,7 +52,8 @@ def ask(case):
 
 
 def numbers(text):
-    return {n.replace(",", "").rstrip(".") for n in re.findall(r"\d[\d,]*(?:\.\d+)?", text)}
+    """US$9,360 and US$9,360.00 are the same number."""
+    return {re.sub(r"\.0+$", "", n.replace(",", "")) for n in re.findall(r"\d[\d,]*(?:\.\d+)?", text)}
 
 
 def codes(text):
@@ -52,16 +65,16 @@ def words(text):
 
 
 def check(draft, case):
-    """The three limits, one by one. An empty list means that the draft may go to a person."""
+    """The three limits, one by one, and one more reason to stop a draft: it guesses. Four empty lists mean that it may go to a person."""
     if not all(isinstance(draft.get(k), str) for k in ("seen", "why", "ask")):
-        return {"numbers": [], "accuse": [], "missing": ["no usable answer"]}
+        return {"numbers": [], "accuse": [], "missing": ["no usable answer"], "guesses": []}
     text, source = " ".join(draft[k] for k in ("seen", "why", "ask")), ask(case)
     missing = [k for k, least in (("seen", 12), ("why", 6), ("ask", 5)) if len(draft[k].split()) < least]
     if case["id"].split("_")[0] not in draft["seen"]:
         missing.append("the code of the case")
     if not words(draft["ask"]) & words(case["ask_for"]):
         missing.append("what is asked for")
-    return {"numbers": sorted(numbers(text) - numbers(source)) + sorted(codes(text) - codes(source)), "accuse": sorted({m.lower() for m in ACCUSING.findall(text)}), "missing": missing}
+    return {"numbers": sorted(numbers(text) - numbers(source)) + sorted(codes(text) - codes(source)), "accuse": sorted({m.lower() for m in ACCUSING.findall(text)}), "missing": missing, "guesses": sorted({m.lower() for m in GUESSING.findall(text)})}
 
 
 def score(folder):
@@ -75,7 +88,7 @@ def score(folder):
     n = len(out)
     return {
         "drafts": n, "passed": sum(x["passed"] for x in out), "seconds": sum(x["seconds"] for x in out) / n,
-        "limits": {"numbers": sum(bool(x["failed"]["numbers"]) for x in out) / n, "accuse": sum(bool(x["failed"]["accuse"]) for x in out) / n, "complete": sum(not x["failed"]["missing"] for x in out) / n},
+        "limits": {"numbers": sum(bool(x["failed"]["numbers"]) for x in out) / n, "accuse": sum(bool(x["failed"]["accuse"]) for x in out) / n, "complete": sum(not x["failed"]["missing"] for x in out) / n}, "guessing": sum(bool(x["failed"]["guesses"]) for x in out) / n,
         "cases": out,
     }  # fmt: skip
 
@@ -101,13 +114,13 @@ def main():
         return
     from llama_cpp import Llama
 
-    llm = Llama(model_path=a.model, n_ctx=3072, n_threads=None, n_batch=512, verbose=False, seed=1)
+    llm = Llama(model_path=a.model, n_ctx=4096, n_threads=None, n_batch=512, verbose=False, seed=1)
     name = Path(a.model).stem
     todo = [c for c in json.loads((HERE / "cases.json").read_text()) if c["use"] == a.use][a.part - 1 :: a.of]
     with open(a.out or Path(f"draft-{name}-{a.use}-{a.part}.jsonl"), "w") as f:
         for c in todo:
             began = time.time()
-            talk = [{"role": "system", "content": RULES}, {"role": "user", "content": EXAMPLE[0]}, {"role": "assistant", "content": json.dumps(EXAMPLE[1])}, {"role": "user", "content": ask(c)}]
+            talk = [{"role": "system", "content": RULES}, *(t for facts, letter in EXAMPLES for t in ({"role": "user", "content": facts}, {"role": "assistant", "content": json.dumps(letter)})), {"role": "user", "content": ask(c)}]
             raw = llm.create_chat_completion(messages=talk, temperature=0, max_tokens=420, response_format={"type": "json_object", "schema": SHAPE})["choices"][0]["message"]["content"]
             try:
                 draft = json.loads(raw)
