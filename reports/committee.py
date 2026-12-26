@@ -128,7 +128,7 @@ def html():
     first = f"""
 <section class="page first">{head}
 <h1>{n(by["open"]["n"])} of {n(i["lines"])} invoice lines need a question</h1>
-<p class="lead">This report is for an audit committee. It covers every line in the invoice file of a public telecom fund, not a sample. It says what was checked, what could be lost, and what to decide.</p>
+<p class="lead">They repeat a line that was already paid, and no record explains why. This report is for an audit committee. It covers every line in the invoice file of a public telecom fund, not a sample.</p>
 <div class="says" style="margin-top:9mm"><b>The review of the fund works, with two weak years.</b><p>It stopped {pct(stopped / seen, 1)} of the repeated lines that no record explains. In {" and ".join(weak)} it stopped only {min(t["fair"] for t in trend):.0%}. The possible loss is between {usd(low)} and {usd(high)}. The range is wide because it depends on one assumption, explained on page 3.</p></div>
 <div class="gap"><h2>From all lines to a short list</h2><table class="ledger"><tbody>{ledger}</tbody></table></div>
 <div class="gap"><h2>Three decisions for the committee</h2><ol>
@@ -162,7 +162,7 @@ def html():
 <h2>What was checked</h2>
 <p style="max-width:174mm;margin-bottom:4mm">Fifteen tests, on {n(i["lines"])} invoice lines and on {n(p["lines"])} purchase lines of a large company.</p>
 <table class="tests"><thead><tr><th style="width:101mm">Test and question</th><th class="r">Found</th><th class="r">Stopped before</th><th class="r" style="width:18mm">Explained or unclear</th><th class="r">Open</th><th class="r" style="width:15mm">Open, in million</th></tr></thead><tbody>{body}</tbody></table>
-<p class="small" style="margin-top:3mm">A line is open only when no record explains it. Two tests are not used, because they agreed too rarely with the decisions of the reviewer. The publisher multiplied all euro amounts by a secret number, so only their proportions are real.</p>
+<p class="small" style="margin-top:3mm">The first test is the main one. A line can stand in more than one test, so the open amounts must not be added up. A line is open only when no record explains it. Two tests are not used, because they agreed too rarely with the decisions of the reviewer. The publisher multiplied all euro amounts by a secret number, so only their proportions are real.</p>
 <div class="gap"><h2>Has the review become better or worse?</h2><div class="trend"><div><p>Counted over all repeats, the review looks much worse than in 2017. That is misleading: repeats with a good explanation became more common.</p><p>Of the unexplained ones it stopped {min(t["fair"] for t in rest):.0%} to {max(t["fair"] for t in rest):.0%} in {len(rest)} years, and {min(t["fair"] for t in trend):.0%} in {" and ".join(weak)}.</p></div><div>{lines(trend)}</div></div><p class="small" style="margin-top:1.5mm">Share of repeated lines that the reviewer stopped, by the year in which the line arrived. The scale starts at 50%.</p></div>
 {foot(2)}</section>"""
 

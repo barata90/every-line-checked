@@ -26,6 +26,13 @@ def ledger(r):
     return f'<div class="scroll"><table class="bars ledger"><tbody>{body}{last}</tbody></table></div>'
 
 
+def others(r):
+    """What the other approved tests leave open, in one sentence."""
+    words = {"too_late": "{} payments after the last day for invoices ({})", "cost_times_discount": "{} sums above cost times discount ({})", "above_agreement": "{} requests with more paid than is approved today ({})"}
+    parts = [words[t["id"]].format(n(t["open"]), usd(t["open_amount"])) for k in words for t in r["tests"] if t["id"] == k]
+    return ", ".join(parts[:-1]) + " and " + parts[-1]
+
+
 def switches(r):
     tested = {e["rule"]: e for e in r["explanations"]}
     names = [
@@ -114,7 +121,8 @@ def main():
 
 <section><div class="wrap split late">
 <div class="head"><h2>From {i["lines"] / 1e6:.1f} million lines to 50 letters</h2><p>A test with too many false alarms is soon ignored. So most of the work went into the lines that are fine.</p><p class="quiet">The full text of the test is {code("sql/invoices/paid_twice.sql", "one readable SQL file")}.</p></div>
-{ledger(r)}
+<div>{ledger(r)}
+<p class="note" style="margin-top:20px">This is the main test. Four more are in use, and they leave their own questions: {others(r)}. A line can stand in more than one test, so these amounts must not be added up. <a href="/tests">All tests with their results</a></p></div>
 </div>
 <div class="wrap split" style="margin-top:var(--space)">
 <div><h3>Switch the rules off and see what happens</h3><p style="margin:10px 0 20px">Five rules clear a repeated line without asking anybody. Each one was itself tested first.</p>{switches(r)}</div>

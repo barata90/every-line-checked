@@ -2,7 +2,7 @@
 
 **Most audits check a sample. This one checks every line.**
 
-3,258,830 real invoice lines of a public telecom fund, for US$23.2 billion of payments, and 251,734 real purchase lines of a large company. Every line went through every test. 2,796 invoice lines need a question. Fifty letters cover 84% of the money.
+3,258,830 real invoice lines of a public telecom fund, for US$23.2 billion of payments, and 251,734 real purchase lines of a large company. Every line went through every test. The main test leaves 2,796 invoice lines with a question: they repeat a line that was already paid, and no record explains why. Fifty letters cover 84% of that money.
 
 **Open the site: [every-line-checked.vercel.app](https://every-line-checked.vercel.app)**
 

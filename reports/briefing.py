@@ -45,7 +45,7 @@ def facts(tmp):
         "title": "Every Line Checked: briefing for the board",
         "one": {
             "title": f"{n(by['open']['n'])} of {i['lines'] / 1e6:.1f} million invoice lines need a question",
-            "body": f"Briefing for the board. Every line in the invoice file of a public telecom fund was checked, not a sample. State of the data: {day}.",
+            "body": f"They repeat a line that was already paid, and no record explains why. Every line in the file of a public telecom fund was checked, not a sample. State of the data: {day}.",
             "image": str(picture),
             "height": 13.333 * im.height / im.width,
             "alt": f"All {n(i['lines'])} invoice lines as dots, in the order they arrived. The {n(by['open']['n'])} lines with a question are pink.",
