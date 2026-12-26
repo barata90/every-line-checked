@@ -35,6 +35,7 @@ def invoices(con):
                        "top50": {"money": top50[0], "share": top50[1]}, "biggest_pair": dict(zip(("money", "requests", "lines", "years", "share"), big, strict=True))},
         "too_late_cluster": dict(zip(("day", "lines", "money", "days_late", "share"), late, strict=True)),
         "nothing_approved": {"requests": gone[0], "money": gone[1], "biggest_pair": dict(zip(("requests", "money", "share"), cluster, strict=True))},
+        "no_discount": one(con, "select count(*) from lines where sender = 'S' and discount is null")[0],
         "dates": rows(con, "select min(billed)::varchar as earliest, max(billed)::varchar as latest, count(*) filter (year(billed) < 1998 or year(billed) > 2030)::int as impossible from lines")[0],
     }  # fmt: skip
 
@@ -54,6 +55,7 @@ def purchases(con):
         join (select id, moment from steps where step = 'Remove Payment Block' and account = '{rel[0]}') b using (id) where b.moment >= r.moment""")[0]
     blocks = one(con, f"select count(*) filter (account = '{rel[0]}'), count(*), count(distinct account) from steps where step = 'Remove Payment Block' and is_user")
     out["one_person"] = {"account": rel[0], "lines": rel[1], "value": rel[2], "minutes": wait, "blocks": blocks[0], "all_blocks": blocks[1], "people": blocks[2]}
+    out["impossible_dates"] = dict(zip(("lines", "oldest", "newest"), one(con, "select count(*), min(year(billed)), max(year(billed)) from p_impossible_date"), strict=True))
     out["late_orders"] = rows(con, "select case when days <= 7 then '2 to 7 days' when days <= 30 then '8 to 30 days' when days <= 90 then '31 to 90 days' else 'more than 90 days' end as late, count(*) as n, sum(value) as value, min(days) as k from p_order_after_invoice group by 1 order by 4")
     return out
 

@@ -20,6 +20,11 @@
   "paid_twice": {
    "found": 59118,
    "by_status": {
+    "open": {
+     "n": 2796,
+     "money": 19773054.11,
+     "requests": 1360
+    },
     "stopped": {
      "n": 45686,
      "money": 0.0,
@@ -39,11 +44,6 @@
      "n": 520,
      "money": 3595283.7,
      "requests": 268
-    },
-    "open": {
-     "n": 2796,
-     "money": 19773054.11,
-     "requests": 1360
     }
    },
    "why": [
@@ -129,6 +129,7 @@
     "share": 0.45934396813049927
    }
   },
+  "no_discount": 913035,
   "dates": {
    "earliest": "0016-03-09",
    "latest": "7019-07-01",
@@ -803,6 +804,11 @@
    "blocks": 20437,
    "all_blocks": 41694,
    "people": 10
+  },
+  "impossible_dates": {
+   "lines": 79,
+   "oldest": 1948,
+   "newest": 2019
   },
   "late_orders": [
    {

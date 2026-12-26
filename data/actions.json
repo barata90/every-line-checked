@@ -1,0 +1,245 @@
+{
+ "time_left": {
+  "today": "2026-12-21",
+  "years": [
+   {
+    "year": 2017,
+    "aim": "2023-06-30",
+    "lines": 429,
+    "requests": 335,
+    "money": 1361628.93,
+    "days": -1270
+   },
+   {
+    "year": 2018,
+    "aim": "2024-06-30",
+    "lines": 387,
+    "requests": 215,
+    "money": 4597985.96,
+    "days": -904
+   },
+   {
+    "year": 2019,
+    "aim": "2025-06-30",
+    "lines": 257,
+    "requests": 90,
+    "money": 2707914.04,
+    "days": -539
+   },
+   {
+    "year": 2020,
+    "aim": "2026-06-30",
+    "lines": 658,
+    "requests": 83,
+    "money": 7586563.31,
+    "days": -174
+   },
+   {
+    "year": 2021,
+    "aim": "2027-06-30",
+    "lines": 209,
+    "requests": 160,
+    "money": 838738.59,
+    "days": 191
+   },
+   {
+    "year": 2022,
+    "aim": "2028-06-30",
+    "lines": 212,
+    "requests": 95,
+    "money": 486037.52,
+    "days": 557
+   },
+   {
+    "year": 2023,
+    "aim": "2029-06-30",
+    "lines": 191,
+    "requests": 88,
+    "money": 346410.89,
+    "days": 922
+   },
+   {
+    "year": 2024,
+    "aim": "2030-06-30",
+    "lines": 231,
+    "requests": 159,
+    "money": 794861.04,
+    "days": 1287
+   },
+   {
+    "year": 2025,
+    "aim": "2031-06-30",
+    "lines": 202,
+    "requests": 115,
+    "money": 982727.19,
+    "days": 1652
+   },
+   {
+    "year": 2026,
+    "aim": "2032-06-30",
+    "lines": 20,
+    "requests": 20,
+    "money": 70186.64,
+    "days": 2018
+   }
+  ],
+  "passed": {
+   "money": 16254092.24,
+   "requests": 723
+  },
+  "next": {
+   "year": 2021,
+   "aim": "2027-06-30",
+   "lines": 209,
+   "requests": 160,
+   "money": 838738.59,
+   "days": 191
+  }
+ },
+ "actions": [
+  {
+   "id": 1,
+   "status": "Proposed",
+   "area": "Invoices",
+   "priority": "First",
+   "owner": "Payment review team",
+   "action": "Ask for the invoices behind one supplier's repeated lines",
+   "money": 10990307.18,
+   "currency": "US$",
+   "why": "665 repeated lines in 3 requests of one supplier hold 56% of the open money.",
+   "first_step": "Send the three question letters and ask for the contract, the invoices and the proof of delivery."
+  },
+  {
+   "id": 2,
+   "status": "Proposed",
+   "area": "Invoices",
+   "priority": "First",
+   "owner": "Payment review team",
+   "action": "Ask about funding year 2021 before 30 June 2027",
+   "money": 838738.59,
+   "currency": "US$",
+   "why": "The regulator aims to finish its inquiries within five years after the service ended. For 160 requests that date is 6 months away.",
+   "first_step": "Send the questions of this year first, largest amount first."
+  },
+  {
+   "id": 3,
+   "status": "Proposed",
+   "area": "Invoices",
+   "priority": "First",
+   "owner": "Programme office",
+   "action": "Explain payments on requests that have no approved money any more",
+   "money": 30596053.84,
+   "currency": "US$",
+   "why": "539 requests were paid and later lost their approval. One customer with one supplier holds 46% of the amount.",
+   "first_step": "Check whether a letter to recover the money was sent, and when."
+  },
+  {
+   "id": 4,
+   "status": "Proposed",
+   "area": "Invoices",
+   "priority": "First",
+   "owner": "Owner of the invoice system",
+   "action": "Run the test for repeated lines before the payment",
+   "money": 19773054.11,
+   "currency": "US$",
+   "why": "2,796 repeats were paid without a record that explains them.",
+   "first_step": "Hold a line when an equal line is already paid and no record explains it."
+  },
+  {
+   "id": 5,
+   "status": "Proposed",
+   "area": "Invoices",
+   "priority": "Next",
+   "owner": "Payment review team",
+   "action": "Find out why the review let more repeats through in 2025",
+   "money": 830059.8,
+   "currency": "US$",
+   "why": "In 2025 the review stopped 81% of the repeats that no record explains. In 2024 it was 96%.",
+   "first_step": "Read 25 of the lines that got through, and the notes of the reviewers."
+  },
+  {
+   "id": 6,
+   "status": "Proposed",
+   "area": "Invoices",
+   "priority": "Next",
+   "owner": "Payment review team",
+   "action": "Ask why one batch of late lines was paid",
+   "money": 607667.32,
+   "currency": "US$",
+   "why": "7,028 of the 7,865 open late lines came from one supplier on 27 April 2020, 62 days after the last day.",
+   "first_step": "Ask for the waiver, if there was one."
+  },
+  {
+   "id": 7,
+   "status": "Proposed",
+   "area": "Invoices",
+   "priority": "Watch",
+   "owner": "Owner of the invoice system",
+   "action": "Confirm that wrong sums can no longer be paid",
+   "money": 5351.77,
+   "currency": "US$",
+   "why": "Payments above cost × discount fell from US$4.7 million in 2021 to US$12 in 2026, after the new system of November 2023.",
+   "first_step": "Keep the monthly test on. Close the point after twelve quiet months."
+  },
+  {
+   "id": 8,
+   "status": "Proposed",
+   "area": "Invoices",
+   "priority": "Next",
+   "owner": "Data owner",
+   "action": "Fill in the missing discount rates",
+   "money": null,
+   "currency": "US$",
+   "why": "913,035 invoice lines sent by suppliers carry no discount rate, so the test for wrong sums cannot check them.",
+   "first_step": "Take the rate from the approved request."
+  },
+  {
+   "id": 9,
+   "status": "Proposed",
+   "area": "Purchases",
+   "priority": "First",
+   "owner": "IT security",
+   "action": "Find out who uses the account user_000",
+   "money": 44461402.0,
+   "currency": "€",
+   "why": "This account ordered and received the same goods on 1,323 lines. It also works at night and at weekends, so several people or a program may share it.",
+   "first_step": "Ask for the list of people with access, and give each person an own account."
+  },
+  {
+   "id": 10,
+   "status": "Proposed",
+   "area": "Purchases",
+   "priority": "First",
+   "owner": "Head of accounts payable",
+   "action": "Separate recording an invoice from releasing it",
+   "money": 25238790.0,
+   "currency": "€",
+   "why": "One person recorded and released 1,077 lines, half of them within 12 minutes. The same person lifted 49% of all payment blocks.",
+   "first_step": "Remove one of the two rights. Read the largest 25 lines."
+  },
+  {
+   "id": 11,
+   "status": "Proposed",
+   "area": "Purchases",
+   "priority": "Next",
+   "owner": "Head of purchasing",
+   "action": "Stop invoices that have no order yet",
+   "money": 51956733.0,
+   "currency": "€",
+   "why": "On 3,427 lines the order was written two days or more after the supplier's invoice.",
+   "first_step": "Send the ten departments with most cases their own list."
+  },
+  {
+   "id": 12,
+   "status": "Proposed",
+   "area": "Purchases",
+   "priority": "Next",
+   "owner": "Data owner",
+   "action": "Refuse impossible dates at entry",
+   "money": null,
+   "currency": "€",
+   "why": "79 purchase lines carry a date that cannot be right, the oldest from 1948, and 354 invoice lines name a month in a year such as 16 or 7019.",
+   "first_step": "Add a check on the year in both systems."
+  }
+ ]
+}

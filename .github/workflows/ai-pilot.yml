@@ -1,21 +1,33 @@
-# Runs the document-reading pilot on GitHub's machines, so that anybody can repeat the test. Started by hand.
+# Runs the two language-model pilots on GitHub's machines, so that anybody can repeat the tests. Started by hand.
 name: ai pilot
+run-name: ${{ inputs.task }}, ${{ inputs.model }}, ${{ inputs.use }}, order ${{ inputs.turn }}
 on:
   workflow_dispatch:
     inputs:
+      task:
+        description: read audit reports, or draft questions
+        type: choice
+        options: [read, draft]
+        default: read
       model:
         description: Which model
         type: choice
         options: [granite, ministral]
         default: granite
       use:
-        description: tune (40 reports) or test (333 reports)
+        description: tune (40 reports, 20 drafts) or test (333 reports, 100 drafts)
         type: choice
         options: [test, tune]
         default: test
       parts:
         description: Machines side by side, as a list
         default: "[1,2,3,4,5,6,7,8,9,10]"
+      turn:
+        description: 1 shows the examples in another order
+        default: "0"
+      only:
+        description: Read only this many reports, picked with a fixed seed. 0 reads all
+        default: "0"
 permissions:
   contents: read
 env:
@@ -34,7 +46,8 @@ jobs:
         run: CMAKE_ARGS="-DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON" pip wheel -q llama-cpp-python==0.3.38 -w wheel
       - uses: actions/upload-artifact@v4
         with: { name: wheel, path: wheel }
-  read:
+  run:
+    name: ${{ inputs.task }} (${{ matrix.part }})
     needs: engine
     runs-on: ubuntu-latest
     timeout-minutes: 90
@@ -50,7 +63,10 @@ jobs:
         with: { name: wheel, path: wheel }
       - run: pip install -q wheel/*.whl && sudo apt-get install -y -qq --no-install-recommends poppler-utils
       - run: curl -sfL -o model.gguf "${{ inputs.model == 'granite' && env.GRANITE || env.MINISTRAL }}"
-      - run: python -m ai.read --model model.gguf --use ${{ inputs.use }} --part ${{ matrix.part }} --of ${{ strategy.job-total }} --out read-${{ inputs.model }}-${{ inputs.use }}-${{ matrix.part }}.jsonl
+      - if: inputs.task == 'read'
+        run: python -m ai.read --model model.gguf --use ${{ inputs.use }} --turn ${{ inputs.turn }} --only ${{ inputs.only }} --part ${{ matrix.part }} --of ${{ strategy.job-total }} --out answers-${{ matrix.part }}.jsonl
+      - if: inputs.task == 'draft'
+        run: python -m ai.draft --model model.gguf --use ${{ inputs.use }} --part ${{ matrix.part }} --of ${{ strategy.job-total }} --out answers-${{ matrix.part }}.jsonl
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: "read-${{ inputs.model }}-${{ inputs.use }}-${{ matrix.part }}", path: "read-*.jsonl" }
+        with: { name: "${{ inputs.task }}-${{ inputs.model }}-${{ inputs.use }}-${{ inputs.turn }}-${{ matrix.part }}", path: "answers-*.jsonl" }
