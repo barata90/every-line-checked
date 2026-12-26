@@ -252,7 +252,7 @@ const CASES = {
     right: 'ask',
     facts: (c) => [['The agreement', `${exact(c.per_month)} a month`], ['The invoices', `${n(c.times)} equal lines of ${exact(c.asked)} for ${month(c.day)}, on many invoices`], ['Paid for the month', exact(c.paid_for_period)], ['Arrived', `The repeated ones all on ${day(c.received)}`]],
     main: 'Ask. The month was paid far above the agreement.',
-    why: (c, d) => `Equal lines are normal here, because many sites cost the same. But ${exact(c.paid_for_period)} was paid for a month that should cost ${exact(c.per_month)}, and the repeated lines all came on one day. This request alone holds ${usd(d.largest)} of the open money.`,
+    why: (c, d) => `Equal lines are normal here, because many sites cost the same. But ${exact(c.paid_for_period)} was paid for a month that should cost ${exact(c.per_month)}, and the repeated lines all came on one day. The repeated lines of this request add up to ${usd(d.largest)}, and ${usd(d.largest_above)} of that lies above the agreed months.`,
   },
 };
 
@@ -292,6 +292,32 @@ function cases(data) {
     }
   };
   show();
+}
+
+/* ---------------------------------------------------------------- how much could be lost? */
+
+function exposure({ exposure: { levels, patterns, back } }) {
+  const [text, body] = [$('#levels-says'), $('#patterns tbody')];
+  const by = (id) => levels.find((x) => x.id === id);
+  const date = patterns.find((p) => p.above_month && p.pattern.startsWith('Another month'));
+  const count = patterns.reduce((s, p) => s + p.requests, 0);
+  const draw = () => {
+    const id = $('#levels input:checked').value;
+    const [now, high] = [by(id), by('repeated')];
+    const three = now.biggest_pair / now.money;
+    says(
+      text,
+      id === 'above_year' ? `${usd(now.money)}. Almost no request was paid above its whole year.` : `${usd(now.money)}, ${id === 'repeated' ? 'if every repeated line turns out to be a mistake.' : 'if only the part above the agreed month is a mistake.'}`,
+      [
+        id === 'above_year' ? 'The yearly limit of the fund works. But it does not see a month that was billed two times while another month was never billed.' : three > 0.1 ? `The three requests of one supplier hold ${pct(three)} of this. ${three > 0.5 ? 'Their bills would tell more than all the others together.' : 'No other bills would tell as much.'}` : '',
+        `In ${n(date.requests)} of ${n(count)} requests a month was paid two times and another month was never paid. The second line may only carry a wrong date, so the first question there is: which month is it for?`,
+      ],
+      `${now.note} The range goes from ${usd(by('above_year').money)} to ${usd(high.money)}. Only the invoices can make it smaller. ${usd(back)} of the same kind has already been paid back, so the test does find real mistakes.`,
+    );
+    body.innerHTML = patterns.map((p) => `<tr><td><b>${esc(p.pattern)}</b><br>${esc(p.ask)}</td><td class="r">${n(p.requests)}</td><td class="r">${usd(p[id])}</td></tr>`).join('');
+  };
+  $$('#levels input').forEach((b) => b.addEventListener('change', draw));
+  draw();
 }
 
 /* ---------------------------------------------------------------- is the control getting worse? */
@@ -364,5 +390,6 @@ wall();
 json('/data/home.json').then((data) => {
   rules(data);
   cases(data);
+  exposure(data);
   trend(data);
 });

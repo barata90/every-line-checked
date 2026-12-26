@@ -71,7 +71,27 @@ def reconcile(con):
     return {"equal": rows["equal"], "different": rows["different"], "invoices_higher": higher, "without_agreement": {"n": outside[0], "paid": outside[1]}}
 
 
+LEVELS = [
+    ("repeated", "Every repeated line is a mistake", "The highest answer. It counts each repeated line in full."),
+    ("above_month", "Only the part above the agreed cost of that month", "If no monthly cost was agreed, the whole line counts."),
+    ("above_year", "Only the part above the agreed cost of the whole year", "The lowest answer. A month that was billed twice stays hidden if another month was never billed."),
+]
+PATTERNS = {
+    "More was paid than agreed for the whole year": "Ask for the money above the agreement. This is the clearest case.",
+    "Another month was never paid": "Ask which month the second line is for. It may carry a wrong date.",
+    "The month is above the agreement, the year is not": "Ask for both bills, and for the list of places behind the equal lines.",
+    "No monthly cost was agreed": "Ask for both invoices and for the proof of delivery.",
+}
+
+
 def exposure(con):
-    """What could the open questions be worth? Three written assumptions, one of them measured."""
+    """What could the open questions be worth? The same lines, counted under three written assumptions."""
     seen = one(con, "select sum(paid) filter (status = 'returned')::double, sum(paid) filter (status in ('returned', 'open'))::double from t_paid_twice")
-    return {"came_back": seen[0], "unexplained_with_returned": seen[1], "share_that_came_back": seen[0] / seen[1]}
+    total = dict(zip([k for k, _, _ in LEVELS], one(con, f"select {', '.join(f'sum({k})::double' for k, _, _ in LEVELS)} from open_requests"), strict=True))
+    top = dict(zip([k for k, _, _ in LEVELS], one(con, f"select {', '.join(f'sum({k})::double' for k, _, _ in LEVELS)} from open_requests where (supplier, customer) in (select supplier, customer from open_requests group by 1, 2 order by sum(repeated) desc limit 1)"), strict=True))
+    kinds = {p: r for p, *r in con.execute("select pattern, count(*), sum(lines)::int, sum(repeated)::double, sum(above_month)::double, sum(above_year)::double from open_requests group by 1").fetchall()}
+    return {
+        "came_back": seen[0], "unexplained_with_returned": seen[1], "share_that_came_back": seen[0] / seen[1],
+        "levels": [{"id": k, "assumption": a, "note": n, "money": total[k], "biggest_pair": top[k]} for k, a, n in LEVELS],
+        "patterns": [{"pattern": p, "ask": ask} | dict(zip(("requests", "lines", "repeated", "above_month", "above_year"), kinds[p], strict=True)) for p, ask in PATTERNS.items()],
+    }  # fmt: skip

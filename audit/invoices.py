@@ -45,6 +45,7 @@ def load(con):
 def test(con):
     for name in MONTHLY + TRIED:
         script(con, SQL / "invoices" / f"{name}.sql")
+    script(con, SQL / "30_exposure.sql")
 
 
 if __name__ == "__main__":

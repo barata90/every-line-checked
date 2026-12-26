@@ -40,7 +40,7 @@ def home(con, results, review, plan):
     save("home", {
         "lines": inv["lines"], "paid": inv["paid"], "open": inv["paid_twice"]["by_status"]["open"], "refused": inv["reviewer"],
         "rules": rules, "masks": masks(con), "trend": results["trend"]["paid_twice"], "sums": results["trend"]["cost_times_discount"],
-        "cases": review["exercise"], "largest": review["list"][0]["open_money"], "top50": inv["paid_twice"]["top50"]["share"], "time_left": plan["time_left"], "waiting": {"median": wait[0], "newest": wait[1], "quarter": wait[2]},
+        "cases": review["exercise"], "largest": review["list"][0]["open_money"], "largest_above": review["list"][0]["above_month"], "top50": inv["paid_twice"]["top50"]["share"], "time_left": plan["time_left"], "exposure": {k: results["exposure"][k] for k in ("levels", "patterns")} | {"back": results["exposure"]["came_back"]}, "waiting": {"median": wait[0], "newest": wait[1], "quarter": wait[2]},
     })  # fmt: skip
 
 

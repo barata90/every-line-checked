@@ -132,6 +132,13 @@ tr.pick:hover td, tr.pick[aria-selected='true'] td { background: var(--ask-soft)
 .big { font-size: clamp(52px, 7.4vw, 112px); line-height: 0.92; font-weight: 740; letter-spacing: -0.045em; color: var(--ink); font-variant-numeric: tabular-nums; }
 .big + p { margin-top: 12px; font-size: 20px; line-height: 1.4; }
 
+/* one assumption at a time */
+.choices { display: grid; gap: 4px; border-top: 2px solid var(--ink); }
+.choices label { display: grid; grid-template-columns: 26px 1fr auto; gap: 6px 14px; align-items: center; padding: 15px 16px 13px; background: var(--bar-2); cursor: pointer; font-weight: 560; font-size: 18.5px; }
+.choices label:has(:checked) { background: var(--bar); }
+.choices i { grid-column: 2 / -1; height: 14px; border-radius: 0 4px 4px 0; background: #e9a4c3; }
+.choices label:has(:checked) i { background: var(--ask); }
+
 /* decide yourself */
 .case { display: grid; gap: 24px; }
 .case .facts { display: grid; gap: 2px; border-top: 2px solid var(--ink); }

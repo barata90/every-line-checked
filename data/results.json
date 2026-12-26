@@ -20,6 +20,11 @@
   "paid_twice": {
    "found": 59118,
    "by_status": {
+    "open": {
+     "n": 2796,
+     "money": 19773054.11,
+     "requests": 1360
+    },
     "stopped": {
      "n": 45686,
      "money": 0.0,
@@ -39,11 +44,6 @@
      "n": 520,
      "money": 3595283.7,
      "requests": 268
-    },
-    "open": {
-     "n": 2796,
-     "money": 19773054.11,
-     "requests": 1360
     }
    },
    "why": [
@@ -582,7 +582,68 @@
  "exposure": {
   "came_back": 3595283.7,
   "unexplained_with_returned": 23368337.81,
-  "share_that_came_back": 0.15385277845741654
+  "share_that_came_back": 0.15385277845741654,
+  "levels": [
+   {
+    "id": "repeated",
+    "assumption": "Every repeated line is a mistake",
+    "note": "The highest answer. It counts each repeated line in full.",
+    "money": 19773054.11,
+    "biggest_pair": 10990307.18
+   },
+   {
+    "id": "above_month",
+    "assumption": "Only the part above the agreed cost of that month",
+    "note": "If no monthly cost was agreed, the whole line counts.",
+    "money": 13518743.530000016,
+    "biggest_pair": 5263502.279999999
+   },
+   {
+    "id": "above_year",
+    "assumption": "Only the part above the agreed cost of the whole year",
+    "note": "The lowest answer. A month that was billed twice stays hidden if another month was never billed.",
+    "money": 308007.87,
+    "biggest_pair": 0.0
+   }
+  ],
+  "patterns": [
+   {
+    "pattern": "More was paid than agreed for the whole year",
+    "ask": "Ask for the money above the agreement. This is the clearest case.",
+    "requests": 22,
+    "lines": 133,
+    "repeated": 1169081.32,
+    "above_month": 1059693.87,
+    "above_year": 305337.14
+   },
+   {
+    "pattern": "Another month was never paid",
+    "ask": "Ask which month the second line is for. It may carry a wrong date.",
+    "requests": 610,
+    "lines": 1068,
+    "repeated": 5720281.59,
+    "above_month": 5221425.849999997,
+    "above_year": 0.0
+   },
+   {
+    "pattern": "The month is above the agreement, the year is not",
+    "ask": "Ask for both bills, and for the list of places behind the equal lines.",
+    "requests": 228,
+    "lines": 900,
+    "repeated": 10232493.97,
+    "above_month": 4887668.320000004,
+    "above_year": 0.0
+   },
+   {
+    "pattern": "No monthly cost was agreed",
+    "ask": "Ask for both invoices and for the proof of delivery.",
+    "requests": 500,
+    "lines": 695,
+    "repeated": 2651197.23,
+    "above_month": 2349955.4900000007,
+    "above_year": 2670.73
+   }
+  ]
  },
  "purchases": {
   "lines": 251734,

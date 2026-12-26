@@ -21,6 +21,12 @@
    "supplier": "S-D2T35F",
    "customer": "C-Q8G4DC5",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 2132075.79,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2020",
@@ -102,7 +108,7 @@
    ],
    "stopped": 1212,
    "waited": 279,
-   "facts": "US$7,296,363.01 was paid a second time on 509 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$803,673.27 a month. For March 2021 the total paid is US$1,301,267.01."
+   "facts": "509 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$7,296,363.01 was paid on them. The agreement pays US$803,673.27 a month. For March 2021 the total paid is US$1,301,267.01."
   },
   {
    "state": "NM",
@@ -125,6 +131,12 @@
    "supplier": "S-D2T35F",
    "customer": "C-Q8G4DC5",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 2241088.88,
+   "above_year": 0.0,
+   "months_paid": 8,
+   "empty_months": 4.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "July 2018",
@@ -185,7 +197,7 @@
    ],
    "stopped": 563,
    "waited": 249,
-   "facts": "US$2,502,778.27 was paid a second time on 78 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$966,271.65 a month. For July 2018 the total paid is US$2,998,786.34."
+   "facts": "78 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$2,502,778.27 was paid on them. The agreement pays US$966,271.65 a month. For July 2018 the total paid is US$2,998,786.34."
   },
   {
    "state": "NM",
@@ -208,6 +220,12 @@
    "supplier": "S-D2T35F",
    "customer": "C-Q8G4DC5",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 890337.61,
+   "above_year": 0.0,
+   "months_paid": 12,
+   "empty_months": 0.0,
+   "pattern": "No monthly cost was agreed",
+   "ask": "Ask for both invoices and for the proof of delivery.",
    "months": [
     {
      "name": "August 2019",
@@ -296,7 +314,7 @@
    ],
    "stopped": 0,
    "waited": 0,
-   "facts": "US$1,191,165.90 was paid a second time on 78 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$737,213.24 a month. For June 2020 the total paid is US$1,619,311.43."
+   "facts": "78 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$1,191,165.90 was paid on them. The agreement pays US$737,213.24 a month. For June 2020 the total paid is US$1,619,311.43."
   },
   {
    "state": "MI",
@@ -319,6 +337,12 @@
    "supplier": "S-H3T222",
    "customer": "C-2ARWA0K",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 615394.08,
+   "above_year": 0.0,
+   "months_paid": 3,
+   "empty_months": 9.0,
+   "pattern": "No monthly cost was agreed",
+   "ask": "Ask for both invoices and for the proof of delivery.",
    "months": [
     {
      "name": "January 2018",
@@ -344,7 +368,7 @@
    ],
    "stopped": 1,
    "waited": 0,
-   "facts": "US$615,394.08 was paid a second time on 17 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$142,724.04 a month. For January 2018 the total paid is US$1,727,267.73."
+   "facts": "17 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$615,394.08 was paid on them. The agreement pays US$142,724.04 a month. For January 2018 the total paid is US$1,727,267.73."
   },
   {
    "state": "OK",
@@ -367,6 +391,12 @@
    "supplier": "S-181QWY",
    "customer": "C-BSJPB57",
    "service": "Internal Connections",
+   "above_month": 584877.52,
+   "above_year": 41650.08,
+   "months_paid": 5,
+   "empty_months": 7.0,
+   "pattern": "More was paid than agreed for the whole year",
+   "ask": "Ask for the money above the agreement. This is the clearest case.",
    "months": [
     {
      "name": "September 2020",
@@ -413,7 +443,7 @@
    ],
    "stopped": 54,
    "waited": 285,
-   "facts": "US$584,877.52 was paid a second time on 39 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement covers US$2,105,132.46 in total, and US$2,146,782.54 was paid."
+   "facts": "39 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$584,877.52 was paid on them. The agreement covers US$2,105,132.46 in total, and US$2,146,782.54 was paid."
   },
   {
    "state": "PA",
@@ -436,6 +466,12 @@
    "supplier": "S-57YX20",
    "customer": "C-PE6QYYZ",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 390215.52999999997,
+   "above_year": 0.0,
+   "months_paid": 1,
+   "empty_months": 11.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "July 2019",
@@ -447,7 +483,7 @@
    ],
    "stopped": 0,
    "waited": 0,
-   "facts": "US$390,215.53 was paid a second time on 11 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$35,474.14 a month. For July 2019 the total paid is US$425,689.67."
+   "facts": "11 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$390,215.53 was paid on them. The agreement pays US$35,474.14 a month. For July 2019 the total paid is US$425,689.67."
   },
   {
    "state": "AK",
@@ -470,6 +506,12 @@
    "supplier": "S-94PEYH",
    "customer": "C-6S67HR7",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 374582.4,
+   "above_year": 0.0,
+   "months_paid": 12,
+   "empty_months": 0.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2025",
@@ -558,7 +600,7 @@
    ],
    "stopped": 5,
    "waited": 84,
-   "facts": "US$374,582.40 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$487,062.40 a month. For April 2026 the total paid is US$861,644.80."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$374,582.40 was paid on it. The agreement pays US$487,062.40 a month. For April 2026 the total paid is US$861,644.80."
   },
   {
    "state": "AK",
@@ -581,6 +623,12 @@
    "supplier": "S-7EH6YQ",
    "customer": "C-F0ZSNJ3",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 323874.0,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "July 2025",
@@ -662,7 +710,7 @@
    ],
    "stopped": 0,
    "waited": 110,
-   "facts": "US$323,874.00 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$323,874.00 a month. For November 2025 the total paid is US$647,748.00."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$323,874.00 was paid on it. The agreement pays US$323,874.00 a month. For November 2025 the total paid is US$647,748.00."
   },
   {
    "state": "AZ",
@@ -685,6 +733,12 @@
    "supplier": "S-01TJ4A",
    "customer": "C-49XFRSS",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 291924.0,
+   "above_year": 0.0,
+   "months_paid": 7,
+   "empty_months": 5.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "December 2024",
@@ -738,7 +792,7 @@
    ],
    "stopped": 0,
    "waited": 0,
-   "facts": "US$314,820.00 was paid a second time on 5 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$85,860.00 a month. For December 2024 the total paid is US$377,784.00."
+   "facts": "5 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$314,820.00 was paid on them. The agreement pays US$85,860.00 a month. For December 2024 the total paid is US$377,784.00."
   },
   {
    "state": "CT",
@@ -761,6 +815,12 @@
    "supplier": "S-SRZKCT",
    "customer": "C-39G01YG",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 280422.0,
+   "above_year": 0.0,
+   "months_paid": 2,
+   "empty_months": 10.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2021",
@@ -779,7 +839,7 @@
    ],
    "stopped": 0,
    "waited": 43,
-   "facts": "US$299,835.00 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$106,416.00 a month. For April 2022 the total paid is US$599,670.00."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$299,835.00 was paid on it. The agreement pays US$106,416.00 a month. For April 2022 the total paid is US$599,670.00."
   },
   {
    "state": "CA",
@@ -802,6 +862,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-ZKR3D06",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 181961.68,
+   "above_year": 0.0,
+   "months_paid": 10,
+   "empty_months": 2.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "July 2018",
@@ -876,7 +942,7 @@
    ],
    "stopped": 0,
    "waited": 20,
-   "facts": "US$207,560.62 was paid a second time on 3 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$89,776.62 a month. For February 2019 the total paid is US$162,487.28."
+   "facts": "3 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$207,560.62 was paid on them. The agreement pays US$89,776.62 a month. For February 2019 the total paid is US$162,487.28."
   },
   {
    "state": "AZ",
@@ -899,6 +965,12 @@
    "supplier": "S-01TJ4A",
    "customer": "C-49XFRSS",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 145008.0,
+   "above_year": 0.0,
+   "months_paid": 7,
+   "empty_months": 5.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "December 2024",
@@ -952,7 +1024,7 @@
    ],
    "stopped": 0,
    "waited": 0,
-   "facts": "US$171,720.00 was paid a second time on 5 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$61,056.00 a month. For December 2024 the total paid is US$206,064.00."
+   "facts": "5 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$171,720.00 was paid on them. The agreement pays US$61,056.00 a month. For December 2024 the total paid is US$206,064.00."
   },
   {
    "state": "VA",
@@ -975,6 +1047,12 @@
    "supplier": "S-9J00BD",
    "customer": "C-6T6CEMX",
    "service": "Internal Connections",
+   "above_month": 148387.14,
+   "above_year": 78203.84,
+   "months_paid": 8,
+   "empty_months": 4.0,
+   "pattern": "More was paid than agreed for the whole year",
+   "ask": "Ask for the money above the agreement. This is the clearest case.",
    "months": [
     {
      "name": "October 2019",
@@ -1035,7 +1113,7 @@
    ],
    "stopped": 0,
    "waited": 82,
-   "facts": "US$148,387.14 was paid a second time on 14 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement covers US$958,447.15 in total, and US$1,036,650.99 was paid."
+   "facts": "14 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$148,387.14 was paid on them. The agreement covers US$958,447.15 in total, and US$1,036,650.99 was paid."
   },
   {
    "state": "MI",
@@ -1058,6 +1136,12 @@
    "supplier": "S-H3T222",
    "customer": "C-2ARWA0K",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 20611.27000000002,
+   "above_year": 20611.22,
+   "months_paid": 1,
+   "empty_months": 11.0,
+   "pattern": "More was paid than agreed for the whole year",
+   "ask": "Ask for the money above the agreement. This is the clearest case.",
    "months": [
     {
      "name": "July 2018",
@@ -1069,7 +1153,7 @@
    ],
    "stopped": 2,
    "waited": 623,
-   "facts": "US$128,472.67 was paid a second time on 3 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$32,822.00 a month. For July 2018 the total paid is US$414,475.27."
+   "facts": "3 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$128,472.67 was paid on them. The agreement pays US$32,822.00 a month. For July 2018 the total paid is US$414,475.27."
   },
   {
    "state": "CA",
@@ -1092,6 +1176,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-W90A2G4",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 115009.92000000001,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -1173,7 +1263,7 @@
    ],
    "stopped": 0,
    "waited": 20,
-   "facts": "US$123,744.96 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$66,240.00 a month. For April 2019 the total paid is US$123,744.96."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$123,744.96 was paid on them. The agreement pays US$66,240.00 a month. For April 2019 the total paid is US$123,744.96."
   },
   {
    "state": "FL",
@@ -1196,6 +1286,12 @@
    "supplier": "S-TPK42V",
    "customer": "C-EZRMKM6",
    "service": "Internal Connections",
+   "above_month": 104244.72000000002,
+   "above_year": 2670.73,
+   "months_paid": 9,
+   "empty_months": 3.0,
+   "pattern": "No monthly cost was agreed",
+   "ask": "Ask for both invoices and for the proof of delivery.",
    "months": [
     {
      "name": "January 2023",
@@ -1263,7 +1359,7 @@
    ],
    "stopped": 0,
    "waited": 1,
-   "facts": "US$104,244.72 was paid a second time on 13 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$37,400.43 a month. For January 2023 the total paid is US$1,358,162.03."
+   "facts": "13 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$104,244.72 was paid on them. The agreement pays US$37,400.43 a month. For January 2023 the total paid is US$1,358,162.03."
   },
   {
    "state": "CA",
@@ -1286,6 +1382,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-V3VGVNV",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 99153.26,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -1367,7 +1469,7 @@
    ],
    "stopped": 0,
    "waited": 20,
-   "facts": "US$99,664.84 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$50,088.21 a month. For April 2019 the total paid is US$99,664.84."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$99,664.84 was paid on them. The agreement pays US$50,088.21 a month. For April 2019 the total paid is US$99,664.84."
   },
   {
    "state": "GA",
@@ -1390,6 +1492,12 @@
    "supplier": "S-33YTA9",
    "customer": "C-CYMJ8GY",
    "service": "Internal Connections",
+   "above_month": 93716.8,
+   "above_year": 38900.84,
+   "months_paid": 8,
+   "empty_months": 4.0,
+   "pattern": "More was paid than agreed for the whole year",
+   "ask": "Ask for the money above the agreement. This is the clearest case.",
    "months": [
     {
      "name": "October 2017",
@@ -1450,7 +1558,7 @@
    ],
    "stopped": 4,
    "waited": 75,
-   "facts": "US$93,716.80 was paid a second time on 3 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement covers US$492,229.44 in total, and US$531,130.28 was paid."
+   "facts": "3 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$93,716.80 was paid on them. The agreement covers US$492,229.44 in total, and US$531,130.28 was paid."
   },
   {
    "state": "MI",
@@ -1473,6 +1581,12 @@
    "supplier": "S-V6J5JS",
    "customer": "C-KRGBBX9",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 91905.06,
+   "above_year": 0.0,
+   "months_paid": 1,
+   "empty_months": 11.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "November 2022",
@@ -1484,7 +1598,7 @@
    ],
    "stopped": 0,
    "waited": 184,
-   "facts": "US$91,905.09 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$15,317.52 a month. For November 2022 the total paid is US$183,810.18."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$91,905.09 was paid on it. The agreement pays US$15,317.52 a month. For November 2022 the total paid is US$183,810.18."
   },
   {
    "state": "CA",
@@ -1507,6 +1621,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-MGHXVE8",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 77640.98,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -1588,7 +1708,7 @@
    ],
    "stopped": 0,
    "waited": 20,
-   "facts": "US$88,789.64 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$49,969.15 a month. For April 2019 the total paid is US$88,789.64."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$88,789.64 was paid on them. The agreement pays US$49,969.15 a month. For April 2019 the total paid is US$88,789.64."
   },
   {
    "state": "GA",
@@ -1611,6 +1731,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-N56KJ14",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 81000.0,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -1692,7 +1818,7 @@
    ],
    "stopped": 2,
    "waited": 20,
-   "facts": "US$88,000.00 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$47,500.00 a month. For April 2019 the total paid is US$88,000.00."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$88,000.00 was paid on them. The agreement pays US$47,500.00 a month. For April 2019 the total paid is US$88,000.00."
   },
   {
    "state": "AK",
@@ -1715,6 +1841,12 @@
    "supplier": "S-94PEYH",
    "customer": "C-JDBZB65",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 87580.54,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "July 2018",
@@ -1796,7 +1928,7 @@
    ],
    "stopped": 0,
    "waited": 3,
-   "facts": "US$87,580.56 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$87,580.58 a month. For April 2019 the total paid is US$175,161.12."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$87,580.56 was paid on it. The agreement pays US$87,580.58 a month. For April 2019 the total paid is US$175,161.12."
   },
   {
    "state": "CA",
@@ -1819,6 +1951,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-WC7GW2R",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 59654.640000000014,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -1900,7 +2038,7 @@
    ],
    "stopped": 0,
    "waited": 20,
-   "facts": "US$71,437.02 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$41,609.70 a month. For April 2019 the total paid is US$71,437.02."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$71,437.02 was paid on them. The agreement pays US$41,609.70 a month. For April 2019 the total paid is US$71,437.02."
   },
   {
    "state": "CA",
@@ -1923,6 +2061,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-PA19ZGS",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 68368.34999999999,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -2004,7 +2148,7 @@
    ],
    "stopped": 1,
    "waited": 20,
-   "facts": "US$68,368.37 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$66,968.50 a month. For January 2019 the total paid is US$132,537.11."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$68,368.37 was paid on them. The agreement pays US$66,968.50 a month. For January 2019 the total paid is US$132,537.11."
   },
   {
    "state": "CA",
@@ -2027,6 +2171,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-RE783EX",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 57771.640000000014,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -2108,7 +2258,7 @@
    ],
    "stopped": 0,
    "waited": 20,
-   "facts": "US$67,972.60 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$39,086.78 a month. For April 2019 the total paid is US$67,972.60."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$67,972.60 was paid on them. The agreement pays US$39,086.78 a month. For April 2019 the total paid is US$67,972.60."
   },
   {
    "state": "CA",
@@ -2131,6 +2281,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-K2XSAFS",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 62602.59999999999,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -2212,7 +2368,7 @@
    ],
    "stopped": 0,
    "waited": 20,
-   "facts": "US$67,230.68 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$35,929.38 a month. For April 2019 the total paid is US$67,230.68."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$67,230.68 was paid on them. The agreement pays US$35,929.38 a month. For April 2019 the total paid is US$67,230.68."
   },
   {
    "state": "GA",
@@ -2235,6 +2391,12 @@
    "supplier": "S-GD1FS2",
    "customer": "C-SRTK2JX",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 67032.0,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "July 2019",
@@ -2316,7 +2478,7 @@
    ],
    "stopped": 0,
    "waited": 20,
-   "facts": "US$67,032.00 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$67,032.00 a month. For February 2020 the total paid is US$134,064.00."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$67,032.00 was paid on it. The agreement pays US$67,032.00 a month. For February 2020 the total paid is US$134,064.00."
   },
   {
    "state": "CA",
@@ -2339,6 +2501,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-3PSRWBQ",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 62787.579999999994,
+   "above_year": 0.0,
+   "months_paid": 10,
+   "empty_months": 2.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -2413,7 +2581,7 @@
    ],
    "stopped": 1,
    "waited": 20,
-   "facts": "US$66,096.40 was paid a second time on 3 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$24,955.40 a month. For January 2019 the total paid is US$47,704.92."
+   "facts": "3 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$66,096.40 was paid on them. The agreement pays US$24,955.40 a month. For January 2019 the total paid is US$47,704.92."
   },
   {
    "state": "OR",
@@ -2436,6 +2604,12 @@
    "supplier": "S-6D49BE",
    "customer": "C-TDYSCQT",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 54405.0,
+   "above_year": 0.0,
+   "months_paid": 1,
+   "empty_months": 11.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2019",
@@ -2447,7 +2621,7 @@
    ],
    "stopped": 0,
    "waited": 288,
-   "facts": "US$58,455.00 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$10,417.50 a month. For July 2019 the total paid is US$116,910.00."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$58,455.00 was paid on it. The agreement pays US$10,417.50 a month. For July 2019 the total paid is US$116,910.00."
   },
   {
    "state": "CA",
@@ -2470,6 +2644,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-SYGGXKG",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 50710.22,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -2551,7 +2731,7 @@
    ],
    "stopped": 2,
    "waited": 20,
-   "facts": "US$55,466.50 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$30,111.39 a month. For January 2019 the total paid is US$55,466.50."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$55,466.50 was paid on them. The agreement pays US$30,111.39 a month. For January 2019 the total paid is US$55,466.50."
   },
   {
    "state": "CA",
@@ -2574,6 +2754,12 @@
    "supplier": "S-KC2V9H",
    "customer": "C-YZD122S",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 52458.04,
+   "above_year": 0.0,
+   "months_paid": 2,
+   "empty_months": 7.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "March 2024",
@@ -2592,7 +2778,7 @@
    ],
    "stopped": 0,
    "waited": 0,
-   "facts": "US$52,458.04 was paid a second time on 5 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$12,681.25 a month. For March 2024 the total paid is US$83,990.44."
+   "facts": "5 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$52,458.04 was paid on them. The agreement pays US$12,681.25 a month. For March 2024 the total paid is US$83,990.44."
   },
   {
    "state": "CA",
@@ -2615,6 +2801,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-87GJSQ2",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 51089.280000000006,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -2696,7 +2888,7 @@
    ],
    "stopped": 0,
    "waited": 20,
-   "facts": "US$51,494.40 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$25,949.76 a month. For April 2019 the total paid is US$51,494.40."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$51,494.40 was paid on them. The agreement pays US$25,949.76 a month. For April 2019 the total paid is US$51,494.40."
   },
   {
    "state": "KY",
@@ -2719,6 +2911,12 @@
    "supplier": "S-F9CVC1",
    "customer": "C-DFFSC3V",
    "service": "Managed Internal Broadband Services",
+   "above_month": 49717.799999999996,
+   "above_year": 0.0,
+   "months_paid": 10,
+   "empty_months": 2.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "July 2025",
@@ -2793,7 +2991,7 @@
    ],
    "stopped": 0,
    "waited": 0,
-   "facts": "US$49,717.80 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$24,858.90 a month. For March 2026 the total paid is US$74,576.70."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$49,717.80 was paid on them. The agreement pays US$24,858.90 a month. For March 2026 the total paid is US$74,576.70."
   },
   {
    "state": "CA",
@@ -2816,6 +3014,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-5MDWXVT",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 43619.479999999996,
+   "above_year": 0.0,
+   "months_paid": 8,
+   "empty_months": 4.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "July 2018",
@@ -2876,7 +3080,7 @@
    ],
    "stopped": 0,
    "waited": 20,
-   "facts": "US$49,222.64 was paid a second time on 4 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$13,706.45 a month. For April 2019 the total paid is US$24,612.34."
+   "facts": "4 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$49,222.64 was paid on them. The agreement pays US$13,706.45 a month. For April 2019 the total paid is US$24,612.34."
   },
   {
    "state": "IN",
@@ -2899,6 +3103,12 @@
    "supplier": "S-HCA6QQ",
    "customer": "C-AB55KWQ",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 48749.74,
+   "above_year": 0.0,
+   "months_paid": 10,
+   "empty_months": 2.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "July 2017",
@@ -2973,7 +3183,7 @@
    ],
    "stopped": 0,
    "waited": 35,
-   "facts": "US$48,749.74 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$24,374.87 a month. For October 2017 the total paid is US$73,201.74."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$48,749.74 was paid on them. The agreement pays US$24,374.87 a month. For October 2017 the total paid is US$73,201.74."
   },
   {
    "state": "PA",
@@ -2996,6 +3206,12 @@
    "supplier": "S-7Y9X9K",
    "customer": "C-88Q0VGM",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 47887.64,
+   "above_year": 0.0,
+   "months_paid": 1,
+   "empty_months": 11.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2017",
@@ -3007,7 +3223,7 @@
    ],
    "stopped": 1,
    "waited": 68,
-   "facts": "US$47,887.64 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$7,981.28 a month. For July 2017 the total paid is US$95,775.32."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$47,887.64 was paid on it. The agreement pays US$7,981.28 a month. For July 2017 the total paid is US$95,775.32."
   },
   {
    "state": "MO",
@@ -3030,6 +3246,12 @@
    "supplier": "S-MDD617",
    "customer": "C-6K7YNXE",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 36413.84,
+   "above_year": 0.0,
+   "months_paid": 6,
+   "empty_months": 6.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "July 2021",
@@ -3083,7 +3305,7 @@
    ],
    "stopped": 0,
    "waited": 0,
-   "facts": "US$43,179.67 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$49,945.50 a month. For April 2022 the total paid is US$86,359.34."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$43,179.67 was paid on it. The agreement pays US$49,945.50 a month. For April 2022 the total paid is US$86,359.34."
   },
   {
    "state": "LA",
@@ -3106,6 +3328,12 @@
    "supplier": "S-JNE53V",
    "customer": "C-7AD36WY",
    "service": "Managed Internal Broadband Services",
+   "above_month": 42032.5,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "July 2023",
@@ -3187,7 +3415,7 @@
    ],
    "stopped": 0,
    "waited": 0,
-   "facts": "US$42,032.50 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$42,032.50 a month. For July 2023 the total paid is US$84,065.00."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$42,032.50 was paid on it. The agreement pays US$42,032.50 a month. For July 2023 the total paid is US$84,065.00."
   },
   {
    "state": "CA",
@@ -3210,6 +3438,12 @@
    "supplier": "S-D82ZKZ",
    "customer": "C-RPVB7YX",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 38959.96,
+   "above_year": 0.0,
+   "months_paid": 1,
+   "empty_months": 11.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "January 2022",
@@ -3221,7 +3455,7 @@
    ],
    "stopped": 0,
    "waited": 140,
-   "facts": "US$38,960.00 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$6,493.34 a month. For January 2022 the total paid is US$77,920.00."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$38,960.00 was paid on it. The agreement pays US$6,493.34 a month. For January 2022 the total paid is US$77,920.00."
   },
   {
    "state": "OH",
@@ -3244,6 +3478,12 @@
    "supplier": "S-SMGFRF",
    "customer": "C-5SY3JXA",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 36291.88,
+   "above_year": 36291.88,
+   "months_paid": 1,
+   "empty_months": 11.0,
+   "pattern": "More was paid than agreed for the whole year",
+   "ask": "Ask for the money above the agreement. This is the clearest case.",
    "months": [
     {
      "name": "December 2020",
@@ -3255,7 +3495,7 @@
    ],
    "stopped": 0,
    "waited": 140,
-   "facts": "US$36,291.88 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement covers US$0.00 in total, and US$85,780.80 was paid."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$36,291.88 was paid on it. The agreement covers US$0.00 in total, and US$85,780.80 was paid."
   },
   {
    "state": "KS",
@@ -3278,6 +3518,12 @@
    "supplier": "S-5RK89T",
    "customer": "C-55SHTZA",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 35695.57,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "No monthly cost was agreed",
+   "ask": "Ask for both invoices and for the proof of delivery.",
    "months": [
     {
      "name": "July 2018",
@@ -3359,7 +3605,7 @@
    ],
    "stopped": 1,
    "waited": 244,
-   "facts": "US$35,695.57 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$35,695.62 a month. For July 2018 the total paid is US$71,391.19."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$35,695.57 was paid on it. The agreement pays US$35,695.62 a month. For July 2018 the total paid is US$71,391.19."
   },
   {
    "state": "CO",
@@ -3382,6 +3628,12 @@
    "supplier": "S-C65SV3",
    "customer": "C-ASPT9VW",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 35175.01,
+   "above_year": 0.0,
+   "months_paid": 1,
+   "empty_months": 11.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2017",
@@ -3393,7 +3645,7 @@
    ],
    "stopped": 0,
    "waited": 165,
-   "facts": "US$35,175.01 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$5,862.50 a month. For July 2017 the total paid is US$70,350.05."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$35,175.01 was paid on it. The agreement pays US$5,862.50 a month. For July 2017 the total paid is US$70,350.05."
   },
   {
    "state": "TN",
@@ -3416,6 +3668,12 @@
    "supplier": "S-B1G7A4",
    "customer": "C-B6DG9D7",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 34983.35,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "May 2011",
@@ -3497,7 +3755,7 @@
    ],
    "stopped": 0,
    "waited": 342,
-   "facts": "US$34,983.35 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$34,983.40 a month. For October 2020 the total paid is US$69,966.76."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$34,983.35 was paid on it. The agreement pays US$34,983.40 a month. For October 2020 the total paid is US$69,966.76."
   },
   {
    "state": "CA",
@@ -3520,6 +3778,12 @@
    "supplier": "S-JRQ7BG",
    "customer": "C-2J7H3F1",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 32257.440000000002,
+   "above_year": 0.0,
+   "months_paid": 11,
+   "empty_months": 1.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -3601,7 +3865,7 @@
    ],
    "stopped": 0,
    "waited": 20,
-   "facts": "US$34,758.72 was paid a second time on 2 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement pays US$18,630.00 a month. For April 2019 the total paid is US$34,758.72."
+   "facts": "2 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$34,758.72 was paid on them. The agreement pays US$18,630.00 a month. For April 2019 the total paid is US$34,758.72."
   },
   {
    "state": "CO",
@@ -3624,6 +3888,12 @@
    "supplier": "S-S8267G",
    "customer": "C-CV51CSN",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 34500.0,
+   "above_year": 0.0,
+   "months_paid": 4,
+   "empty_months": 8.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "September 2022",
@@ -3656,7 +3926,7 @@
    ],
    "stopped": 0,
    "waited": 50,
-   "facts": "US$34,524.00 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$11,508.00 a month. For December 2022 the total paid is US$69,024.00."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$34,524.00 was paid on it. The agreement pays US$11,508.00 a month. For December 2022 the total paid is US$69,024.00."
   },
   {
    "state": "AZ",
@@ -3679,6 +3949,12 @@
    "supplier": "S-N4M932",
    "customer": "C-A3WSSRR",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 20717.289999999994,
+   "above_year": 0.0,
+   "months_paid": 12,
+   "empty_months": 0.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2020",
@@ -3767,7 +4043,7 @@
    ],
    "stopped": 0,
    "waited": 181,
-   "facts": "US$34,088.54 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$47,985.00 a month. For January 2021 the total paid is US$68,702.29."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$34,088.54 was paid on it. The agreement pays US$47,985.00 a month. For January 2021 the total paid is US$68,702.29."
   },
   {
    "state": "NJ",
@@ -3790,6 +4066,12 @@
    "supplier": "S-01WDXE",
    "customer": "C-7V2NX9F",
    "service": "Managed Internal Broadband Services",
+   "above_month": 33874.22,
+   "above_year": 0.0,
+   "months_paid": 4,
+   "empty_months": 8.0,
+   "pattern": "No monthly cost was agreed",
+   "ask": "Ask for both invoices and for the proof of delivery.",
    "months": [
     {
      "name": "December 2022",
@@ -3822,7 +4104,7 @@
    ],
    "stopped": 1,
    "waited": 0,
-   "facts": "US$33,874.22 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$33,874.22 a month. For January 2023 the total paid is US$67,748.44."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$33,874.22 was paid on it. The agreement pays US$33,874.22 a month. For January 2023 the total paid is US$67,748.44."
   },
   {
    "state": "FL",
@@ -3845,6 +4127,12 @@
    "supplier": "S-5B34NG",
    "customer": "C-WACXP3Y",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 24840.0,
+   "above_year": 0.0,
+   "months_paid": 4,
+   "empty_months": 8.0,
+   "pattern": "The month is above the agreement, the year is not",
+   "ask": "Ask for both bills, and for the list of places behind the equal lines.",
    "months": [
     {
      "name": "July 2018",
@@ -3877,7 +4165,7 @@
    ],
    "stopped": 0,
    "waited": 175,
-   "facts": "US$33,840.00 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$14,280.00 a month. For October 2018 the total paid is US$67,680.00."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$33,840.00 was paid on it. The agreement pays US$14,280.00 a month. For October 2018 the total paid is US$67,680.00."
   },
   {
    "state": "CA",
@@ -3900,6 +4188,12 @@
    "supplier": "S-0C3JEG",
    "customer": "C-KX9BZ23",
    "service": "Internal Connections",
+   "above_month": 33444.46,
+   "above_year": 1777.84,
+   "months_paid": 6,
+   "empty_months": 6.0,
+   "pattern": "More was paid than agreed for the whole year",
+   "ask": "Ask for the money above the agreement. This is the clearest case.",
    "months": [
     {
      "name": "March 2022",
@@ -3946,7 +4240,7 @@
    ],
    "stopped": 10,
    "waited": 99,
-   "facts": "US$33,444.46 was paid a second time on 22 invoice lines: same request, supplier, date and amount as a line that was already paid. The agreement covers US$239,352.62 in total, and US$241,130.46 was paid."
+   "facts": "22 paid invoice lines have the same request, supplier, date and amount as a line that was paid before. US$33,444.46 was paid on them. The agreement covers US$239,352.62 in total, and US$241,130.46 was paid."
   },
   {
    "state": "TX",
@@ -3969,6 +4263,12 @@
    "supplier": "S-ZK47JB",
    "customer": "C-FF81N76",
    "service": "Data Transmission and/or Internet Access",
+   "above_month": 31819.200000000004,
+   "above_year": 0.0,
+   "months_paid": 3,
+   "empty_months": 9.0,
+   "pattern": "Another month was never paid",
+   "ask": "Ask which month the second line is for. It may carry a wrong date.",
    "months": [
     {
      "name": "March 2022",
@@ -3994,7 +4294,7 @@
    ],
    "stopped": 1,
    "waited": 37,
-   "facts": "US$32,698.40 was paid a second time on 1 invoice line: same request, supplier, date and amount as a line that was already paid. The agreement pays US$33,577.60 a month. For June 2022 the total paid is US$65,396.80."
+   "facts": "1 paid invoice line has the same request, supplier, date and amount as a line that was paid before. US$32,698.40 was paid on it. The agreement pays US$33,577.60 a month. For June 2022 the total paid is US$65,396.80."
   }
  ],
  "exercise": [

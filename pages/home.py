@@ -44,6 +44,11 @@ def switches(r):
     return f'<div class="switches" id="rules">{"".join(out)}</div><p class="note" style="margin-top:14px">{note}</p>'
 
 
+def levels(r):
+    top = r["exposure"]["levels"][0]["money"]
+    return "".join(f'<label><input type="radio" name="level" value="{x["id"]}"{" checked" if x["id"] == "above_month" else ""}><span>{x["assumption"]}</span><b class="num">{usd(x["money"])}</b><i style="width:{max(0.6, x["money"] / top * 100):.1f}%"></i></label>' for x in r["exposure"]["levels"])
+
+
 def pilots():
     v = json.loads((DATA / "ai" / "verdicts.json").read_text())
     words = {
@@ -110,6 +115,13 @@ def main():
 <section><div class="wrap split late">
 <div class="head"><h2>Would you ask?</h2><p>Five real cases from the file. They look alike at first. Decide, and then see what the records say.</p><div class="steps" id="case-steps"></div></div>
 <div><div class="case" id="case"></div><div class="says" id="case-end" hidden style="margin-top:26px"></div></div>
+</div></section>
+
+<section><div class="wrap split late">
+<div class="head"><h2>How much could be lost? It depends on one assumption.</h2><p>A repeated line is not always a loss. So the amount is counted three times, each time with a different assumption, and all three are written down.</p></div>
+<div><div class="choices" role="radiogroup" aria-label="Assumption" id="levels">{levels(r)}</div>
+<div class="says" id="levels-says" aria-live="polite" style="margin-top:22px"></div>
+<div class="scroll" style="margin-top:30px"><table class="bars" id="patterns"><caption>What kind of question is it?</caption><thead><tr><th scope="col">What the records show</th><th scope="col" class="r">Requests</th><th scope="col" class="r">Amount</th></tr></thead><tbody></tbody></table></div></div>
 </div></section>
 
 <section><div class="wrap split">

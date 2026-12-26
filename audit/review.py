@@ -8,6 +8,7 @@ import json
 from .invoices import one
 from .paths import DATA
 from .results import rows
+from .score import PATTERNS
 
 SUPPLIER = "(select code from codes where kind = 'S' and official = {0}) as supplier"
 REQUEST = "(select code from codes where kind = 'R' and official = {0}) as request"
@@ -21,7 +22,7 @@ def money(v):
 def sentence(r):
     """What the records say, written by a fixed rule and not by a model. It cannot invent a number."""
     n = r["open_lines"]
-    first = f"{money(r['open_money'])} was paid a second time on {n} invoice line{'s' if n > 1 else ''}: same request, supplier, date and amount as a line that was already paid."
+    first = f"{n} paid invoice line{'s have' if n > 1 else ' has'} the same request, supplier, date and amount as a line that was paid before. {money(r['open_money'])} was paid on {'them' if n > 1 else 'it'}."
     if r["per_month"]:
         worst = max((m for m in r["months"] if m["again"]), key=lambda m: m["paid"])
         return first + f" The agreement pays {money(r['per_month'])} a month. For {worst['name']} the total paid is {money(worst['paid'])}."
@@ -39,6 +40,8 @@ def short_list(con, n=50):
         r["rank"] = i
         r["request"], r["supplier"], r["customer"] = one(con, f"select (select code from codes where kind = 'R' and official = '{q}'), (select code from codes where kind = 'S' and official = '{r.pop('s')}'), (select code from codes where kind = 'C' and official = '{r.pop('c')}')")
         r["service"] = one(con, f"select any_value(service) from agreements where request = '{q}'")[0]
+        r["above_month"], r["above_year"], r["months_paid"], r["empty_months"], r["pattern"] = one(con, f"select above_month::double, above_year::double, months_paid, empty_months, pattern from open_requests where request = '{q}'")
+        r["ask"] = PATTERNS[r["pattern"]]
         r["months"] = rows(con, f"""
             select strftime(date_trunc('month', coalesce(l.billed, l.delivered)), '%B %Y') as name, date_trunc('month', coalesce(l.billed, l.delivered))::date::varchar as month,
                 sum(l.paid)::double as paid, coalesce(sum(t.paid) filter (t.status = 'open'), 0)::double as again, count(*) filter (l.paid > 0) as lines
