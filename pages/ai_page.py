@@ -39,7 +39,7 @@ def main():
     s, miss = read["summary"], read["miscounted"]
     yes = sum(x["approved"] for x in v.values())
     controls = [
-        ("No document is sent out", "The language model is a file on the own computer. No report, no name and no amount goes to an outside service.", code("ai/read.py")),
+        ("No document is sent out", "The language model is one file that runs on an ordinary computer. No report, no name and no amount goes to an outside service.", code("ai/read.py")),
         ("Limits come first", "Each pilot had its limits in a file before its test. The file has not changed since.", code("ai/limits.json")),
         (
             "The test is unseen",
@@ -82,7 +82,7 @@ def main():
 <div class="wrap split" style="margin-top:var(--space)">
 <div class="head"><h3>The model also found {miss["report_agrees_with_model"]} differences in the official papers</h3></div>
 <div><p>In {miss["all"]} reports the model's number of findings differed from the table of the audit committee. All {miss["all"]} were opened and read. {miss["no_answer"]} times the model had given no usable answer. In the other {miss["report_agrees_with_model"]} the report itself says what the model says, and the table shows another number.</p>
-<div style="margin-top:20px"></div>{table(("Report", "The report says", "The table says"), [(r["report"], r["what_the_report_says"], r["table_says"]) for r in miss["list"]], right=(2,), cls="folds")}</div></div></section>
+<div style="margin-top:20px"></div>{table(("Report", "The report says", "The table says"), [(r["report"], r["what_the_report_says"], r["table_says"]) for r in miss["list"]], right=(2,), cls="folds named")}</div></div></section>
 
 <section><div class="wrap split">
 <div class="head"><h2>Pilot 3. Write the first draft of a question</h2>{stamp(v["draft"])}<p>The same model wrote {draft["drafts"]} letters from the facts of {draft["drafts"]} open questions. All of them passed the checks.</p><p>Then every letter was read, and {draft["read"]["change"]} needed another sentence. In two kinds of letters the reason was usually wrong, so those two stay switched off.</p></div>
@@ -102,7 +102,7 @@ def main():
 
 <section><div class="wrap split">
 <div class="head"><h2>When would the letters be switched off again?</h2><p>An approval is not for ever. This is the plan for the time after it.</p></div>
-<div>{table(("When", "What is checked", "Switch it off if"), watch, cls="folds")}</div></div></section>
+<div>{table(("When", "What is checked", "Switch it off if"), watch, cls="folds named")}</div></div></section>
 """
     page(
         "ai",

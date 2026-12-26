@@ -40,17 +40,17 @@ def main():
 <section><div class="wrap split">
 <div class="head"><h2>The same report as a Power BI project</h2></div>
 <div><p>One Python file describes the report: {len(model["tables"])} tables, {len(model["measures"])} formulas, {len(pages)} pages and {visuals} visuals. From it come the NusaBI report and a {code("powerbi", "Power BI project")}. The formulas are the same in both, letter by letter, and a test fails if they drift apart.</p>
-<pre style="margin-top:20px">Share stopped, repeats that no record explains =
+<pre tabindex="0" style="margin-top:20px">Share stopped, repeats that no record explains =
 DIVIDE(
     CALCULATE([Lines stopped], Found[A record explains it] = "No"),
     CALCULATE([Lines found], Found[A record explains it] = "No")
 )</pre>
 <p style="margin-top:20px">So a team can keep Power BI as its own tool, while everybody else reads the same report in a browser, without an account.</p>
-<p class="note" style="margin-top:14px">The Power BI project follows the published file rules of Microsoft, and an automatic check compares it with them. It has not been opened in Power BI Desktop yet, because that needs Windows.</p></div></div></section>
+<p class="note" style="margin-top:14px">Two automatic checks run on every change: the files follow the rules that Microsoft publishes, and Microsoft's own library reads the model without an error. It has not been opened in Power BI Desktop yet, because that needs Windows.</p></div></div></section>
 
 <section><div class="wrap split">
 <div class="head"><h2>When would I use which?</h2><p>Power BI for a company that already works with Microsoft 365. NusaBI when a report has to open anywhere, when no data may leave the device, or when the right chart does not exist yet.</p></div>
-<div>{table(("", "Power BI", "NusaBI"), [(f"<b>{a}</b>", b, c) for a, b, c in compare], cls="folds")}
+<div>{table(("", "Power BI", "NusaBI"), [(f"<b>{a}</b>", b, c) for a, b, c in compare], cls="folds named")}
 <p class="note" style="margin-top:16px">NusaBI is an independent project. Power BI is a trademark of Microsoft, which has nothing to do with it.</p></div></div></section>
 """
     page("nusabi", "NusaBI: my own version of Power BI", "A business intelligence tool that I built myself, with three new visuals for audit work, and the same report as a Power BI project.", body, "/nusabi")

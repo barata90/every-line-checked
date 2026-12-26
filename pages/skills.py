@@ -34,7 +34,7 @@ def groups(r, ai):
         ("Develop AI and keep it under control", [
             ("Try AI for planning, documents and reports", f"Three pilots: choose what to check first, read {ai['read']['summary']['reports']} audit reports, and draft {ai['draft']['drafts']} letters.", [A("/ai", "AI pilots")]),
             ("Test accuracy, fairness and reliability before use", "Limits were written first. Two of three pilots were refused, one of them for less than one point.", [A("/ai", "Limits and results"), code("ai/limits.json", "the limits")]),
-            ("Approved environments and safe data", "A small open model runs on the own computer. No document is sent out.", [code("ai/read.py", "The model"), A("/ai", "controls")]),
+            ("Approved environments and safe data", "A small open model runs on an ordinary computer, without an outside service. No document is sent out.", [code("ai/read.py", "The model"), A("/ai", "controls")]),
             ("Write down limits and watch the model after approval", "Reading every letter showed two kinds that no check had stopped. They stay switched off, and four rules say when the rest is.", [A("/ai", "When it is switched off")]),
         ]),
         ("Support every audit", [

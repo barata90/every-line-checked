@@ -38,12 +38,15 @@ def pct(v, digits=0):
 
 
 def table(head, rows, *, cls="", caption="", right=()):
-    """Green-bar table. `right` lists the columns with numbers."""
+    """Green-bar table. `right` lists the columns with numbers. With the class "folds" each row becomes a block on a phone, and with
+    "named" each cell then says which column it comes from."""
     side = lambda i: ' class="r"' if i in right else ""
     top = "".join(f"<th scope=col{side(i)}>{h}</th>" for i, h in enumerate(head))
-    body = "".join("<tr>" + "".join(f"<td{side(i)}>{c}</td>" for i, c in enumerate(r)) + "</tr>" for r in rows)
+    label = lambda i: f' data-h="{esc(head[i])}"' if "named" in cls and i else ""
+    body = "".join("<tr>" + "".join(f"<td{side(i)}{label(i)}>{c}</td>" for i, c in enumerate(r)) + "</tr>" for r in rows)
     title = f"<caption>{caption}</caption>" if caption else ""
-    return f'<div class="scroll"><table class="bars {cls}">{title}<thead><tr>{top}</tr></thead><tbody>{body}</tbody></table></div>'
+    reach = "" if "folds" in cls else ' tabindex="0"'  # a wide table can then be moved with the arrow keys
+    return f'<div class="scroll"{reach}><table class="bars {cls}">{title}<thead><tr>{top}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
 def pic(name, alt, lazy=True):

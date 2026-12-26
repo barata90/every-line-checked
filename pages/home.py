@@ -90,7 +90,7 @@ def main():
     buy = {t["id"]: t for t in p["tests"]}
     body = f"""
 <section class="wall"><div class="wrap">
-<h1>Most audits check a sample.<br>This one checks every line.</h1>
+<h1>Most audits check a sample. <br>This one checks every line.</h1>
 <div class="intro"><p class="lead">This sheet holds {n(i["lines"])} real invoice lines of a telecom fund, in the order they arrived. {usd(i["paid"])} was paid on them. Try both ways.</p>
 <div class="row"><button type="button" class="main" {DO}="check">Check every line</button><button type="button" {DO}="sample">Take a sample of 25</button></div></div>
 </div>

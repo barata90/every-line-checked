@@ -52,7 +52,7 @@ function lesson(box, { id, items }) {
       .map((q, i) => {
         if (i > given.length) return '';
         const g = given[i];
-        return `<div class="ask"><p class="statement">${esc(q.text)}</p>${g === undefined ? `<div class="row">${q.choices.map((c, k) => `<button type="button" data-q="${i}" data-k="${k}">${esc(c)}</button>`).join('')}</div>` : `<div class="says"><p class="main-point">${g === q.right ? 'Right.' : `Not quite. The better answer is “${esc(q.choices[q.right])}”.`}</p><p>${esc(q.why)}</p></div>`}</div>`;
+        return `<div class="one-question"><p class="statement">${esc(q.text)}</p>${g === undefined ? `<div class="row">${q.choices.map((c, k) => `<button type="button" data-q="${i}" data-k="${k}">${esc(c)}</button>`).join('')}</div>` : `<div class="says"><p class="main-point">${g === q.right ? 'Right.' : `Not quite. The better answer is “${esc(q.choices[q.right])}”.`}</p><p>${esc(q.why)}</p></div>`}</div>`;
       })
       .join('');
     $$('[data-q]', box).forEach((b) =>

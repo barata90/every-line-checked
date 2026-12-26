@@ -29,6 +29,21 @@ def test_every_page_fits_and_can_be_read(visit, path, width):
     assert page.evaluate(small) == [], "text too small to read"
 
 
+@pytest.mark.parametrize("width", [1440, 390])
+@pytest.mark.parametrize("path", [*PAGES, "/report"])
+def test_nothing_shuts_a_reader_out(visit, path, width):
+    """axe-core looks for the barriers of WCAG 2.1, levels A and AA: contrast, names of fields, order of headings, use without a mouse."""
+    axe = SITE.parent / "node_modules" / "axe-core" / "axe.min.js"
+    if not axe.exists():
+        pytest.skip("needs npm ci in the folder site")
+    page = visit(path, width, 1000 if width > 600 else 844, bypass_csp=True)
+    page.wait_for_load_state("networkidle")
+    page.wait_for_timeout(6000 if path == "/report" else 700)
+    page.evaluate(axe.read_text())
+    found = page.evaluate("axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'] }).then((r) => r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).slice(0, 4).join(', ')}`))")
+    assert found == []
+
+
 def test_a_wrong_address_leads_to_all_pages(visit):
     page = visit("/404")
     assert "does not exist" in page.inner_text("h1") and page.locator("main .list a").count() == 12

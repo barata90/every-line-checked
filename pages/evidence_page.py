@@ -112,7 +112,7 @@ def main():
 
 <section><div class="wrap split">
 <div class="head"><h2>How good is each test?</h2><p>The official reviewer decided on every line and wrote down a reason. So the tests can be measured.</p></div>
-<div>{table(("Test", "Lines found", "Of these, refused or reduced by the reviewer", "Of the reviewer's own cases, found by the test", "Decision"), quality, right=(1, 2, 3))}
+<div>{table(("Test", "Lines found", "Of these, refused or reduced by the reviewer", "Of the reviewer's own cases, found by the test", "Decision"), quality, right=(1, 2, 3), cls="folds named")}
 <p class="note" style="margin-top:16px">The two tests at the end point at too many good lines. They were tried, and they are not used.</p></div></div></section>
 
 <section><div class="wrap split">
@@ -122,7 +122,7 @@ def main():
 
 <section><div class="wrap split">
 <div class="head"><h2>What the data cannot say, and who has to know</h2></div>
-<div>{table(("What is wrong", "What it means", "Who hears about it"), [(f"<b>{a}</b>", b, x) for a, b, x in limits], cls="folds")}</div></div></section>
+<div>{table(("What is wrong", "What it means", "Who hears about it"), [(f"<b>{a}</b>", b, x) for a, b, x in limits], cls="folds named")}</div></div></section>
 
 <section id="monthly"><div class="wrap split">
 <div class="head"><h2>The monthly run</h2><span class="stamp wait-for">Built, waits for a yes</span></div>
@@ -137,7 +137,7 @@ def main():
 
 <section><div class="wrap split">
 <div class="head"><h2>What is kept, where, and who can see it</h2></div>
-<div>{table(("What", "Where", "How long", "Who"), [(f"<b>{a}</b>", b, x, d) for a, b, x, d in keep], cls="folds")}
+<div>{table(("What", "Where", "How long", "Who"), [(f"<b>{a}</b>", b, x, d) for a, b, x, d in keep], cls="folds named")}
 <p class="note" style="margin-top:16px">These are the rules for public data. Internal data needs more: a protected server, access by name, a log of every access, and a date on which it is deleted.</p></div></div></section>
 
 <section><div class="wrap split">
