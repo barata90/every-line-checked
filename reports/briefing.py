@@ -114,7 +114,7 @@ def facts(tmp):
             ],
             "ok": [v[k]["approved"] for k in ("rank", "read", "draft")],
             "text": "A close miss is still a miss. The limits stay as they were written, and the first two uses go back to work before the next test.",
-            "notes": "I tested three uses of AI. For each one I wrote down what it must reach before I started. That is why two of them failed, although their numbers look good.\n\nThe first one finds almost four times as many refused lines as checking the largest amounts first. But in its weakest month it found less than the limit. The second one reads the number of findings well and the amounts not well enough.\n\nThe third one may be used. It writes a first draft of a letter. A person reads and sends every letter. All 100 drafts were read one by one. For two kinds of question the wording was not good enough, so these two are blocked.",
+            "notes": "Three uses of AI were tested. For each one, the limits were written down before the first test. That is why two of them failed, although their numbers look good.\n\nThe first one finds almost four times as many refused lines as checking the largest amounts first. But in its weakest month it found less than the limit. The second one reads the number of findings well and the amounts not well enough.\n\nThe third one may be used. It writes a first draft of a letter. A person reads and sends every letter. In the test, a second AI read all 100 drafts next to their records. For two kinds of question the wording was not good enough, so these two are blocked.",
         },
         "six": {
             "title": "Three decisions today",

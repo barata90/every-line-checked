@@ -23,7 +23,7 @@ def groups(r, ai):
             ("Reproducible work in SQL and Python", "Seven commands repeat everything. The same SQL files run on a server and in your browser, with the same result.", [A("/tests", "Run a test"), code("audit", "Python")]),
             ("Test everything instead of a sample", f"All {n(i['lines'])} lines, drawn on one sheet. A sample of 25 almost always misses the {n(twice['by_status']['open']['n'])} open ones.", [A("/", "Start page")]),
             ("Trends, unusual patterns and weak controls", "Two pictures of the same control: the first one blames the wrong years, the second one is fair. Twelve more tests look for unusual amounts, days and numbers in any list.", [A("/#trend", "The trend"), A("/report#control", "dashboard"), A("/your-file", "any list")]),
-            ("Check exceptions and false alarms, never call them findings", f"Five tested explanations removed {n(twice['paid_again']['n'] - twice['by_status']['open']['n'])} needless questions. A sixth was tried and thrown out.", [A("/#rules", "Switch the rules off"), A("/review", "Review desk")]),
+            ("Check exceptions and false alarms, never call them findings", f"Five rules cleared {n(next(t['explained'] for t in r['tests'] if t['id'] == 'paid_twice'))} lines that a record explains, so nobody has to ask about them. A sixth rule was tried and thrown out.", [A("/#rules", "Switch the rules off"), A("/review", "Review desk")]),
             ("Dashboards for the people in charge", "Risk patterns, audit coverage, exceptions and action status, each with a text that rewrites itself.", [A("/report", "Dashboard"), A("/files/briefing.pptx", "slides for the board")]),
             ("Continuous auditing with approved tests, limits and a schedule", "A monthly job with five approved tests and written alarm limits. It stops if a file is not complete, and it reports to a person.", [A("/evidence#monthly", "Monthly run")]),
             ("Lineage, versions and evidence for an independent review", "Every number leads back to one file, every file has a fingerprint, and you can check it in the browser.", [A("/evidence", "Check a file"), A("/files/working-papers.xlsx", "working papers")]),
@@ -88,7 +88,7 @@ def main():
 <li><div><h3>Certificates</h3><p>This page shows work, not papers. No certificate such as CISA or CIA is claimed here.</p></div></li>
 <li><div><h3>Private systems</h3><p>Everything here is public data. In a company there are access requests, confidential files and people to talk to, and none of that can be shown on a public page.</p></div></li>
 <li><div><h3>Answers from the other side</h3><p>Nobody at the fund, the suppliers or the company was asked. So every open line is a question, and none is a finding.</p></div></li>
-<li><div><h3>How it was made</h3><p>I worked with an AI coding assistant. The questions, the limits, the decisions and the responsibility for each number are mine.</p></div></li>
+<li><div><h3>How it was made</h3><p>I set the goal and the requirements, and I worked with an AI coding assistant. I am responsible for every number on these pages.</p></div></li>
 </ul></div></section>
 """
     page(

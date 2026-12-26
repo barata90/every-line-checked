@@ -24,7 +24,7 @@ def main():
     ]
     body = f"""
 <section class="pagehead"><div class="wrap"><h1>I built my own version of Power BI</h1>
-<p class="lead">It is called NusaBI. Tables, relationships, formulas, filters, 27 kinds of visuals and the editor around them: I designed and built it myself. The dashboard of this project runs on it.</p>
+<p class="lead">It is called NusaBI. Tables, relationships, formulas, filters, 27 kinds of visuals and the editor around them: I designed and built it. The dashboard of this project runs on it.</p>
 <div class="row" style="margin-top:28px"><a class="button main" href="/report">Open the dashboard</a><a class="button" href="/report/?edit">Open it in the editor</a></div>
 <figure style="margin-top:44px"><a href="/report/?edit">{pic("nusabi-editor.webp", "The editor of NusaBI with the dots visual selected: its fields and settings in the middle, the tables and formulas on the right", lazy=False)}</a><figcaption>The editor. Tables and formulas on the right, the kinds of visuals next to them, pages at the bottom. You may change everything here. Your changes stay on your device.</figcaption></figure></div></section>
 
@@ -53,7 +53,7 @@ DIVIDE(
 <div>{table(("", "Power BI", "NusaBI"), [(f"<b>{a}</b>", b, c) for a, b, c in compare], cls="folds named")}
 <p class="note" style="margin-top:16px">NusaBI is an independent project. Power BI is a trademark of Microsoft, which has nothing to do with it.</p></div></div></section>
 """
-    page("nusabi", "NusaBI: my own version of Power BI", "A business intelligence tool that I built myself, with three new visuals for audit work, and the same report as a Power BI project.", body, "/nusabi")
+    page("nusabi", "NusaBI: my own version of Power BI", "The business intelligence tool that I built, with three new visuals for audit work, and the same report as a Power BI project.", body, "/nusabi")
 
 
 if __name__ == "__main__":

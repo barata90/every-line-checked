@@ -51,7 +51,7 @@ def main():
         ("Everything can be repeated", "Model, version, instructions and all answers are kept. The same input gives the same answer.", code(".github/workflows/ai-pilot.yml", "The test run")),
     ]
     watch = [
-        ("Each month", "20 letters, picked by chance, are read next to their records.", "More than 2 need another meaning"),
+        ("Each month", "A person reads 20 letters, picked by chance, next to their records.", "More than 2 need another meaning"),
         ("Each month", "The share of letters that the checks stop is written down.", "It doubles within a quarter"),
         ("With each new version", "The full test runs again on the same cases.", "Any limit is missed"),
         ("At any time", "A reader reports a letter that says something false.", "One case is enough to pause that kind of letter"),
@@ -81,12 +81,12 @@ def main():
 <div><div class="case" id="quiz"></div></div></div>
 <div class="wrap split" style="margin-top:var(--space)">
 <div class="head"><h3>The model also found {miss["report_agrees_with_model"]} differences in the official papers</h3></div>
-<div><p>In {miss["all"]} reports the model's number of findings differed from the table of the audit committee. All {miss["all"]} were opened and read. {miss["no_answer"]} times the model had given no usable answer. In the other {miss["report_agrees_with_model"]} the report itself says what the model says, and the table shows another number.</p>
+<div><p>In {miss["all"]} reports the model's number of findings differed from the table of the audit committee. The AI assistant that helped to build this project opened and read them all. In {miss["no_answer"]} of them the model had given no usable answer. In the other {miss["report_agrees_with_model"]}, the report itself says what the model says, and the table shows another number.</p>
 <div style="margin-top:20px"></div>{table(("Report", "The report says", "The table says"), [(r["report"], r["what_the_report_says"], r["table_says"]) for r in miss["list"]], right=(2,), cls="folds named")}</div></div></section>
 
 <section><div class="wrap split">
-<div class="head"><h2>Pilot 3. Write the first draft of a question</h2>{stamp(v["draft"])}<p>The same model wrote {draft["drafts"]} letters from the facts of {draft["drafts"]} open questions. All of them passed the checks.</p><p>Then every letter was read, and {draft["read"]["change"]} needed another sentence. In two kinds of letters the reason was usually wrong, so those two stay switched off.</p></div>
-<div>{limits(v["draft"])}<p class="note" style="margin-top:18px">What this pilot teaches: code can check numbers, but not meaning. The next version gets a fourth limit: “a reader changes the meaning of at most 5% of the letters”.</p></div></div>
+<div class="head"><h2>Pilot 3. Write the first draft of a question</h2>{stamp(v["draft"])}<p>The same model wrote {draft["drafts"]} letters from the facts of {draft["drafts"]} open questions. All of them passed the checks.</p><p>Then a second AI, the assistant that helped to build this project, read every letter next to its record. {draft["read"]["change"]} needed another sentence. In two kinds of letters the reason was usually wrong, so those two stay switched off.</p><p>{code("ai/drafts-read.csv", "Every verdict with its reason")}</p></div>
+<div>{limits(v["draft"])}<p class="note" style="margin-top:18px">What this pilot teaches: code can check numbers, but not meaning. The next version gets a fourth limit, and a person measures it: at most 5% of the letters need another meaning.</p></div></div>
 <div class="wrap" style="margin-top:var(--space)"><h3>Try to get a bad letter past the checks</h3><p style="margin:10px 0 22px">Change the letter. Write another amount, accuse somebody, or add a guess. The checks run while you type.</p>
 <div class="split even"><div><label for="letter-kind">Kind of letter</label><select id="letter-kind" style="width:100%;margin:8px 0 18px"></select><h4>The facts the model got</h4><ul id="letter-facts" class="facts-list"></ul></div>
 <div><label for="letter-text">The letter</label><textarea id="letter-text" rows="10" style="width:100%;margin-top:8px"></textarea><div class="says" id="letter-says" aria-live="polite" style="margin-top:14px"></div></div></div></div></section>

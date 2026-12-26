@@ -168,7 +168,7 @@ def main():
 </div></section>
 
 <section><div class="wrap split">
-<div class="head"><h2>The dashboard runs on a tool that I built myself</h2><p>NusaBI is my own version of Power BI. It has tables and relationships, formulas close to DAX, charts that filter each other, and an editor. It runs in the browser and sends no data anywhere.</p><p>For this project I built three new visuals: dots that never hide a small group, a map of a process, and a text that rewrites itself with every click.</p><div class="row" style="margin-top:8px"><a class="button main" href="/report">Open the dashboard</a><a class="button" href="/nusabi">About NusaBI</a></div></div>
+<div class="head"><h2>The dashboard runs on my own version of Power BI</h2><p>It is called NusaBI. It has tables and relationships, formulas close to DAX, charts that filter each other, and an editor. It runs in the browser and sends no data anywhere.</p><p>For this project I built three new visuals: dots that never hide a small group, a map of a process, and a text that rewrites itself with every click.</p><div class="row" style="margin-top:8px"><a class="button main" href="/report">Open the dashboard</a><a class="button" href="/nusabi">About NusaBI</a></div></div>
 <a href="/report">{pic("dashboard.webp", "The dashboard in NusaBI: key figures, one dot for every 2,000 lines, and a map of the states")}</a>
 </div></section>
 

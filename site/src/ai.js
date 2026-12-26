@@ -86,7 +86,7 @@ function letters({ letters: list, rules, drafts }) {
     const same = area.value === first(e);
     says(
       text,
-      stopped.length ? 'Stopped. Nobody would see this letter.' : !e.allowed && same ? 'The checks let it pass. A reader did not.' : 'It passes the checks. Now a person reads it.',
+      stopped.length ? 'Stopped. Nobody would see this letter.' : !e.allowed && same ? 'The checks let it pass. The second AI that read it did not.' : 'It passes the checks. Now a person reads it.',
       [
         stopped.length ? `${stopped.join('. ')}.` : !e.allowed && same ? `${e.read.reason} ${e.fine === 0 ? `All ${e.drafts}` : `${e.drafts - e.fine} of ${e.drafts}`} letters of this kind had such a sentence, so the model may not write them.` : same ? `${e.fine} of ${e.drafts} letters of this kind were fine as they were.` : 'Every number stands in the facts, and no word accuses or guesses. The checks cannot tell whether the sentence is true.',
         !stopped.length && same && e.allowed ? 'Try it: change one digit of an amount, or write that somebody made a mistake.' : '',

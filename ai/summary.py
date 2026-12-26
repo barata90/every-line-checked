@@ -63,7 +63,7 @@ def draft():
     s["read"]["allowed_kinds"] = ok
     return {
         "ran": "2026-12-26", **WHERE, "model": MODEL, **s,
-        "sentence": f"All {s['drafts']} drafts passed the checks. Then every draft was read, and {bad} needed another sentence. So it may write {ok} of {len(kinds)} kinds of letters, and a person reads each one.",
+        "sentence": f"All {s['drafts']} drafts passed the checks. Then a second AI read every draft, and {bad} needed another sentence. So it may write {ok} of {len(kinds)} kinds of letters, and a person reads each one before it is sent.",
     }  # fmt: skip
 
 

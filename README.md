@@ -37,7 +37,7 @@ Nobody has been asked yet. So everything here is a question, and nothing is a fi
 |---|---|---|
 | Choose what to check first | 3 of 4 | Not approved. In its worst month it found 29.2% of the refused money, and the limit was 30% |
 | Read audit reports | 3 of 5 | Not approved. Both amounts were right in 83.5% of 333 reports, and the limit was 95% |
-| Write the first draft of a letter | 3 of 3 | Approved for 4 of 6 kinds of question. A person reads every letter |
+| Write the first draft of a letter | 3 of 3 | Approved for 4 of 6 kinds of question. A person has to read each letter before it is sent |
 
 The limits are in [`ai/limits.json`](ai/limits.json). Its history shows that they were written before the first test. The language model has 3 billion parameters and runs on an ordinary computer, so no document has to leave the house.
 

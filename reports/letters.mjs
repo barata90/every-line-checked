@@ -26,7 +26,7 @@ const body = [
   new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun('Before you send a letter')] }),
   ...['Read it, change it, and sign it with your own name. Nothing here was sent.', 'Put the real names in. Suppliers, customers and requests carry codes, because a question is not a judgement.', 'If one supplier has several requests, put them into one letter.'].map((t) => p(t, { numbering: { reference: 'steps', level: 0 }, spacing: { after: 80, line: 290 } })),
   new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun('How the drafts were made')] }),
-  p(`A small language model wrote ${written} of them. A program compared every number with the records, and each draft was read. For the other ${list.length - written} the wording was not good enough, so they carry a standard text.`),
+  p(`A small language model wrote ${written} of them. A program compared every number with the records, and a second AI read each draft. For the other ${list.length - written} the wording was not good enough, so they carry a standard text.`),
   p('The review desk shows the records behind each letter: every-line-checked.vercel.app/review'),
   new Paragraph({ heading: HeadingLevel.HEADING_2, pageBreakBefore: true, children: [new TextRun('All letters in this file')] }),
   overview,

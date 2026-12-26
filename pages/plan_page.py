@@ -4,9 +4,9 @@ import json
 
 from audit.paths import SITE
 
-from .shell import page
+from .shell import load, n, page, pct
 
-# Every score is a starting value of mine, from 1 to 5. In a real plan the audit team sets them.
+# Every score is a starting value from 1 to 5, set by judgement. In a real plan the audit team sets them.
 IDEAS = [
     {"id": "paid-twice", "area": "Money going out", "name": "Paid twice", "goal": "Every service is paid once.", "data": "Invoice lines, payments, agreements", "rule": "Same supplier, same date and same amount as a line that was already paid.", "false": "Equal services for several places.", "asks": "Accounts payable", "risk": 4, "ready": 5, "value": 5, "weeks": 3, "done": "/tests#paid_twice"},
     {"id": "late-order", "area": "Money going out", "name": "Order after the invoice", "goal": "Every purchase is approved before the supplier starts.", "data": "Orders with their time, invoices", "rule": "The order was written after the date of the invoice.", "false": "Urgent repairs with a written approval.", "asks": "Purchasing", "risk": 4, "ready": 5, "value": 4, "weeks": 2, "done": "/tests#order_after_invoice"},
@@ -30,12 +30,16 @@ IDEAS = [
 
 
 def main():
+    twice = next(t for t in load("results")["tests"] if t["id"] == "paid_twice")
     (SITE / "data" / "plan.json").write_text(json.dumps(IDEAS, ensure_ascii=False, separators=(",", ":")))
     steps = [
         ("What should be true?", "Payments are made once for each service delivered."),
-        ("Which data shows it?", "Invoice lines with supplier, date and amount, and the agreement with the price of a month. Two owners had to be asked, because the two files come from two systems."),
+        ("Which data shows it?", "Invoice lines with supplier, date and amount, and the agreement with the price of a month. The two files come from two systems, so they had to be matched first."),
         ("What is the rule?", "Same request, same supplier, same date and same amount as an earlier paid line."),
-        ("How often is it wrong?", "Tried on all 59,118 repeats. The official reviewer had refused 79% of them, so the rule points at the right place. Five explanations then removed three of four needless questions."),
+        (
+            "How often is it wrong?",
+            f"Tried on all {n(twice['found'])} repeats. The official reviewer had refused or reduced {pct(twice['agreement'])} of them, so the rule points at the right place. Five rules then cleared {n(twice['explained'])} of the {n(twice['found'] - twice['stopped'])} lines that were paid again.",
+        ),
         ("What does a person say?", "The largest 50 requests go to the review desk. A person asks, leaves it, or wants more data."),
         ("May it run every month?", "Yes, after the head of audit agrees with the rule, the limits and the owner. Until then it runs only by hand."),
     ]
@@ -49,7 +53,7 @@ def main():
 <div><label for="w-ready">Ready data counts <span></span></label><input type="range" id="w-ready" min="0" max="5" value="2"></div>
 <div><label for="w-value">Value counts <span></span></label><input type="range" id="w-value" min="0" max="5" value="2"></div>
 <div><label for="weeks">Time of one person: <span></span></label><input type="range" id="weeks" min="4" max="52" step="2" value="12"></div>
-<p class="note">All scores are my own starting values. In a real plan the audit team sets them, and you can change each one below.</p></div>
+<p class="note">All scores are starting values, set by judgement and not by data. In a real plan the audit team sets them, and you can change each one below.</p></div>
 <div><div class="says" id="plan-says" aria-live="polite"></div><div id="plan-areas" style="margin-top:26px"></div></div>
 </div></section>
 
