@@ -7,6 +7,8 @@ the same reason did it find? The same labels also judge the explanations that cl
 from .invoices import MONTHLY, TRIED, head, one
 from .paths import SQL
 
+LIMIT = 0.25  # an explanation may clear at most this share of the known duplicates
+
 
 def tests(con):
     out = []
@@ -29,10 +31,13 @@ def tests(con):
 
 
 def explanations(con):
-    """An explanation is only good if it would rarely clear a line that the reviewer refused as a duplicate."""
+    """An explanation is only good if it would rarely clear a line that the reviewer refused as a duplicate.
+
+    The limit: an explanation that would clear more than a quarter of the known duplicates is not used."""
     rules = {
         "Several equal lines on one invoice": ("true", "invoice = earlier_invoice"),
         "Within the agreed cost of that period": ("per_month > 0 and months_per_bill is not null", "with_it <= per_month * months_per_bill * 1.02"),
+        "Each line covers several months of the agreed year": ("per_month > 0 and asked > per_month * coalesce(months_per_bill, 1) * 1.02", "request_with_it <= (per_month * months + one_time) * 1.001"),
         "Within the agreed one-time cost": ("per_month = 0 and one_time > 0", "request_with_it <= one_time * 1.001"),
         "No more payments than months": ("per_month > 0 and months_per_bill = 1", "equal_paid + 1 <= months"),
     }
@@ -42,7 +47,7 @@ def explanations(con):
     out = []
     for name, (applies, clears) in rules.items():
         n, cleared = one(con, f"select count(*) filter ({applies}), count(*) filter ({applies} and {clears}) from refused_twice")
-        out.append({"rule": name, "tried_on": n, "would_clear": cleared, "share": cleared / n, "used": name != "No more payments than months"})
+        out.append({"rule": name, "tried_on": n, "would_clear": cleared, "share": cleared / n, "used": cleared / n <= LIMIT})
     return out
 
 

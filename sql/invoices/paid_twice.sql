@@ -52,6 +52,7 @@ from (
         case when paid > 0 and (paid_at_the_end <= 1 or running <= came_back + 0.01) then 'The money came back'
              when invoice = earlier_invoice then 'Several equal lines on one invoice'
              when per_month > 0 and with_it <= per_month * months_per_bill * 1.02 then 'Within the agreed cost of that period'
+             when per_month > 0 and asked > per_month * coalesce(months_per_bill, 1) * 1.02 and request_with_it <= (per_month * months + one_time) * 1.001 then 'Each line covers several months of the agreed year'
              when per_month = 0 and one_time > 0 and request_with_it <= one_time * 1.001 then 'Within the agreed one-time cost' end as explained_by
     from (select *, paid_for_period + case when paid = 0 then asked else 0 end as with_it, paid_for_request + case when paid = 0 then asked else 0 end as request_with_it from repeats)
 );

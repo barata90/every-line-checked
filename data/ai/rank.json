@@ -1,0 +1,1069 @@
+{
+ "lines": {
+  "train": 2487332,
+  "tune": 144978,
+  "test": 562313
+ },
+ "trees": 295,
+ "refused_share": 0.04006338152154776,
+ "refused_money": 440889463.0,
+ "check": 0.05,
+ "ways": {
+  "model": {
+   "money_found": 0.5094765853363113,
+   "lines_found": 0.5241477272727273,
+   "hits": 0.41986985741208266,
+   "checked": 28127,
+   "months": [
+    {
+     "month": "2025-01",
+     "lines": 24276,
+     "money_found": 0.2918401167381708,
+     "lines_found": 0.33187294633077763
+    },
+    {
+     "month": "2025-02",
+     "lines": 27705,
+     "money_found": 0.5273424128537252,
+     "lines_found": 0.526829268292683
+    },
+    {
+     "month": "2025-03",
+     "lines": 18551,
+     "money_found": 0.439534087817067,
+     "lines_found": 0.5623052959501558
+    },
+    {
+     "month": "2025-04",
+     "lines": 22199,
+     "money_found": 0.34796798449712396,
+     "lines_found": 0.5863636363636363
+    },
+    {
+     "month": "2025-05",
+     "lines": 21116,
+     "money_found": 0.7152946633575388,
+     "lines_found": 0.5935672514619883
+    },
+    {
+     "month": "2025-06",
+     "lines": 23813,
+     "money_found": 0.7104058981351101,
+     "lines_found": 0.5734177215189873
+    },
+    {
+     "month": "2025-07",
+     "lines": 26654,
+     "money_found": 0.42007929354078494,
+     "lines_found": 0.39638281838733985
+    },
+    {
+     "month": "2025-08",
+     "lines": 24435,
+     "money_found": 0.34904181858120104,
+     "lines_found": 0.42719382835101255
+    },
+    {
+     "month": "2025-09",
+     "lines": 24881,
+     "money_found": 0.4101465602893612,
+     "lines_found": 0.5486238532110091
+    },
+    {
+     "month": "2025-10",
+     "lines": 27645,
+     "money_found": 0.586176597286789,
+     "lines_found": 0.5459221160911095
+    },
+    {
+     "month": "2025-11",
+     "lines": 18417,
+     "money_found": 0.3983180426747661,
+     "lines_found": 0.5826446280991735
+    },
+    {
+     "month": "2025-12",
+     "lines": 19417,
+     "money_found": 0.6459936656663934,
+     "lines_found": 0.5420219244823387
+    },
+    {
+     "month": "2026-01",
+     "lines": 24333,
+     "money_found": 0.5374189726931199,
+     "lines_found": 0.6243739565943238
+    },
+    {
+     "month": "2026-02",
+     "lines": 31554,
+     "money_found": 0.6398768711482297,
+     "lines_found": 0.577560975609756
+    },
+    {
+     "month": "2026-03",
+     "lines": 22564,
+     "money_found": 0.46804916077083814,
+     "lines_found": 0.49727767695099817
+    },
+    {
+     "month": "2026-04",
+     "lines": 24485,
+     "money_found": 0.6896878388599977,
+     "lines_found": 0.5300859598853869
+    },
+    {
+     "month": "2026-05",
+     "lines": 22684,
+     "money_found": 0.5642618526671548,
+     "lines_found": 0.550125313283208
+    },
+    {
+     "month": "2026-06",
+     "lines": 25221,
+     "money_found": 0.7548661686006313,
+     "lines_found": 0.5466434176111595
+    },
+    {
+     "month": "2026-07",
+     "lines": 27372,
+     "money_found": 0.643641696982018,
+     "lines_found": 0.5262206148282098
+    },
+    {
+     "month": "2026-08",
+     "lines": 19588,
+     "money_found": 0.4464286075353993,
+     "lines_found": 0.46271186440677964
+    },
+    {
+     "month": "2026-09",
+     "lines": 23103,
+     "money_found": 0.5260627251369953,
+     "lines_found": 0.5924731182795699
+    },
+    {
+     "month": "2026-10",
+     "lines": 24075,
+     "money_found": 0.5522991325056211,
+     "lines_found": 0.5726829268292682
+    },
+    {
+     "month": "2026-11",
+     "lines": 20847,
+     "money_found": 0.7405111105942053,
+     "lines_found": 0.6854990583804144
+    },
+    {
+     "month": "2026-12",
+     "lines": 17378,
+     "money_found": 0.9261570354324357,
+     "lines_found": 0.6137931034482759
+    }
+   ]
+  },
+  "largest": {
+   "money_found": 0.8692872055325124,
+   "lines_found": 0.13352272727272727,
+   "hits": 0.1069435062395563,
+   "checked": 28127,
+   "months": [
+    {
+     "month": "2025-01",
+     "lines": 24276,
+     "money_found": 0.8559477685862426,
+     "lines_found": 0.11829134720700986
+    },
+    {
+     "month": "2025-02",
+     "lines": 27705,
+     "money_found": 0.8604782117729374,
+     "lines_found": 0.15284552845528454
+    },
+    {
+     "month": "2025-03",
+     "lines": 18551,
+     "money_found": 0.8875213151850122,
+     "lines_found": 0.17289719626168223
+    },
+    {
+     "month": "2025-04",
+     "lines": 22199,
+     "money_found": 0.944239438936393,
+     "lines_found": 0.14545454545454545
+    },
+    {
+     "month": "2025-05",
+     "lines": 21116,
+     "money_found": 0.8732339225045129,
+     "lines_found": 0.13157894736842105
+    },
+    {
+     "month": "2025-06",
+     "lines": 23813,
+     "money_found": 0.8273614735243061,
+     "lines_found": 0.11139240506329114
+    },
+    {
+     "month": "2025-07",
+     "lines": 26654,
+     "money_found": 0.822155231783651,
+     "lines_found": 0.0828937452901281
+    },
+    {
+     "month": "2025-08",
+     "lines": 24435,
+     "money_found": 0.8195566589284943,
+     "lines_found": 0.11957569913211186
+    },
+    {
+     "month": "2025-09",
+     "lines": 24881,
+     "money_found": 0.7929427903426064,
+     "lines_found": 0.11559633027522936
+    },
+    {
+     "month": "2025-10",
+     "lines": 27645,
+     "money_found": 0.831224813667508,
+     "lines_found": 0.12858192505510654
+    },
+    {
+     "month": "2025-11",
+     "lines": 18417,
+     "money_found": 0.9409481102985034,
+     "lines_found": 0.20385674931129477
+    },
+    {
+     "month": "2025-12",
+     "lines": 19417,
+     "money_found": 0.8903153412778101,
+     "lines_found": 0.11814859926918392
+    },
+    {
+     "month": "2026-01",
+     "lines": 24333,
+     "money_found": 0.8874273434035345,
+     "lines_found": 0.13606010016694492
+    },
+    {
+     "month": "2026-02",
+     "lines": 31554,
+     "money_found": 0.8994795754242272,
+     "lines_found": 0.2029268292682927
+    },
+    {
+     "month": "2026-03",
+     "lines": 22564,
+     "money_found": 0.8901838175815578,
+     "lines_found": 0.21415607985480944
+    },
+    {
+     "month": "2026-04",
+     "lines": 24485,
+     "money_found": 0.8985764069403038,
+     "lines_found": 0.15472779369627507
+    },
+    {
+     "month": "2026-05",
+     "lines": 22684,
+     "money_found": 0.9055911160418955,
+     "lines_found": 0.14786967418546365
+    },
+    {
+     "month": "2026-06",
+     "lines": 25221,
+     "money_found": 0.8457043563733687,
+     "lines_found": 0.12118570183086312
+    },
+    {
+     "month": "2026-07",
+     "lines": 27372,
+     "money_found": 0.8027954507006922,
+     "lines_found": 0.12025316455696203
+    },
+    {
+     "month": "2026-08",
+     "lines": 19588,
+     "money_found": 0.8575578034819863,
+     "lines_found": 0.1
+    },
+    {
+     "month": "2026-09",
+     "lines": 23103,
+     "money_found": 0.8859963937501601,
+     "lines_found": 0.12150537634408602
+    },
+    {
+     "month": "2026-10",
+     "lines": 24075,
+     "money_found": 0.8955955668948568,
+     "lines_found": 0.10146341463414635
+    },
+    {
+     "month": "2026-11",
+     "lines": 20847,
+     "money_found": 0.8456809631605889,
+     "lines_found": 0.18832391713747645
+    },
+    {
+     "month": "2026-12",
+     "lines": 17378,
+     "money_found": 0.8031586575495641,
+     "lines_found": 0.11724137931034483
+    }
+   ]
+  },
+  "rule": {
+   "money_found": 0.7726146355418795,
+   "lines_found": 0.3030450994318182,
+   "hits": 0.24272051765207808,
+   "checked": 28127,
+   "months": [
+    {
+     "month": "2025-01",
+     "lines": 24276,
+     "money_found": 0.044442553583292126,
+     "lines_found": 0.12322015334063527
+    },
+    {
+     "month": "2025-02",
+     "lines": 27705,
+     "money_found": 0.7905088677182587,
+     "lines_found": 0.4008130081300813
+    },
+    {
+     "month": "2025-03",
+     "lines": 18551,
+     "money_found": 0.8915777122111663,
+     "lines_found": 0.2803738317757009
+    },
+    {
+     "month": "2025-04",
+     "lines": 22199,
+     "money_found": 0.9418673601994331,
+     "lines_found": 0.3424242424242424
+    },
+    {
+     "month": "2025-05",
+     "lines": 21116,
+     "money_found": 0.86525418098847,
+     "lines_found": 0.2807017543859649
+    },
+    {
+     "month": "2025-06",
+     "lines": 23813,
+     "money_found": 0.7923564302377929,
+     "lines_found": 0.26329113924050634
+    },
+    {
+     "month": "2025-07",
+     "lines": 26654,
+     "money_found": 0.7929593887800797,
+     "lines_found": 0.16126601356443104
+    },
+    {
+     "month": "2025-08",
+     "lines": 24435,
+     "money_found": 0.8076892037028804,
+     "lines_found": 0.21600771456123433
+    },
+    {
+     "month": "2025-09",
+     "lines": 24881,
+     "money_found": 0.7776760162364807,
+     "lines_found": 0.3532110091743119
+    },
+    {
+     "month": "2025-10",
+     "lines": 27645,
+     "money_found": 0.7979633818737334,
+     "lines_found": 0.328434974283615
+    },
+    {
+     "month": "2025-11",
+     "lines": 18417,
+     "money_found": 0.9268494214789366,
+     "lines_found": 0.4297520661157025
+    },
+    {
+     "month": "2025-12",
+     "lines": 19417,
+     "money_found": 0.860304372329064,
+     "lines_found": 0.3654080389768575
+    },
+    {
+     "month": "2026-01",
+     "lines": 24333,
+     "money_found": 0.8226959371814707,
+     "lines_found": 0.4307178631051753
+    },
+    {
+     "month": "2026-02",
+     "lines": 31554,
+     "money_found": 0.900913297389931,
+     "lines_found": 0.4292682926829268
+    },
+    {
+     "month": "2026-03",
+     "lines": 22564,
+     "money_found": 0.8806244954948385,
+     "lines_found": 0.29038112522686027
+    },
+    {
+     "month": "2026-04",
+     "lines": 24485,
+     "money_found": 0.9013718523680814,
+     "lines_found": 0.33954154727793695
+    },
+    {
+     "month": "2026-05",
+     "lines": 22684,
+     "money_found": 0.8882063809937031,
+     "lines_found": 0.33959899749373434
+    },
+    {
+     "month": "2026-06",
+     "lines": 25221,
+     "money_found": 0.8401441089741319,
+     "lines_found": 0.32432432432432434
+    },
+    {
+     "month": "2026-07",
+     "lines": 27372,
+     "money_found": 0.7887409355176266,
+     "lines_found": 0.2603978300180832
+    },
+    {
+     "month": "2026-08",
+     "lines": 19588,
+     "money_found": 0.8508944109452754,
+     "lines_found": 0.2330508474576271
+    },
+    {
+     "month": "2026-09",
+     "lines": 23103,
+     "money_found": 0.881730562457071,
+     "lines_found": 0.34408602150537637
+    },
+    {
+     "month": "2026-10",
+     "lines": 24075,
+     "money_found": 0.8830125414318288,
+     "lines_found": 0.31609756097560976
+    },
+    {
+     "month": "2026-11",
+     "lines": 20847,
+     "money_found": 0.8196603805098047,
+     "lines_found": 0.3370998116760829
+    },
+    {
+     "month": "2026-12",
+     "lines": 17378,
+     "money_found": 0.826047318739352,
+     "lines_found": 0.2689655172413793
+    }
+   ]
+  },
+  "chance": {
+   "money_found": 0.04705025470295715,
+   "lines_found": 0.05215731534090909,
+   "hits": 0.04177480712482668,
+   "checked": 28127,
+   "months": [
+    {
+     "month": "2025-01",
+     "lines": 24276,
+     "money_found": 0.07689435464717614,
+     "lines_found": 0.045454545454545456
+    },
+    {
+     "month": "2025-02",
+     "lines": 27705,
+     "money_found": 0.045533058725818636,
+     "lines_found": 0.05772357723577236
+    },
+    {
+     "month": "2025-03",
+     "lines": 18551,
+     "money_found": 0.035503132180568796,
+     "lines_found": 0.048286604361370715
+    },
+    {
+     "month": "2025-04",
+     "lines": 22199,
+     "money_found": 0.015536025306866081,
+     "lines_found": 0.045454545454545456
+    },
+    {
+     "month": "2025-05",
+     "lines": 21116,
+     "money_found": 0.11277497131019806,
+     "lines_found": 0.04532163742690058
+    },
+    {
+     "month": "2025-06",
+     "lines": 23813,
+     "money_found": 0.016123959830636754,
+     "lines_found": 0.053164556962025315
+    },
+    {
+     "month": "2025-07",
+     "lines": 26654,
+     "money_found": 0.013982377749627137,
+     "lines_found": 0.0452147701582517
+    },
+    {
+     "month": "2025-08",
+     "lines": 24435,
+     "money_found": 0.04342691731349587,
+     "lines_found": 0.05110896817743491
+    },
+    {
+     "month": "2025-09",
+     "lines": 24881,
+     "money_found": 0.017897363753990588,
+     "lines_found": 0.05412844036697248
+    },
+    {
+     "month": "2025-10",
+     "lines": 27645,
+     "money_found": 0.083281762271181,
+     "lines_found": 0.05951506245407789
+    },
+    {
+     "month": "2025-11",
+     "lines": 18417,
+     "money_found": 0.06954243146118773,
+     "lines_found": 0.05371900826446281
+    },
+    {
+     "month": "2025-12",
+     "lines": 19417,
+     "money_found": 0.011326443218645843,
+     "lines_found": 0.048721071863580996
+    },
+    {
+     "month": "2026-01",
+     "lines": 24333,
+     "money_found": 0.038724271803452025,
+     "lines_found": 0.06010016694490818
+    },
+    {
+     "month": "2026-02",
+     "lines": 31554,
+     "money_found": 0.025781443443378682,
+     "lines_found": 0.05268292682926829
+    },
+    {
+     "month": "2026-03",
+     "lines": 22564,
+     "money_found": 0.004013376281773346,
+     "lines_found": 0.030852994555353903
+    },
+    {
+     "month": "2026-04",
+     "lines": 24485,
+     "money_found": 0.03063177077191818,
+     "lines_found": 0.05300859598853868
+    },
+    {
+     "month": "2026-05",
+     "lines": 22684,
+     "money_found": 0.03904450122603891,
+     "lines_found": 0.05764411027568922
+    },
+    {
+     "month": "2026-06",
+     "lines": 25221,
+     "money_found": 0.014969292079781538,
+     "lines_found": 0.03923278116826504
+    },
+    {
+     "month": "2026-07",
+     "lines": 27372,
+     "money_found": 0.05597786917916166,
+     "lines_found": 0.059674502712477394
+    },
+    {
+     "month": "2026-08",
+     "lines": 19588,
+     "money_found": 0.10057704566284678,
+     "lines_found": 0.0576271186440678
+    },
+    {
+     "month": "2026-09",
+     "lines": 23103,
+     "money_found": 0.024074264151143956,
+     "lines_found": 0.05698924731182796
+    },
+    {
+     "month": "2026-10",
+     "lines": 24075,
+     "money_found": 0.05393231522694513,
+     "lines_found": 0.06634146341463415
+    },
+    {
+     "month": "2026-11",
+     "lines": 20847,
+     "money_found": 0.02123976348609141,
+     "lines_found": 0.047080979284369114
+    },
+    {
+     "month": "2026-12",
+     "lines": 17378,
+     "money_found": 0.005513704150849105,
+     "lines_found": 0.027586206896551724
+    }
+   ]
+  },
+  "model_times_amount": {
+   "money_found": 0.9032020108858897,
+   "lines_found": 0.23921342329545456,
+   "hits": 0.19160207637061794,
+   "checked": 28127,
+   "months": [
+    {
+     "month": "2025-01",
+     "lines": 24276,
+     "money_found": 0.8414438388079156,
+     "lines_found": 0.16757940854326397
+    },
+    {
+     "month": "2025-02",
+     "lines": 27705,
+     "money_found": 0.9135764826298431,
+     "lines_found": 0.2658536585365854
+    },
+    {
+     "month": "2025-03",
+     "lines": 18551,
+     "money_found": 0.9425554550878975,
+     "lines_found": 0.3302180685358255
+    },
+    {
+     "month": "2025-04",
+     "lines": 22199,
+     "money_found": 0.9758156879427585,
+     "lines_found": 0.29848484848484846
+    },
+    {
+     "month": "2025-05",
+     "lines": 21116,
+     "money_found": 0.9412511932539519,
+     "lines_found": 0.3347953216374269
+    },
+    {
+     "month": "2025-06",
+     "lines": 23813,
+     "money_found": 0.9165798067187919,
+     "lines_found": 0.2746835443037975
+    },
+    {
+     "month": "2025-07",
+     "lines": 26654,
+     "money_found": 0.8819920078794652,
+     "lines_found": 0.15297663903541825
+    },
+    {
+     "month": "2025-08",
+     "lines": 24435,
+     "money_found": 0.875154041078697,
+     "lines_found": 0.19864995178399228
+    },
+    {
+     "month": "2025-09",
+     "lines": 24881,
+     "money_found": 0.8515114422311558,
+     "lines_found": 0.21467889908256882
+    },
+    {
+     "month": "2025-10",
+     "lines": 27645,
+     "money_found": 0.8515857366119349,
+     "lines_found": 0.2005878030859662
+    },
+    {
+     "month": "2025-11",
+     "lines": 18417,
+     "money_found": 0.8514484929389531,
+     "lines_found": 0.256198347107438
+    },
+    {
+     "month": "2025-12",
+     "lines": 19417,
+     "money_found": 0.915895858219171,
+     "lines_found": 0.2350791717417783
+    },
+    {
+     "month": "2026-01",
+     "lines": 24333,
+     "money_found": 0.9311059843742768,
+     "lines_found": 0.2595993322203673
+    },
+    {
+     "month": "2026-02",
+     "lines": 31554,
+     "money_found": 0.9277361735669826,
+     "lines_found": 0.35024390243902437
+    },
+    {
+     "month": "2026-03",
+     "lines": 22564,
+     "money_found": 0.9240596699693261,
+     "lines_found": 0.32123411978221417
+    },
+    {
+     "month": "2026-04",
+     "lines": 24485,
+     "money_found": 0.928541117578574,
+     "lines_found": 0.2636103151862464
+    },
+    {
+     "month": "2026-05",
+     "lines": 22684,
+     "money_found": 0.9482230660202227,
+     "lines_found": 0.3308270676691729
+    },
+    {
+     "month": "2026-06",
+     "lines": 25221,
+     "money_found": 0.9422398815240892,
+     "lines_found": 0.23975588491717523
+    },
+    {
+     "month": "2026-07",
+     "lines": 27372,
+     "money_found": 0.8823799302094274,
+     "lines_found": 0.2088607594936709
+    },
+    {
+     "month": "2026-08",
+     "lines": 19588,
+     "money_found": 0.9123499630153453,
+     "lines_found": 0.1694915254237288
+    },
+    {
+     "month": "2026-09",
+     "lines": 23103,
+     "money_found": 0.9224806438962483,
+     "lines_found": 0.2118279569892473
+    },
+    {
+     "month": "2026-10",
+     "lines": 24075,
+     "money_found": 0.9452356113518023,
+     "lines_found": 0.1980487804878049
+    },
+    {
+     "month": "2026-11",
+     "lines": 20847,
+     "money_found": 0.8834715132452033,
+     "lines_found": 0.3163841807909605
+    },
+    {
+     "month": "2026-12",
+     "lines": 17378,
+     "money_found": 0.9046976777939469,
+     "lines_found": 0.25517241379310346
+    }
+   ]
+  }
+ },
+ "fair": {
+  "model": {
+   "overall": 0.030225220969244935,
+   "groups": [
+    {
+     "by": "customer_type",
+     "group": "Consortium",
+     "paid_lines": 54608,
+     "false_alarms": 0.019722384998535014,
+     "against_average": 0.6525141708179116
+    },
+    {
+     "by": "customer_type",
+     "group": "Library",
+     "paid_lines": 29886,
+     "false_alarms": 0.03439737669811952,
+     "against_average": 1.138035574102829
+    },
+    {
+     "by": "customer_type",
+     "group": "Library System",
+     "paid_lines": 32159,
+     "false_alarms": 0.03165521315961317,
+     "against_average": 1.0473112236904172
+    },
+    {
+     "by": "customer_type",
+     "group": "School",
+     "paid_lines": 129642,
+     "false_alarms": 0.025470140849416085,
+     "against_average": 0.8426784001126977
+    },
+    {
+     "by": "customer_type",
+     "group": "School District",
+     "paid_lines": 293486,
+     "false_alarms": 0.03369837062074511,
+     "against_average": 1.114908991237292
+    },
+    {
+     "by": "sender",
+     "group": "A",
+     "paid_lines": 82957,
+     "false_alarms": 0.05907879986016852,
+     "against_average": 1.9546192869948895
+    },
+    {
+     "by": "sender",
+     "group": "S",
+     "paid_lines": 456824,
+     "false_alarms": 0.024985552422814913,
+     "against_average": 0.826645815037662
+    }
+   ]
+  },
+  "model_times_amount": {
+   "overall": 0.04212263862566485,
+   "groups": [
+    {
+     "by": "customer_type",
+     "group": "Consortium",
+     "paid_lines": 54608,
+     "false_alarms": 0.048802373278640496,
+     "against_average": 1.1585782579371882
+    },
+    {
+     "by": "customer_type",
+     "group": "Library",
+     "paid_lines": 29886,
+     "false_alarms": 0.0027102991367195343,
+     "against_average": 0.0643430522196247
+    },
+    {
+     "by": "customer_type",
+     "group": "Library System",
+     "paid_lines": 32159,
+     "false_alarms": 0.020180975776609968,
+     "against_average": 0.4791004655704053
+    },
+    {
+     "by": "customer_type",
+     "group": "School",
+     "paid_lines": 129642,
+     "false_alarms": 0.009626509927338362,
+     "against_average": 0.22853530171476574
+    },
+    {
+     "by": "customer_type",
+     "group": "School District",
+     "paid_lines": 293486,
+     "false_alarms": 0.0616520038434542,
+     "against_average": 1.4636310985012777
+    },
+    {
+     "by": "sender",
+     "group": "A",
+     "paid_lines": 82957,
+     "false_alarms": 0.09453090155140614,
+     "against_average": 2.2441828108510165
+    },
+    {
+     "by": "sender",
+     "group": "S",
+     "paid_lines": 456824,
+     "false_alarms": 0.03260555487452498,
+     "against_average": 0.7740624979428232
+    }
+   ]
+  }
+ },
+ "curve": [
+  {
+   "share": 0.005,
+   "model": 0.08130821935746739,
+   "model_lines": 0.10702237215909091,
+   "largest": 0.5809078062044771,
+   "largest_lines": 0.020063920454545456,
+   "model_times_amount": 0.6128364967524752,
+   "model_times_amount_lines": 0.03524502840909091
+  },
+  {
+   "share": 0.01,
+   "model": 0.14299987006040107,
+   "model_lines": 0.19451349431818182,
+   "largest": 0.6722259206725474,
+   "largest_lines": 0.03524502840909091,
+   "model_times_amount": 0.7010786086761162,
+   "model_times_amount_lines": 0.06374289772727272
+  },
+  {
+   "share": 0.02,
+   "model": 0.23838665239318726,
+   "model_lines": 0.3359375,
+   "largest": 0.7617653420081849,
+   "largest_lines": 0.062322443181818184,
+   "model_times_amount": 0.7899740595070651,
+   "model_times_amount_lines": 0.109375
+  },
+  {
+   "share": 0.03,
+   "model": NaN,
+   "model_lines": 0.42906605113636365,
+   "largest": 0.8131314020085801,
+   "largest_lines": 0.08811257102272728,
+   "model_times_amount": 0.8446452636133878,
+   "model_times_amount_lines": 0.15216619318181818
+  },
+  {
+   "share": 0.05,
+   "model": NaN,
+   "model_lines": 0.5272105823863636,
+   "largest": 0.8718236303823845,
+   "largest_lines": 0.13263494318181818,
+   "model_times_amount": 0.9034146677485917,
+   "model_times_amount_lines": 0.2329989346590909
+  },
+  {
+   "share": 0.075,
+   "model": NaN,
+   "model_lines": 0.5952592329545454,
+   "largest": 0.9088098944655433,
+   "largest_lines": 0.17693536931818182,
+   "model_times_amount": NaN,
+   "model_times_amount_lines": 0.32612748579545453
+  },
+  {
+   "share": 0.1,
+   "model": NaN,
+   "model_lines": 0.6424005681818182,
+   "largest": 0.9278500411110981,
+   "largest_lines": 0.20960582386363635,
+   "model_times_amount": NaN,
+   "model_times_amount_lines": 0.41068892045454547
+  },
+  {
+   "share": 0.15,
+   "model": NaN,
+   "model_lines": 0.70849609375,
+   "largest": 0.9518138604505502,
+   "largest_lines": 0.2746803977272727,
+   "model_times_amount": NaN,
+   "model_times_amount_lines": 0.5412375710227273
+  },
+  {
+   "share": 0.2,
+   "model": NaN,
+   "model_lines": 0.7564808238636364,
+   "largest": NaN,
+   "largest_lines": 0.3327858664772727,
+   "model_times_amount": NaN,
+   "model_times_amount_lines": 0.6407137784090909
+  },
+  {
+   "share": 0.3,
+   "model": NaN,
+   "model_lines": 0.8281693892045454,
+   "largest": NaN,
+   "largest_lines": 0.43998579545454547,
+   "model_times_amount": NaN,
+   "model_times_amount_lines": 0.7640713778409091
+  }
+ ],
+ "calibration": [
+  {
+   "group": 1,
+   "expected": 0.003251523105284759,
+   "seen": 0.0035745407337589587
+  },
+  {
+   "group": 2,
+   "expected": 0.005274015345395195,
+   "seen": 0.003503405594778681
+  },
+  {
+   "group": 3,
+   "expected": 0.0069302405406942895,
+   "seen": 0.00545962191673632
+  },
+  {
+   "group": 4,
+   "expected": 0.009054156556015241,
+   "seen": 0.0076824583866837385
+  },
+  {
+   "group": 5,
+   "expected": 0.01223122086776201,
+   "seen": 0.01760594689761875
+  },
+  {
+   "group": 6,
+   "expected": 0.017749696355333647,
+   "seen": 0.01410254130284007
+  },
+  {
+   "group": 7,
+   "expected": 0.027877429400067967,
+   "seen": 0.016912078531796843
+  },
+  {
+   "group": 8,
+   "expected": 0.04718562601376816,
+   "seen": 0.028720812363287156
+  },
+  {
+   "group": 9,
+   "expected": 0.08651791911421114,
+   "seen": 0.04570432679482848
+  },
+  {
+   "group": 10,
+   "expected": 0.32940869959728986,
+   "seen": 0.25738066443764673
+  }
+ ],
+ "drivers": [
+  {
+   "name": "Kind of service",
+   "weight": 0.13504067576544135
+  },
+  {
+   "name": "Equal lines that arrived before",
+   "weight": 0.11382126041876738
+  },
+  {
+   "name": "Days left until the last day",
+   "weight": 0.10157242510173206
+  },
+  {
+   "name": "Share of the supplier's lines refused in the last year",
+   "weight": 0.08896998981694966
+  },
+  {
+   "name": "Equal lines already paid",
+   "weight": 0.08672229799993744
+  },
+  {
+   "name": "Days between the bill and the invoice",
+   "weight": 0.0726344700579807
+  },
+  {
+   "name": "State",
+   "weight": 0.055779429288430014
+  },
+  {
+   "name": "Lines of the supplier in the last year",
+   "weight": 0.052554160620512984
+  },
+  {
+   "name": "Lines on the same invoice",
+   "weight": 0.046222306092737385
+  },
+  {
+   "name": "Share of the customer's lines refused in the last year",
+   "weight": 0.04569799969389986
+  }
+ ]
+}

@@ -1,0 +1,845 @@
+{
+ "as_of": "2026-12-21",
+ "invoices": {
+  "lines": 3258830,
+  "asked": 27065050005.95,
+  "paid": 23187759625.48,
+  "invoices": 1086455,
+  "requests": 664193,
+  "suppliers": 8431,
+  "customers": 29758,
+  "states": 56,
+  "first": "2007-09-10",
+  "last": "2026-12-21",
+  "reviewer": {
+   "cut": 307737,
+   "refused": 247895,
+   "money": 3887149802.1,
+   "share": 0.09443174390808971
+  },
+  "paid_twice": {
+   "found": 59118,
+   "by_status": {
+    "stopped": {
+     "n": 45686,
+     "money": 0.0,
+     "requests": 25668
+    },
+    "cannot be checked": {
+     "n": 1341,
+     "money": 11264951.31,
+     "requests": 467
+    },
+    "explained": {
+     "n": 8775,
+     "money": 61256079.47,
+     "requests": 2347
+    },
+    "returned": {
+     "n": 520,
+     "money": 3595283.7,
+     "requests": 268
+    },
+    "open": {
+     "n": 2796,
+     "money": 19773054.11,
+     "requests": 1360
+    }
+   },
+   "why": [
+    {
+     "because": "Within the agreed one-time cost",
+     "status": "explained",
+     "n": 2519,
+     "money": 26641682.24,
+     "requests": 547
+    },
+    {
+     "because": "No record explains it",
+     "status": "open",
+     "n": 2796,
+     "money": 19773054.11,
+     "requests": 1360
+    },
+    {
+     "because": "Within the agreed cost of that period",
+     "status": "explained",
+     "n": 3025,
+     "money": 17150113.16,
+     "requests": 643
+    },
+    {
+     "because": "Several equal lines on one invoice",
+     "status": "explained",
+     "n": 2799,
+     "money": 11796182.88,
+     "requests": 840
+    },
+    {
+     "because": "No agreement on file",
+     "status": "cannot be checked",
+     "n": 1341,
+     "money": 11264951.31,
+     "requests": 467
+    },
+    {
+     "because": "Each line covers several months of the agreed year",
+     "status": "explained",
+     "n": 432,
+     "money": 5668101.19,
+     "requests": 376
+    },
+    {
+     "because": "The money came back",
+     "status": "returned",
+     "n": 520,
+     "money": 3595283.7,
+     "requests": 268
+    }
+   ],
+   "paid_again": {
+    "n": 13432,
+    "money": 95889368.59
+   },
+   "top50": {
+    "money": 16652827.900000004,
+    "share": 0.8421980644648138
+   },
+   "biggest_pair": {
+    "money": 10990307.18,
+    "requests": 3,
+    "lines": 665,
+    "years": 3,
+    "share": 0.5558224399154289
+   }
+  },
+  "too_late_cluster": {
+   "day": "2020-04-27",
+   "lines": 7028,
+   "money": 607667.32,
+   "days_late": 62,
+   "share": 0.8935791481246027
+  },
+  "nothing_approved": {
+   "requests": 539,
+   "money": 30596053.84,
+   "biggest_pair": {
+    "requests": 78,
+    "money": 14054112.78,
+    "share": 0.45934396813049927
+   }
+  },
+  "dates": {
+   "earliest": "0016-03-09",
+   "latest": "7019-07-01",
+   "impossible": 354
+  }
+ },
+ "tests": [
+  {
+   "id": "paid_twice",
+   "name": "Paid twice",
+   "found": 59118,
+   "stopped": 45686,
+   "explained": 9295,
+   "unknown": 1341,
+   "open": 2796,
+   "paid": 95889368.59,
+   "open_amount": 19773054.11,
+   "monthly": true,
+   "open_requests": 1360,
+   "official": 22572,
+   "official_found": 20203,
+   "recall": 0.8950469608364345,
+   "refused_or_cut": 46558,
+   "agreement": 0.7875435569538888,
+   "question": "Was the same line paid before?",
+   "auditors_call_it": "duplicate payment",
+   "risk": "The fund pays two times for one month of service.",
+   "goal": "Payments are made once for each service delivered.",
+   "needs": "request, supplier, bill date, amount asked, amount paid, invoice number; the agreement for the explanations",
+   "rule": "Same request, same supplier, same date and same amount as an earlier line that was paid and not taken back.",
+   "limit": "Exactly the same amount. A second line that differs by one cent is not found.",
+   "ask_for": "Both invoices, and the supplier's bill for that month.",
+   "false_alarms": "Several equal lines on one invoice. Many equal services within the agreed cost. Money that has already come back.",
+   "reviewer_codes": "234",
+   "codes": [
+    "234"
+   ]
+  },
+  {
+   "id": "too_late",
+   "name": "Paid after the last day",
+   "found": 25658,
+   "stopped": 14292,
+   "explained": 3501,
+   "unknown": 0,
+   "open": 7865,
+   "paid": 13113939.84,
+   "open_amount": 12627443.56,
+   "monthly": true,
+   "open_requests": 1058,
+   "official": 16737,
+   "official_found": 14015,
+   "recall": 0.837366314154269,
+   "refused_or_cut": 14425,
+   "agreement": 0.5622028217320134,
+   "question": "Did the invoice arrive after the last day for invoices?",
+   "auditors_call_it": "cut-off",
+   "risk": "Late invoices are paid although the rules close the request.",
+   "goal": "Only invoices that arrive in time are paid.",
+   "needs": "day received, last day for invoices, amount paid",
+   "rule": "Received after the last day.",
+   "limit": "The file holds the last day as it stands today, so an extension that was granted and later removed is not seen.",
+   "ask_for": "The letter that extends the deadline.",
+   "false_alarms": "In April 2020 the regulator gave 120 more days to every request that closed between 11 March and 28 October 2020.",
+   "reviewer_codes": "80, 12",
+   "codes": [
+    "80",
+    "12"
+   ]
+  },
+  {
+   "id": "future_date",
+   "name": "Bill from the future",
+   "found": 6238,
+   "stopped": 6238,
+   "explained": 0,
+   "unknown": 0,
+   "open": 0,
+   "paid": 0.0,
+   "open_amount": 0.0,
+   "monthly": true,
+   "open_requests": 0,
+   "official": 13994,
+   "official_found": 6157,
+   "recall": 0.4399742746891525,
+   "refused_or_cut": 6238,
+   "agreement": 1.0,
+   "question": "Is the bill dated after the invoice that asks for it?",
+   "auditors_call_it": "date validity",
+   "risk": "Money is paid for a service that has not been delivered yet.",
+   "goal": "Only services already delivered are paid.",
+   "needs": "bill date, day received, amount paid",
+   "rule": "The bill date is more than three days after the day the invoice arrived.",
+   "limit": "Three days are allowed because invoices sent at the end of a month often carry the first day of the next.",
+   "ask_for": "The bill itself.",
+   "false_alarms": "Typing errors in the year, such as 5019.",
+   "reviewer_codes": "32",
+   "codes": [
+    "32"
+   ]
+  },
+  {
+   "id": "above_agreement",
+   "name": "Paid above the approval",
+   "found": 610,
+   "stopped": 0,
+   "explained": 0,
+   "unknown": 0,
+   "open": 610,
+   "paid": 31948563.49,
+   "open_amount": 31948563.49,
+   "monthly": true,
+   "open_requests": 610,
+   "question": "Was more paid than is approved today?",
+   "auditors_call_it": "budget overrun, missing approval",
+   "risk": "Money stays out after its approval was cut or withdrawn.",
+   "goal": "The total paid for a request never exceeds its approved amount.",
+   "needs": "approved amount, total paid, both from the second system",
+   "rule": "Paid in total is more than one dollar above the amount approved today.",
+   "limit": "The file shows today's approval only. It does not say when or why an approval changed.",
+   "ask_for": "The decision that changed the approval, and the letter that asks for the money back.",
+   "false_alarms": "Money that has been asked back and is on its way.",
+   "reviewer_codes": "1200, 1201, 287",
+   "codes": [
+    "1200",
+    "1201",
+    "287"
+   ]
+  },
+  {
+   "id": "cost_times_discount",
+   "name": "Wrong sum",
+   "found": 8059,
+   "stopped": 5744,
+   "explained": 0,
+   "unknown": 0,
+   "open": 2315,
+   "paid": 21817159.63999996,
+   "open_amount": 21817159.63999996,
+   "monthly": true,
+   "open_requests": 1280,
+   "official": 8952,
+   "official_found": 4551,
+   "recall": 0.5083780160857909,
+   "refused_or_cut": 5845,
+   "agreement": 0.7252760888447698,
+   "question": "Is the amount paid higher than cost times discount?",
+   "auditors_call_it": "recalculation",
+   "risk": "The fund pays more than its share of the bill.",
+   "goal": "The fund pays the approved share of the cost, and no more.",
+   "needs": "cost before discount, discount rate, amount paid",
+   "rule": "The amount asked is more than one dollar above cost times discount.",
+   "limit": "The older system left the discount empty on many lines. Those lines cannot be tested.",
+   "ask_for": "The bill, and the discount rate that applied on that day.",
+   "false_alarms": "A discount rate that was corrected after the payment.",
+   "reviewer_codes": "48, 355, 232",
+   "codes": [
+    "48",
+    "355",
+    "232"
+   ]
+  },
+  {
+   "id": "outside_year",
+   "name": "Outside the funding year",
+   "found": 75083,
+   "stopped": 28699,
+   "explained": 0,
+   "unknown": 46384,
+   "open": 0,
+   "paid": 1761884318.0,
+   "open_amount": 0.0,
+   "monthly": false,
+   "open_requests": 0,
+   "official": 18669,
+   "official_found": 17351,
+   "recall": 0.9294016819326155,
+   "refused_or_cut": 32322,
+   "agreement": 0.43048359815137915,
+   "question": "Is the bill dated outside the year that the request pays for?",
+   "auditors_call_it": "period test",
+   "risk": "A request pays for services of another year.",
+   "goal": "Each request pays for its own year.",
+   "needs": "bill date, funding year",
+   "rule": "The bill date is before 1 July or after 30 June of the funding year.",
+   "limit": "Equipment and installation may be delivered after the year ends. The invoice file does not say which lines have this right.",
+   "ask_for": "The delivery date that was approved.",
+   "false_alarms": "Most of what it finds is paid for a good reason, so it is not used every month.",
+   "reviewer_codes": "285, 76",
+   "codes": [
+    "285",
+    "76"
+   ]
+  },
+  {
+   "id": "other_supplier",
+   "name": "Another supplier",
+   "found": 37220,
+   "stopped": 7274,
+   "explained": 0,
+   "unknown": 29946,
+   "open": 0,
+   "paid": 369324748.28,
+   "open_amount": 0.0,
+   "monthly": false,
+   "open_requests": 0,
+   "official": 7041,
+   "official_found": 3659,
+   "recall": 0.5196705013492402,
+   "refused_or_cut": 8152,
+   "agreement": 0.21902203116603977,
+   "question": "Was somebody other than the approved supplier paid?",
+   "auditors_call_it": "vendor match",
+   "risk": "Money goes to a company that was not chosen.",
+   "goal": "Only the approved supplier is paid.",
+   "needs": "supplier on the invoice, supplier on the agreement",
+   "rule": "The supplier on the invoice differs from the supplier on the agreement.",
+   "limit": "The agreement shows today's supplier only. A lawful change of supplier looks like an error.",
+   "ask_for": "The approval of the change of supplier.",
+   "false_alarms": "Four of five lines it finds were paid for a good reason, so it is not used every month.",
+   "reviewer_codes": "24, 304",
+   "codes": [
+    "24",
+    "304"
+   ]
+  }
+ ],
+ "explanations": [
+  {
+   "rule": "Several equal lines on one invoice",
+   "tried_on": 20203,
+   "would_clear": 219,
+   "share": 0.010839974261248329,
+   "used": true
+  },
+  {
+   "rule": "Within the agreed cost of that period",
+   "tried_on": 12804,
+   "would_clear": 978,
+   "share": 0.07638238050609185,
+   "used": true
+  },
+  {
+   "rule": "Each line covers several months of the agreed year",
+   "tried_on": 1993,
+   "would_clear": 318,
+   "share": 0.15955845459106874,
+   "used": true
+  },
+  {
+   "rule": "Within the agreed one-time cost",
+   "tried_on": 324,
+   "would_clear": 65,
+   "share": 0.2006172839506173,
+   "used": true
+  },
+  {
+   "rule": "No more payments than months",
+   "tried_on": 12577,
+   "would_clear": 9862,
+   "share": 0.7841297606742467,
+   "used": false
+  }
+ ],
+ "trend": {
+  "paid_twice": [
+   {
+    "y": 2017,
+    "n": 12572,
+    "stopped": 10744,
+    "open": 23,
+    "open_amount": 65901.32,
+    "paid": 10132752.79,
+    "unexplained": 1304,
+    "unexplained_stopped": 1281
+   },
+   {
+    "y": 2018,
+    "n": 12027,
+    "stopped": 10178,
+    "open": 377,
+    "open_amount": 1259265.79,
+    "paid": 10378349.13,
+    "unexplained": 8568,
+    "unexplained_stopped": 8191
+   },
+   {
+    "y": 2019,
+    "n": 5411,
+    "stopped": 4191,
+    "open": 376,
+    "open_amount": 2563842.41,
+    "paid": 9828913.49,
+    "unexplained": 3656,
+    "unexplained_stopped": 3280
+   },
+   {
+    "y": 2020,
+    "n": 4722,
+    "stopped": 3411,
+    "open": 285,
+    "open_amount": 4588178.42,
+    "paid": 14205909.72,
+    "unexplained": 3085,
+    "unexplained_stopped": 2800
+   },
+   {
+    "y": 2021,
+    "n": 5156,
+    "stopped": 4212,
+    "open": 135,
+    "open_amount": 393297.49,
+    "paid": 5573322.84,
+    "unexplained": 3186,
+    "unexplained_stopped": 3051
+   },
+   {
+    "y": 2022,
+    "n": 5379,
+    "stopped": 3757,
+    "open": 739,
+    "open_amount": 8086524.98,
+    "paid": 14564053.16,
+    "unexplained": 3801,
+    "unexplained_stopped": 3062
+   },
+   {
+    "y": 2023,
+    "n": 3565,
+    "stopped": 2267,
+    "open": 284,
+    "open_amount": 721647.7,
+    "paid": 10448284.13,
+    "unexplained": 2240,
+    "unexplained_stopped": 1956
+   },
+   {
+    "y": 2024,
+    "n": 5103,
+    "stopped": 4104,
+    "open": 155,
+    "open_amount": 262427.06,
+    "paid": 5711271.83,
+    "unexplained": 3931,
+    "unexplained_stopped": 3776
+   },
+   {
+    "y": 2025,
+    "n": 2638,
+    "stopped": 1357,
+    "open": 283,
+    "open_amount": 830059.8,
+    "paid": 7385814.14,
+    "unexplained": 1452,
+    "unexplained_stopped": 1169
+   },
+   {
+    "y": 2026,
+    "n": 2299,
+    "stopped": 1346,
+    "open": 139,
+    "open_amount": 1001909.14,
+    "paid": 7016897.0,
+    "unexplained": 1329,
+    "unexplained_stopped": 1190
+   }
+  ],
+  "cost_times_discount": [
+   {
+    "y": 2017,
+    "n": 1494,
+    "stopped": 1060,
+    "paid": 3300035.1199999987
+   },
+   {
+    "y": 2018,
+    "n": 1082,
+    "stopped": 762,
+    "paid": 3083777.0300000003
+   },
+   {
+    "y": 2019,
+    "n": 665,
+    "stopped": 465,
+    "paid": 1063115.71
+   },
+   {
+    "y": 2020,
+    "n": 895,
+    "stopped": 504,
+    "paid": 3798334.6100000017
+   },
+   {
+    "y": 2021,
+    "n": 1118,
+    "stopped": 776,
+    "paid": 4712121.309999999
+   },
+   {
+    "y": 2022,
+    "n": 1002,
+    "stopped": 669,
+    "paid": 3235101.7899999972
+   },
+   {
+    "y": 2023,
+    "n": 864,
+    "stopped": 665,
+    "paid": 1934299.0700000005
+   },
+   {
+    "y": 2024,
+    "n": 217,
+    "stopped": 196,
+    "paid": 3232.66
+   },
+   {
+    "y": 2025,
+    "n": 244,
+    "stopped": 236,
+    "paid": 2107.61
+   },
+   {
+    "y": 2026,
+    "n": 177,
+    "stopped": 172,
+    "paid": 11.5
+   }
+  ]
+ },
+ "systems": {
+  "equal": {
+   "n": 527895,
+   "invoices": 18771253721.59,
+   "requests": 18771253721.59,
+   "apart": 0.0
+  },
+  "different": {
+   "n": 6256,
+   "invoices": 1198401038.42,
+   "requests": 1124012169.0,
+   "apart": 74469871.24
+  },
+  "invoices_higher": 6251,
+  "without_agreement": {
+   "n": 130042,
+   "paid": 3218104865.47
+  }
+ },
+ "exposure": {
+  "came_back": 3595283.7,
+  "unexplained_with_returned": 23368337.81,
+  "share_that_came_back": 0.15385277845741654
+ },
+ "purchases": {
+  "lines": 251734,
+  "steps": 1595923,
+  "value": 1035104319.0,
+  "suppliers": 1975,
+  "documents": 76349,
+  "accounts": 607,
+  "tests": [
+   {
+    "id": "order_after_invoice",
+    "name": "Order after the invoice",
+    "found": 3427,
+    "value": 51956733.0,
+    "by_status": {
+     "open": {
+      "n": 3427,
+      "value": 51956733.0
+     }
+    },
+    "why": [
+     {
+      "because": "No record explains it",
+      "status": "open",
+      "n": 3427,
+      "value": 51956733.0
+     }
+    ]
+   },
+   {
+    "id": "one_account_orders_and_receives",
+    "name": "One account orders and receives",
+    "found": 5127,
+    "value": 77601610.0,
+    "by_status": {
+     "open": {
+      "n": 4303,
+      "value": 67768062.0
+     },
+     "explained": {
+      "n": 824,
+      "value": 9833548.0
+     }
+    },
+    "why": [
+     {
+      "because": "No record explains it",
+      "status": "open",
+      "n": 4303,
+      "value": 67768062.0
+     },
+     {
+      "because": "Goods go straight to the customer",
+      "status": "explained",
+      "n": 784,
+      "value": 9833548.0
+     },
+     {
+      "because": "Stock that still belongs to the supplier",
+      "status": "explained",
+      "n": 40,
+      "value": 0.0
+     }
+    ]
+   },
+   {
+    "id": "records_and_releases",
+    "name": "One person records and releases",
+    "found": 1427,
+    "value": 25238790.0,
+    "by_status": {
+     "open": {
+      "n": 1427,
+      "value": 25238790.0
+     }
+    },
+    "why": [
+     {
+      "because": "No record explains it",
+      "status": "open",
+      "n": 1427,
+      "value": 25238790.0
+     }
+    ]
+   },
+   {
+    "id": "records_and_closes",
+    "name": "One person records and closes",
+    "found": 2526,
+    "value": 64169787.0,
+    "by_status": {
+     "explained": {
+      "n": 2473,
+      "value": 63505752.0
+     },
+     "open": {
+      "n": 53,
+      "value": 664035.0
+     }
+    },
+    "why": [
+     {
+      "because": "Set off against a credit note or a cancelled invoice",
+      "status": "explained",
+      "n": 2473,
+      "value": 63505752.0
+     },
+     {
+      "because": "No record explains it",
+      "status": "open",
+      "n": 53,
+      "value": 664035.0
+     }
+    ]
+   },
+   {
+    "id": "paid_without_delivery",
+    "name": "Paid without a delivery",
+    "found": 674,
+    "value": 1189747.0,
+    "by_status": {
+     "open": {
+      "n": 633,
+      "value": 1083326.0
+     },
+     "explained": {
+      "n": 41,
+      "value": 106421.0
+     }
+    },
+    "why": [
+     {
+      "because": "No record explains it",
+      "status": "open",
+      "n": 633,
+      "value": 1083326.0
+     },
+     {
+      "because": "Another line of the same order has one delivery too many",
+      "status": "explained",
+      "n": 41,
+      "value": 106421.0
+     }
+    ]
+   },
+   {
+    "id": "more_invoices_than_deliveries",
+    "name": "More invoices than deliveries",
+    "found": 1433,
+    "value": 15821700.0,
+    "by_status": {
+     "open": {
+      "n": 1433,
+      "value": 15821700.0
+     }
+    },
+    "why": [
+     {
+      "because": "No record explains it",
+      "status": "open",
+      "n": 1433,
+      "value": 15821700.0
+     }
+    ]
+   },
+   {
+    "id": "impossible_date",
+    "name": "Impossible date",
+    "found": 79,
+    "value": 267550.0,
+    "by_status": {
+     "open": {
+      "n": 79,
+      "value": 267550.0
+     }
+    },
+    "why": [
+     {
+      "because": "No record explains it",
+      "status": "open",
+      "n": 79,
+      "value": 267550.0
+     }
+    ]
+   },
+   {
+    "id": "price_change_after_invoice",
+    "name": "Price changed after the invoice",
+    "found": 2374,
+    "value": 89331011.0,
+    "by_status": {
+     "cannot be checked": {
+      "n": 2374,
+      "value": 89331011.0
+     }
+    },
+    "why": [
+     {
+      "because": "The file does not hold the two prices",
+      "status": "cannot be checked",
+      "n": 2374,
+      "value": 89331011.0
+     }
+    ]
+   }
+  ],
+  "one_account": {
+   "account": "user_000",
+   "lines": 1323,
+   "value": 44461402.0,
+   "share": 0.6560819460943121,
+   "night": 0.07630306286942504
+  },
+  "one_person": {
+   "account": "user_015",
+   "lines": 1077,
+   "value": 21904228.0,
+   "minutes": 12.0,
+   "blocks": 20437,
+   "all_blocks": 41694,
+   "people": 10
+  },
+  "late_orders": [
+   {
+    "late": "2 to 7 days",
+    "n": 988,
+    "value": 13782474.0,
+    "k": 2
+   },
+   {
+    "late": "8 to 30 days",
+    "n": 1644,
+    "value": 9372252.0,
+    "k": 8
+   },
+   {
+    "late": "31 to 90 days",
+    "n": 555,
+    "value": 17610887.0,
+    "k": 31
+   },
+   {
+    "late": "more than 90 days",
+    "n": 240,
+    "value": 11191120.0,
+    "k": 91
+   }
+  ]
+ },
+ "monthly": [
+  "paid_twice",
+  "too_late",
+  "future_date",
+  "above_agreement",
+  "cost_times_discount"
+ ],
+ "tried": [
+  "outside_year",
+  "other_supplier"
+ ]
+}
