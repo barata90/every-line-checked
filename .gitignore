@@ -8,3 +8,4 @@ node_modules/
 site/public/duckdb/
 *.gguf
 .DS_Store
+site/public/js/

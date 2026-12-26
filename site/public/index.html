@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every Line Checked: audit analytics on 3.3 million real invoice lines</title>
+<meta name="description" content="3,258,830 real invoice lines, every one checked. 2,796 need a question. With a live dashboard, tests that you can run yourself, and three AI pilots with limits.">
+<link rel="canonical" href="https://every-line-checked.vercel.app">
+<meta property="og:title" content="Every Line Checked: audit analytics on 3.3 million real invoice lines"><meta property="og:description" content="3,258,830 real invoice lines, every one checked. 2,796 need a question. With a live dashboard, tests that you can run yourself, and three AI pilots with limits."><meta property="og:image" content="https://every-line-checked.vercel.app/img/card.png"><meta property="og:url" content="https://every-line-checked.vercel.app"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css"><script type="module" src="/js/home.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap"><a class="brand" href="/">Every Line Checked</a><nav aria-label="Main pages"><ul><li><a href="/" aria-current=page>Start</a></li><li><a href="/report">Dashboard</a></li><li><a href="/tests">Tests</a></li><li><a href="/review">Review desk</a></li><li><a href="/ai">AI</a></li><li><a href="/your-file">Your own file</a></li><li><a href="/skills">Skills</a></li></ul></nav></div></header>
+<main id="main">
+
+<section class="wall"><div class="wrap">
+<h1>Most audits check a sample.<br>This one checks every line.</h1>
+<div class="intro"><p class="lead">This sheet holds 3,258,830 real invoice lines of a telecom fund, in the order they arrived. US$23.2 billion was paid on them. Try both ways.</p>
+<div class="row"><button type="button" class="main" data-do="check">Check every line</button><button type="button" data-do="sample">Take a sample of 25</button></div></div>
+</div>
+<div class="sheet" id="sheet" data-result="2,796 of 3,258,830 lines need a question.">
+<span class="holes left" aria-hidden="true"></span><span class="holes right" aria-hidden="true"></span>
+<div class="paper"><canvas role="img" aria-label="All 3,258,830 invoice lines as dots in order of arrival. The result stands in words below the sheet." style="aspect-ratio:3.2"></canvas><div class="years" aria-hidden="true"></div><div class="wait"><p>Loading 3,258,830 lines</p></div><div class="lens" id="lens" hidden><canvas></canvas><p></p></div></div>
+</div>
+<div class="wrap under">
+<div class="says" id="wall-says" aria-live="polite"><p class="main-point">2,796 of 3,258,830 lines need a question.</p></div>
+<div><div class="row"><button type="button" data-do="thousand">Take 1,000 samples</button><button type="button" class="plain" data-do="clear">Start again</button></div>
+<ul class="key" id="wall-key" hidden style="margin-top:18px"><li class="tag stop">refused or reduced</li><li class="tag known">explained</li><li class="tag blind">cannot be checked</li><li class="tag ask">question to ask</li></ul></div>
+</div></section>
+
+<section><div class="wrap split">
+<div class="head"><h2>Three decisions for the people in charge</h2><p class="quiet">Everything else on this page explains why these three come first.</p></div>
+<ol class="list">
+<li><div><h3>Send three letters to one supplier</h3><p>665 repeated lines in 3 requests of one supplier hold 56% of the open money.</p></div><b class="num">US$11.0 million</b></li>
+<li><div><h3>Ask about funding year 2021 before 30 June 2027</h3><p>The regulator aims to finish its inquiries within five years after the service ended. For 160 requests that day is near. For US$16.3 million it has already passed.</p></div><b class="num">US$838,739</b></li>
+<li><div><h3>Run the check every month</h3><p>Half of the open questions have waited longer than 4.5 years. A monthly run would have raised them within 31 days of the payment. <a href="/evidence#monthly">The monthly run is built</a> and waits for a yes.</p></div><b class="num">31 days</b></li>
+</ol></div></section>
+
+<section><div class="wrap split late">
+<div class="head"><h2>From 3.3 million lines to 50 letters</h2><p>A test with too many false alarms is soon ignored. So most of the work went into the lines that are fine.</p><p class="quiet">The full text of the test is <a href="https://github.com/barata90/every-line-checked/blob/main/sql/invoices/paid_twice.sql">one readable SQL file</a>.</p></div>
+<div class="scroll"><table class="bars ledger"><tbody><tr><td>3,258,830</td><td>invoice lines, for US$23.2 billion of payments. All of them were read.</td></tr><tr><td>59,118</td><td>lines repeat an earlier line: same request, same supplier, same date and same amount.</td></tr><tr><td>45,686</td><td>of those were refused by the reviewer of the fund. The control worked.</td></tr><tr><td>13,432</td><td>were paid again, US$95.9 million in total.</td></tr><tr><td>9,295</td><td>of those are fine. A record explains them, or the money has already come back.</td></tr><tr><td>1,341</td><td>cannot be checked, because no agreement is on file. That is written down, not hidden.</td></tr><tr><td>2,796</td><td>are left, worth US$19.8 million. They belong to 1,360 funding requests.</td></tr><tr class="last"><td>50</td><td><b>requests hold 84% of that money.</b> That is the list a team can start with on Monday.</td></tr></tbody></table></div>
+</div>
+<div class="wrap split" style="margin-top:var(--space)">
+<div><h3>Switch the rules off and see what happens</h3><p style="margin:10px 0 20px">Five rules clear a repeated line without asking anybody. Each one was itself tested first.</p><div class="switches" id="rules"><label><input type="checkbox" checked><span>The money already came back<small>Seen by comparing two systems that hold the same payments.</small></span><output></output></label><label><input type="checkbox" checked><span>Several equal lines stand on one invoice<small>Tried on 20,203 repeats that the reviewer had refused: it would have cleared 1% of them.</small></span><output></output></label><label><input type="checkbox" checked><span>The total for the month stays within the agreement<small>Tried on 12,804 repeats that the reviewer had refused: it would have cleared 8% of them.</small></span><output></output></label><label><input type="checkbox" checked><span>Each line pays for several months of the agreed year<small>Tried on 1,993 repeats that the reviewer had refused: it would have cleared 16% of them.</small></span><output></output></label><label><input type="checkbox" checked><span>The total stays within the agreed one-time cost<small>Tried on 324 repeats that the reviewer had refused: it would have cleared 20% of them.</small></span><output></output></label></div><p class="note" style="margin-top:14px">A sixth rule was tried and thrown out: “no more payments than months”. It would have cleared 78% of the repeats that the reviewer had refused. The limit was 25%, set before the test.</p></div>
+<div><p class="big" id="rules-lines">2,796</p><p id="rules-money">lines to ask about, worth US$19.8 million</p>
+<div style="margin:26px 0"><label for="minutes">Time to look into one line: <span id="minutes-now">20 minutes</span></label><input type="range" id="minutes" min="5" max="60" step="5" value="20"></div>
+<div class="says" id="rules-says" aria-live="polite"></div></div>
+</div></section>
+
+<section><div class="wrap split late">
+<div class="head"><h2>Would you ask?</h2><p>Five real cases from the file. They look alike at first. Decide, and then see what the records say.</p><div class="steps" id="case-steps"></div></div>
+<div><div class="case" id="case"></div><div class="says" id="case-end" hidden style="margin-top:26px"></div></div>
+</div></section>
+
+<section><div class="wrap split">
+<div><div class="head"><h2>Is the review getting worse? Look twice.</h2></div>
+<div class="row" style="margin:26px 0 22px"><button type="button" data-trend="all">Count all repeats</button><button type="button" data-trend="fair">Only the unexplained ones</button></div>
+<div class="says" id="trend-says" aria-live="polite"></div></div>
+<figure><div class="chart" id="trend"></div><figcaption>Share of repeated invoice lines that the reviewer stopped, by the year in which the line arrived.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap">
+<div class="head wide"><h2>The same method on the purchases of a large company</h2><p class="lead">251,734 purchase lines and 1.6 million recorded steps, straight from a real company system. 10,727 lines have at least one open question.</p></div>
+<div class="split even"><a href="/report#purchases"><img class="shot" src="/img/purchases.webp" width="1400" height="560" alt="Process map: orders, deliveries, invoices and payments, with two paths in pink that need a question"></a>
+<ol class="list">
+<li><div><h3>One account orders and receives</h3><p>The account user_000 did both on 1,323 lines. It also works at night and at weekends, so people or programs may share it.</p></div><b class="num">€44.5 million</b></li>
+<li><div><h3>One person records and releases</h3><p>1,077 invoices were recorded and released by the same person, half of them within 12 minutes.</p></div><b class="num">€21.9 million</b></li>
+<li><div><h3>The order comes after the invoice</h3><p>On 3,427 lines nobody had approved the purchase when the bill was written.</p></div><b class="num">€52.0 million</b></li>
+</ol></div>
+<p class="note" style="margin-top:20px">The publisher of this file hid all names and multiplied all amounts by one secret number. The proportions are real, the euros are not.</p>
+</div></section>
+
+<section><div class="wrap">
+<div class="head wide"><h2>Three uses of AI. Each had to pass limits written before its test.</h2></div>
+<div class="pilots"><div><h3>Choose what to check first</h3><p>A model that ranks the lines by risk, so that a small team checks the right ones first.</p><span class="stamp no">Not approved</span><p class='small'>3 of 4 limits met. It finds four times as many refused lines as “largest first”, but in its weakest month it found 29.2% of the money and the limit was 30%.</p></div><div><h3>Read audit reports</h3><p>A small language model on the own computer reads audit reports and copies the number of findings and the amounts.</p><span class="stamp wait-for">Test is running</span><p class='small'>0 of 5 limits met. </p></div><div><h3>Write the first draft of a question</h3><p>The same model writes the first draft of a letter with a question.</p><span class="stamp wait-for">Test is running</span><p class='small'>0 of 3 limits met. </p></div></div>
+<p style="margin-top:26px"><a href="/ai">See the limits, the results and where the models went wrong</a></p>
+</div></section>
+
+<section><div class="wrap split">
+<div class="head"><h2>The dashboard runs on a tool that I built myself</h2><p>NusaBI is my own version of Power BI. It has tables and relationships, formulas close to DAX, charts that filter each other, and an editor. It runs in the browser and sends no data anywhere.</p><p>For this project I built three new visuals: dots that never hide a small group, a map of a process, and a text that rewrites itself with every click.</p><div class="row" style="margin-top:8px"><a class="button main" href="/report">Open the dashboard</a><a class="button" href="/nusabi">About NusaBI</a></div></div>
+<a href="/report"><img class="shot" src="/img/dashboard.webp" width="1400" height="1000" loading="lazy" alt="The dashboard in NusaBI: key figures, one dot for every 2,000 lines, and a map of the states"></a>
+</div></section>
+
+<section><div class="wrap split">
+<div class="head"><h2>Take it with you</h2><p>The same numbers for three kinds of readers. A test compares all of them with the results before anything is published.</p></div>
+<ul class="list">
+<li><div><h3><a href="/files/audit-report.pdf">Report for an audit committee</a></h3><p>PDF, four pages. The questions, the money, the limits and the twelve actions.</p></div></li>
+<li><div><h3><a href="/files/working-papers.xlsx">Working papers</a></h3><p>Excel, with formulas that add up the evidence again.</p></div></li>
+<li><div><h3><a href="/files/briefing.pptx">Briefing for the board</a></h3><p>PowerPoint, six slides with notes for the speaker.</p></div></li>
+<li><div><h3><a href="/downloads">Everything else</a></h3><p>The Power BI project, the SQL files, the coded evidence and the letters.</p></div></li>
+</ul></div></section>
+
+</main>
+<footer><div class="wrap foot">
+<div><p class="by">Built by Amrin Barata, statistician and master's student in artificial intelligence.</p><p><a href="https://github.com/barata90/every-line-checked">All code on GitHub</a></p></div>
+<nav aria-label="More pages"><ul><li><a href="/plan">Plan</a></li><li><a href="/training">Training</a></li><li><a href="/evidence">Evidence</a></li><li><a href="/nusabi">NusaBI</a></li><li><a href="/downloads">Downloads</a></li></ul></nav>
+<div class="small"><p>Data: <a href="https://opendata.usac.org/d/jpiu-tj8h">USAC Open Data</a> (public domain) and <a href="https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1">BPI Challenge 2019</a> by B. van Dongen (CC BY 4.0). This is an independent study. Nobody at the fund, the regulator or the companies has reviewed it. A question on these pages is not a finding and not an accusation.</p></div>
+</div></footer>
+</body>
+</html>
