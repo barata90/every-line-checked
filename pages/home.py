@@ -144,12 +144,12 @@ def main():
 
 <section><div class="wrap">
 <div class="head wide"><h2>The same method on the purchases of a large company</h2><p class="lead">{n(p["lines"])} purchase lines and {p["steps"] / 1e6:.1f} million recorded steps, straight from a real company system. {n(p["any_question"]["lines"])} lines have at least one open question.</p></div>
-<div class="split even"><a href="/report#purchases">{pic("purchases.webp", "Process map: orders, deliveries, invoices and payments, with two paths in pink that need a question")}</a>
-<ol class="list">
+<div class="wide-map"><a href="/report#purchases" aria-label="Open the process map in the dashboard">{pic("purchases.webp", "Process map: orders, deliveries, invoices and payments, with two paths in pink that need a question")}</a></div>
+<ol class="list beside">
 <li><div><h3>One account orders and receives</h3><p>The account {p["one_account"]["account"]} did both on {n(p["one_account"]["lines"])} lines. It also works at night and at weekends, so people or programs may share it.</p></div><b class="num">{eur(p["one_account"]["value"])}</b></li>
 <li><div><h3>One person records and releases</h3><p>{n(p["one_person"]["lines"])} invoices were recorded and released by the same person, half of them within {p["one_person"]["minutes"]:.0f} minutes.</p></div><b class="num">{eur(p["one_person"]["value"])}</b></li>
 <li><div><h3>The order comes after the invoice</h3><p>On {n(buy["order_after_invoice"]["found"])} lines nobody had approved the purchase when the bill was written.</p></div><b class="num">{eur(buy["order_after_invoice"]["value"])}</b></li>
-</ol></div>
+</ol>
 <p class="note" style="margin-top:20px">The publisher of this file hid all names and multiplied all amounts by one secret number. The proportions are real, the euros are not.</p>
 </div></section>
 

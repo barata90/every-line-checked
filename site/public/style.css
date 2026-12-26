@@ -304,3 +304,7 @@ textarea.mono { font: 500 17px/1.6 'Atkinson Mono', ui-monospace, monospace; }
 .papers figcaption { font-size: 18px; color: var(--text); display: grid; gap: 6px; align-content: start; padding-top: 20px; }
 @media (max-width: 860px) { .papers { grid-template-columns: minmax(0, 1fr); } .papers figure:first-child img { max-width: 260px; } }
 td code { font-size: 15px; }
+
+/* the process map needs the full width to be read */
+.wide-map { overflow-x: auto; margin-bottom: 30px; } .wide-map img { border: 0; box-shadow: none; border-radius: 0; min-width: 900px; width: 100%; }
+@media (min-width: 861px) { .list.beside { grid-template-columns: repeat(3, minmax(0, 1fr)); } .list.beside > li { grid-template-columns: minmax(0, 1fr); align-content: start; padding: 22px 22px 26px; } .list.beside > li:nth-child(even) { background: none; } .list.beside > li > b { grid-row: 1; font-size: 27px; letter-spacing: -0.02em; } }

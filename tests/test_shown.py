@@ -96,6 +96,8 @@ def test_two_names_stand_nowhere():
                 assert not any(b in data.lower() or b in part.lower().encode() for b in bad), part
     history = subprocess.run(["git", "log", "--format=%an %ae %cn %ce %B"], cwd=ROOT, capture_output=True, check=True).stdout.lower()
     assert not any(b in history for b in bad)
+    for b in bad:  # and in no line that was ever added or removed
+        assert not subprocess.run(["git", "log", "--all", "-i", f"-G{b.decode()}", "--format=%h"], cwd=ROOT, capture_output=True, text=True, check=True).stdout, "an old version holds the word"
 
 
 def test_the_fingerprints_are_those_of_the_files():

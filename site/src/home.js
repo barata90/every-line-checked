@@ -333,13 +333,22 @@ function trend(data) {
   const tip = $('.tip', box);
   const current = rows.map((d) => d.all);
   let run = 0;
+  /** Where a number has room: under a low point, over a high one, and beside the line on a slope. */
+  const beside = (i) => {
+    const [before, here, after] = [rows[i - 1], rows[i], rows[i + 1]].map((d) => d?.[mode]);
+    const [up, down] = [(before ?? here) - here, (after ?? here) - here];
+    if (up > 0.02 && down > 0.02) return [0, 29];
+    if (i === 0) return [20, -15]; // the axis has its own numbers on the left
+    return [up - down > 0.06 ? 16 : down - up > 0.06 ? -16 : 0, -15];
+  };
   const place = () => {
     $('.line', box).setAttribute('d', current.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join(''));
     $$('.pt', box).forEach((g, i) => {
       $('circle', g).setAttribute('cx', x(i));
       $('circle', g).setAttribute('cy', y(current[i]));
-      $('text', g).setAttribute('x', x(i));
-      $('text', g).setAttribute('y', y(current[i]) - 15);
+      const [dx, dy] = beside(i);
+      $('text', g).setAttribute('x', Math.min(w - 16, x(i) + dx));
+      $('text', g).setAttribute('y', y(current[i]) + dy);
       $('text', g).textContent = i % each && i !== rows.length - 1 ? '' : pct(rows[i][mode]);
     });
   };
