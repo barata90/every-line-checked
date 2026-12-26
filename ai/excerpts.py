@@ -24,7 +24,9 @@ START = re.compile(
     r"|(?:audit|testing)\s+(?:disclosed|identified)\s+\w+\s+(?:\(\d+\)\s+)?(?:detailed\s+)?(?:audit\s+)?finding)"
 )
 STOP = re.compile(r"(?im)^\s*(?:purpose\b.{0,70}|background\b.{0,40}|detailed\s+audit\s+findings?\b.{0,60}|objectives?,.{0,60}|procedures?\s+performed.{0,20}|audit\s+objective.{0,40})\s*$")
-STANDARD = re.compile(r"(?is)(USAC may have omitted certain information.*?requesting third party\.|Certain information may have been omitted.*?upon request\.|This report is intended solely for the use of.*?(?:upon request|third party)\.)")
+STANDARD = re.compile(
+    r"(?is)(USAC may have omitted certain information.*?requesting third party\.|Certain information may have been omitted.*?upon request\.|This report is intended solely for the use of.*?(?:upon request|third party)\.)"
+)
 FURNITURE = re.compile(r"(?m)^\s*(?:.*Page \d+ of \d+|Available [Ff]or [Pp]ublic [Uu]se|USAC Audit No\..*|Briefing book excludes.*)\s*$")
 CLOSING = re.compile(r"(?is)We appreciate the cooperation.*?(?=\n\s*(?:AUDIT RESULTS|Audit Results))")
 

@@ -1,6 +1,6 @@
 """Adds up the raw answers of the two language-model pilots. The answers stand in ai/answers, so anybody can count again.
 
-    python -m ai.summary          # writes data/ai/read.json and data/ai/draft.json
+python -m ai.summary          # writes data/ai/read.json and data/ai/draft.json
 """
 
 import csv

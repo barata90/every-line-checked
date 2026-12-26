@@ -9,3 +9,5 @@ site/public/duckdb/
 *.gguf
 .DS_Store
 site/public/js/
+tests/tmdl/bin/
+tests/tmdl/obj/

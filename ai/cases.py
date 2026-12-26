@@ -14,8 +14,8 @@ from audit.results import rows
 from audit.review import money, short_list
 
 HERE = Path(__file__).parent
-day = lambda v: f"{int(v[8:10])} {('January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December')[int(v[5:7]) - 1]} {v[:4]}"  # noqa: E731
-clock = lambda v: f"{day(v)}, {v[11:16]}"  # noqa: E731
+day = lambda v: f"{int(v[8:10])} {('January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December')[int(v[5:7]) - 1]} {v[:4]}"
+clock = lambda v: f"{day(v)}, {v[11:16]}"
 
 
 def requests(con):
@@ -31,7 +31,17 @@ def requests(con):
             f"The last of these invoices arrived on {day(r['last_received'])}.",
             "No record on file explains the second payment.",
         ]
-        out.append({"id": r["request"], "kind": "paid_twice", "use": "test" if r["rank"] <= 50 else "tune", "to": "the supplier" if r["sender"] == "S" else "the customer", "facts": facts, "goal": h["goal"], "ask_for": h["ask_for"]})
+        out.append(
+            {
+                "id": r["request"],
+                "kind": "paid_twice",
+                "use": "test" if r["rank"] <= 50 else "tune",
+                "to": "the supplier" if r["sender"] == "S" else "the customer",
+                "facts": facts,
+                "goal": h["goal"],
+                "ask_for": h["ask_for"],
+            }
+        )
     return out
 
 
@@ -48,7 +58,17 @@ def purchases(con):
         h = head(SQL / "purchases" / f"{name}.sql")
         for n, r in enumerate(rows(con, f"select * from p_{name} where status = 'open' order by value desc, id limit 12"), 1):
             first = [f"Purchase line {r['id'].replace('_', ', item ')}, supplier {r['supplier']}, kind of purchase: {r['area'] or 'not given'}.", f"Value of the line: EUR {r['value']:,.0f}."]
-            out.append({"id": r["id"], "kind": name, "use": "test" if n <= 10 else "tune", "to": "the head of purchasing" if "order" in name else "the head of accounts payable", "facts": first + facts(r), "goal": h["goal"], "ask_for": h["ask_for"]})
+            out.append(
+                {
+                    "id": r["id"],
+                    "kind": name,
+                    "use": "test" if n <= 10 else "tune",
+                    "to": "the head of purchasing" if "order" in name else "the head of accounts payable",
+                    "facts": first + facts(r),
+                    "goal": h["goal"],
+                    "ask_for": h["ask_for"],
+                }
+            )
     return out
 
 

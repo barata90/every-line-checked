@@ -39,7 +39,7 @@ def main():
 
 <section><div class="wrap split">
 <div class="head"><h2>The same report as a Power BI project</h2></div>
-<div><p>One Python file describes the report: {len(model['tables'])} tables, {len(model['measures'])} formulas, {len(pages)} pages and {visuals} visuals. From it come the NusaBI report and a {code("powerbi", "Power BI project")}. The formulas are the same in both, letter by letter, and a test fails if they drift apart.</p>
+<div><p>One Python file describes the report: {len(model["tables"])} tables, {len(model["measures"])} formulas, {len(pages)} pages and {visuals} visuals. From it come the NusaBI report and a {code("powerbi", "Power BI project")}. The formulas are the same in both, letter by letter, and a test fails if they drift apart.</p>
 <pre style="margin-top:20px">Share stopped, repeats that no record explains =
 DIVIDE(
     CALCULATE([Lines stopped], Found[A record explains it] = "No"),

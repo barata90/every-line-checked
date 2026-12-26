@@ -101,10 +101,12 @@ def main():
     for k in KINDS:
         d[k] = d[k].astype("category")
     d["same_paid"] = d["same_paid"].astype(int)
-    part = lambda span: d[(d.received >= span[0]) & (d.received < span[1])]  # noqa: E731
+    part = lambda span: d[(d.received >= span[0]) & (d.received < span[1])]
     a, b, t = part(TRAIN), part(TUNE), part(TEST).copy()
     print(len(a), len(b), len(t), "refused", a.refused.mean(), b.refused.mean(), t.refused.mean(), flush=True)
-    rule = dict(objective="binary", learning_rate=0.06, num_leaves=63, min_data_in_leaf=300, feature_fraction=0.7, bagging_fraction=0.7, bagging_freq=1, lambda_l2=5, seed=1, num_threads=2, verbose=-1, metric="average_precision")
+    rule = dict(
+        objective="binary", learning_rate=0.06, num_leaves=63, min_data_in_leaf=300, feature_fraction=0.7, bagging_fraction=0.7, bagging_freq=1, lambda_l2=5, seed=1, num_threads=2, verbose=-1, metric="average_precision"
+    )
     m = lgb.train(rule, lgb.Dataset(a[names], a.refused), 700, valid_sets=[lgb.Dataset(b[names], b.refused)], callbacks=[lgb.early_stopping(50), lgb.log_evaluation(100)])
     t["score"] = m.predict(t[names])
     t["cut"] = t.asked - t.paid

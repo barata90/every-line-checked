@@ -42,7 +42,7 @@ def write(con):
     listing = []
     for name, where, year in parts:
         file = EVIDENCE / f"lines-{name}.parquet"
-        con.execute(f"copy ({LINES.format(where=where, year=year or "l.year")}) to '{file}' {how}")
+        con.execute(f"copy ({LINES.format(where=where, year=year or 'l.year')}) to '{file}' {how}")
         n, asked, paid = con.execute(f"select count(*), sum(asked)::double / 100, sum(coalesce(paid, asked))::double / 100 from read_parquet('{file}') where other_year is null").fetchall()[0]
         row = {"year": name, "lines": n, "asked": asked, "paid": paid, "bytes": file.stat().st_size}
         if year:

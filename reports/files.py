@@ -1,6 +1,6 @@
 """The other files for download: the full lists, the letters, the Power BI project and the tests, each with a short guide.
 
-    python -m reports.files
+python -m reports.files
 """
 
 import csv
@@ -10,6 +10,8 @@ import zipfile
 
 from audit.invoices import connect
 from audit.paths import ROOT, SITE, SQL
+
+from . import steady
 
 OUT = SITE / "files"
 POWER_BI = """Every Line Checked, as a Power BI project
@@ -42,7 +44,7 @@ The language is SQL for DuckDB (https://duckdb.org), which is free and runs on a
     pip install duckdb
     git clone https://github.com/barata90/every-line-checked
     cd every-line-checked && pip install -e .
-    python -m audit.your_file my-payments.xlsx
+    python -m audit.your_file payments.csv --supplier Vendor --number "Invoice no" --day Date --amount Amount --limit 10000
 
 Amrin Barata. MIT licence.
 """
@@ -74,25 +76,28 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     con = connect(read_only=True)
     coded = "left join codes r on r.kind = 'R' and r.official = x.request left join codes s on s.kind = 'S' and s.official = x.supplier left join codes c on c.kind = 'C' and c.official = x.customer"
-    requests = table("open-requests.csv", con, f"""
+    requests = table(
+        "open-requests.csv",
+        con,
+        f"""
         select row_number() over (order by x.repeated desc, r.code)::int as "rank", r.code as "request", s.code as "supplier", c.code as "customer", x.state as "state", x.year as "funding year", x.rhythm as "billed", x.lines::int as "repeated lines",
                x.repeated::double as "paid on repeated lines", x.above_month::double as "above the agreed month", x.above_year::double as "above the agreed year", x.agreed::double as "agreed for the year", x.paid::double as "paid for the year", x.pattern as "kind of question"
-        from open_requests x {coded} order by 1""")
-    lines = table("open-lines.csv", con, f"""
+        from open_requests x {coded} order by 1""",
+    )
+    lines = table(
+        "open-lines.csv",
+        con,
+        f"""
         select x.line as "line", x.earlier_line as "earlier line", r.code as "request", s.code as "supplier", c.code as "customer", x.state as "state", x.year as "funding year", x.received as "received", strftime(coalesce(x.billed, x.delivered), '%Y-%m') as "month billed", x.asked::double as "asked", x.paid::double as "paid"
-        from t_paid_twice x {coded} where x.status = 'open' order by 1""")
+        from t_paid_twice x {coded} where x.status = 'open' order by 1""",
+    )
     here = ROOT / "powerbi"
     project = [(str(f.relative_to(here)), f.read_bytes()) for f in here.rglob("*") if f.is_file() and "Every Line Checked" in str(f.relative_to(here)) and "__pycache__" not in f.parts]
     tests = [(str(f.relative_to(SQL)), f.read_bytes()) for f in SQL.rglob("*.sql")]
     print(requests, "requests,", lines, "lines,", pack("power-bi-project.zip", POWER_BI, project), "files for Power BI,", pack("audit-tests.zip", TESTS, tests), "SQL files")
     letters = OUT / "draft-letters.docx"
     subprocess.run(["node", str(ROOT / "reports" / "letters.mjs"), str(SITE / "data" / "review.json"), str(letters)], check=True, timeout=120)
-    old = zipfile.ZipFile(letters)
-    parts = [(i.filename, old.read(i)) for i in old.infolist() if not i.is_dir()]  # Word does not like entries for folders
-    old.close()
-    with zipfile.ZipFile(letters, "w", zipfile.ZIP_DEFLATED) as z:
-        for name, data in parts:
-            z.writestr(name, data)
+    steady(letters)
 
 
 if __name__ == "__main__":

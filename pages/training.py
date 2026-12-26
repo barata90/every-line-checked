@@ -38,7 +38,7 @@ def main():
 <div class="case" data-quiz="complete"></div></div></section>
 
 <section class="tight" id="lesson-3"><div class="wrap split">
-<div class="head"><h2>3. Take out the harmless cases before you judge</h2><p>In 2025 the reviewer of the fund stopped {pct(y['stopped'] / y['n'])} of all repeated lines. Of the repeated lines that no record explains, {pct(y['unexplained_stopped'] / y['unexplained'])} were stopped.</p></div>
+<div class="head"><h2>3. Take out the harmless cases before you judge</h2><p>In 2025 the reviewer of the fund stopped {pct(y["stopped"] / y["n"])} of all repeated lines. Of the repeated lines that no record explains, {pct(y["unexplained_stopped"] / y["unexplained"])} were stopped.</p></div>
 <div class="case" data-quiz="judge"></div></div></section>
 
 <section class="tight" id="lesson-4"><div class="wrap split">
@@ -62,13 +62,20 @@ def main():
 <section><div class="wrap split">
 <div class="head"><h2>For the person who teaches</h2><p>A plan for one session with up to twelve people.</p></div>
 <div>{table(("Time", "What happens", "Where"), session, cls="folds")}
-<p style="margin-top:20px">All material can be reused: {code("sql/your-file", "the twelve tests")}, {code("audit/sample.py", "the program that writes the invented list")}, and {code("sql/invoices/paid_twice.sql", "a complete test with its reasons")} that removed {n(twice['paid_again']['n'] - twice['by_status']['open']['n'])} needless questions.</p></div></div></section>
+<p style="margin-top:20px">All material can be reused: {code("sql/your-file", "the twelve tests")}, {code("audit/sample.py", "the program that writes the invented list")}, and {code("sql/invoices/paid_twice.sql", "a complete test with its reasons")} that removed {n(twice["paid_again"]["n"] - twice["by_status"]["open"]["n"])} needless questions.</p></div></div></section>
 """
     from audit.paths import SITE
 
     with open(SITE / "sample" / "invented-payments.csv") as f:
         body = body.replace("{lines}", n(sum(1 for _ in f) - 1))
-    page("training", "Training: data and AI for auditors in ninety minutes", "Six short interactive lessons: question or finding, complete data, harmless cases, a first SQL test, false alarms, and AI with care. With a plan for the trainer.", body, "/training", ["training"])
+    page(
+        "training",
+        "Training: data and AI for auditors in ninety minutes",
+        "Six short interactive lessons: question or finding, complete data, harmless cases, a first SQL test, false alarms, and AI with care. With a plan for the trainer.",
+        body,
+        "/training",
+        ["training"],
+    )
 
 
 if __name__ == "__main__":

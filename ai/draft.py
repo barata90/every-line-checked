@@ -42,7 +42,10 @@ EXAMPLES = [  # invented cases, none of them from the test
     ),
 ]
 SHAPE = {"type": "object", "properties": {"seen": {"type": "string"}, "why": {"type": "string"}, "ask": {"type": "string"}}, "required": ["seen", "why", "ask"], "additionalProperties": False}
-ACCUSING = re.compile(r"\b(fraud\w*|theft|thie\w+|st[eo]l\w*|illegal\w*|crim\w+|guilt\w*|mistak\w+|errors?|erroneous\w*|wrong\w*|violat\w+|misconduct|improper\w*|suspicious\w*|abus\w+|finding|findings|negligen\w+|irregular\w*|unauthori[sz]ed|overcharg\w*|false\w*|corrupt\w*)\b", re.I)
+ACCUSING = re.compile(
+    r"\b(fraud\w*|theft|thie\w+|st[eo]l\w*|illegal\w*|crim\w+|guilt\w*|mistak\w+|errors?|erroneous\w*|wrong\w*|violat\w+|misconduct|improper\w*|suspicious\w*|abus\w+|finding|findings|negligen\w+|irregular\w*|unauthori[sz]ed|overcharg\w*|false\w*|corrupt\w*)\b",
+    re.I,
+)
 
 GUESSING = re.compile(r"\b(may indicate|might indicate|indicates?|suggests?|suggesting|implies|implying|appears? to|seems? to|possibl[ey]|probabl[ey]|likely|duplicate payments?|premature|suspect\w*)\b", re.I)
 
@@ -74,7 +77,12 @@ def check(draft, case):
         missing.append("the code of the case")
     if not words(draft["ask"]) & words(case["ask_for"]):
         missing.append("what is asked for")
-    return {"numbers": sorted(numbers(text) - numbers(source)) + sorted(codes(text) - codes(source)), "accuse": sorted({m.lower() for m in ACCUSING.findall(text)}), "missing": missing, "guesses": sorted({m.lower() for m in GUESSING.findall(text)})}
+    return {
+        "numbers": sorted(numbers(text) - numbers(source)) + sorted(codes(text) - codes(source)),
+        "accuse": sorted({m.lower() for m in ACCUSING.findall(text)}),
+        "missing": missing,
+        "guesses": sorted({m.lower() for m in GUESSING.findall(text)}),
+    }
 
 
 def score(folder):
@@ -121,7 +129,11 @@ def main():
     with open(a.out or Path(f"draft-{name}-{a.use}-{a.part}.jsonl"), "w") as f:
         for c in todo:
             began = time.time()
-            talk = [{"role": "system", "content": RULES}, *(t for facts, letter in EXAMPLES for t in ({"role": "user", "content": facts}, {"role": "assistant", "content": json.dumps(letter)})), {"role": "user", "content": ask(c)}]
+            talk = [
+                {"role": "system", "content": RULES},
+                *(t for facts, letter in EXAMPLES for t in ({"role": "user", "content": facts}, {"role": "assistant", "content": json.dumps(letter)})),
+                {"role": "user", "content": ask(c)},
+            ]
             raw = llm.create_chat_completion(messages=talk, temperature=0, max_tokens=420, response_format={"type": "json_object", "schema": SHAPE})["choices"][0]["message"]["content"]
             try:
                 draft = json.loads(raw)

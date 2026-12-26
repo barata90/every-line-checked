@@ -46,7 +46,18 @@ def build(seed=7):
                         amount = round(size * (0.8 + 0.1 * s), 2)  # the same rent for every mast of one owner
                     if kind == "Consulting" and r.random() < 0.3:
                         amount = float(round(amount / 1000) * 1000 or 1000)
-                    rows.append({"Country": f"Country {country}", "Supplier": name, "Invoice number": f"{'INV' if s % 2 else kind[:2].upper()}-{count[name]:05d}", "Invoice date": workday(y, m), "Amount": amount, "Entered by": r.choice(people), "Approved by": r.choice(bosses), "Kind of cost": kind})
+                    rows.append(
+                        {
+                            "Country": f"Country {country}",
+                            "Supplier": name,
+                            "Invoice number": f"{'INV' if s % 2 else kind[:2].upper()}-{count[name]:05d}",
+                            "Invoice date": workday(y, m),
+                            "Amount": amount,
+                            "Entered by": r.choice(people),
+                            "Approved by": r.choice(bosses),
+                            "Kind of cost": kind,
+                        }
+                    )
     rows.sort(key=lambda x: (x["Invoice date"], x["Supplier"], x["Invoice number"]))
     key = {}
 
@@ -66,7 +77,18 @@ def build(seed=7):
             plant("split", x | {"Invoice number": f"{x['Invoice number']}-P{part + 1}", "Amount": round(r.uniform(3800, 7400), 2), "Invoice date": x["Invoice date"]})
     for _ in range(22):  # one person likes amounts just below the limit
         x = r.choice(good)
-        plant("below_limit", x | {"Country": "Country D", "Supplier": f"Consulting D{r.randint(1, 5):02d}", "Invoice number": f"INV-{r.randint(5000, 9999):05d}", "Amount": round(LIMIT * r.uniform(0.955, 0.999), 2), "Entered by": "user17", "Approved by": r.choice(bosses)})
+        plant(
+            "below_limit",
+            x
+            | {
+                "Country": "Country D",
+                "Supplier": f"Consulting D{r.randint(1, 5):02d}",
+                "Invoice number": f"INV-{r.randint(5000, 9999):05d}",
+                "Amount": round(LIMIT * r.uniform(0.955, 0.999), 2),
+                "Entered by": "user17",
+                "Approved by": r.choice(bosses),
+            },
+        )
     for x in r.sample([g for g in rows if g["Country"] in ("Country B", "Country D")], 12):
         x["Approved by"] = x["Entered by"]
         key.setdefault("same_person", []).append(x)
@@ -91,7 +113,17 @@ def build(seed=7):
         plant("swapped_digits", x | {"Invoice number": n[:-2] + n[-1] + n[-2] if n[-1] != n[-2] else n[:-3] + n[-2] + n[-3] + n[-1], "Invoice date": x["Invoice date"] + timedelta(days=r.randint(9, 60))})
     for x in r.sample(left, 2):
         for part in range(3):
-            plant("parts_on_different_days", x | {"Supplier": "Consulting D04", "Country": "Country D", "Invoice number": f"{x['Invoice number']}-{part + 1}", "Amount": round(r.uniform(4200, 7900), 2), "Invoice date": x["Invoice date"] + timedelta(days=3 * part)})
+            plant(
+                "parts_on_different_days",
+                x
+                | {
+                    "Supplier": "Consulting D04",
+                    "Country": "Country D",
+                    "Invoice number": f"{x['Invoice number']}-{part + 1}",
+                    "Amount": round(r.uniform(4200, 7900), 2),
+                    "Invoice date": x["Invoice date"] + timedelta(days=3 * part),
+                },
+            )
     rows.sort(key=lambda x: (x["Country"], x["Kind of cost"], str(x["Invoice date"]), x["Supplier"], str(x["Invoice number"])))
     at = {id(x): n for n, x in enumerate(rows, 1)}
     return rows, {k: sorted(at[id(x)] for x in v) for k, v in key.items()}

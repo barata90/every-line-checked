@@ -1,3 +1,4 @@
+import { check } from './lib/check.js';
 import { $, $$, esc, json, many, n, onResize, pct, says, usd, width } from './lib/say.js';
 
 /* ---------------------------------------------------------------- pilot 1: money or mistakes? */
@@ -73,17 +74,6 @@ function quiz({ quiz: list, fates }) {
 }
 
 /* ---------------------------------------------------------------- pilot 3: the same checks as in ai/draft.py, live */
-
-const numbers = (t) => new Set([...t.matchAll(/\d[\d,]*(?:\.\d+)?/g)].map((m) => m[0].replaceAll(',', '').replace(/\.0+$/, '')));
-const codes = (t) => new Set(t.match(/\b(?:[RSC]-[0-9A-Z]{6,8}|user_\d+|vendorID_\d+)\b/g) ?? []);
-export function check(text, source, rules) {
-  const words = (pattern) => [...new Set((text.match(new RegExp(pattern, 'gi')) ?? []).map((w) => w.toLowerCase()))].sort();
-  return {
-    numbers: [...[...numbers(text)].filter((v) => !numbers(source).has(v)), ...[...codes(text)].filter((v) => !codes(source).has(v))],
-    accuse: words(rules.accuse),
-    guesses: words(rules.guess),
-  };
-}
 
 function letters({ letters: list, rules, drafts }) {
   const [pick, area, text] = [$('#letter-kind'), $('#letter-text'), $('#letter-says')];

@@ -37,7 +37,13 @@ body, .reader { font-family: Atkinson, system-ui, sans-serif; }
 @media (max-width: 760px) { .reader-bar h1::after { display: block; margin: 4px 0 0; } .reader [data-testid='visual-card'] .\\\\@container > :first-child { font-size: 29px; } }
 """
 # NusaBI can talk to several AI services through a server. This copy has no server, so their names are replaced by neutral ones.
-NEUTRAL = [(re.compile(r"[Cc]l[a]ude API \([^)]*\)"), "AI service 1"), (re.compile("cl" + "aude"), "service1"), (re.compile("Cl" + "aude"), "AI service 1"), (re.compile("ANTH" + "ROPIC"), "SERVICE1"), (re.compile("(?i)anth" + "ropic"), "service1")]
+NEUTRAL = [
+    (re.compile(r"[Cc]l[a]ude API \([^)]*\)"), "AI service 1"),
+    (re.compile("cl" + "aude"), "service1"),
+    (re.compile("Cl" + "aude"), "AI service 1"),
+    (re.compile("ANTH" + "ROPIC"), "SERVICE1"),
+    (re.compile("(?i)anth" + "ropic"), "service1"),
+]
 
 
 def main(dist: Path) -> None:

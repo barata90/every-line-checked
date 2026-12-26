@@ -1,6 +1,6 @@
 """The small files that the pages read. Everything comes from the warehouse or from data/, nothing is typed in by hand.
 
-    python -m pages.data
+python -m pages.data
 """
 
 import hashlib
@@ -9,7 +9,6 @@ import json
 from audit.invoices import MONTHLY, TRIED, connect, head, one
 from audit.paths import DATA, EVIDENCE, ROOT, SITE, SQL
 from audit.purchases import TESTS
-from audit.results import rows
 from nusabi.tables import NAMES
 
 OUT = SITE / "data"
@@ -37,7 +36,10 @@ def masks(con):
 def home(con, results, review, plan):
     checked = {e["rule"]: e for e in results["explanations"]}
     rules = [{"id": i, "text": t} | ({"tried_on": checked[TESTED[i]]["tried_on"], "would_clear": checked[TESTED[i]]["share"]} if i in TESTED else {}) for i, t, _ in RULES]
-    wait = one(con, "select median(date_diff('day', received, (select max(received) from lines))), min(date_diff('day', received, (select max(received) from lines))), quantile_cont(date_diff('day', received, (select max(received) from lines)), 0.25) from t_paid_twice where status = 'open'")
+    wait = one(
+        con,
+        "select median(date_diff('day', received, (select max(received) from lines))), min(date_diff('day', received, (select max(received) from lines))), quantile_cont(date_diff('day', received, (select max(received) from lines)), 0.25) from t_paid_twice where status = 'open'",
+    )
     inv = results["invoices"]
     save("home", {
         "lines": inv["lines"], "paid": inv["paid"], "open": inv["paid_twice"]["by_status"]["open"], "refused": inv["reviewer"],
@@ -81,7 +83,14 @@ def review_desk(review):
     out = []
     for r in review["list"]:
         d = drafts.get(r["request"])
-        out.append(r | {"state": NAMES.get(r["state"], r["state"] or "not given"), "months": [[m["month"][:7], round(m["paid"], 2), round(m["again"], 2)] for m in r["months"]], "draft": d and {"text": d["draft"], "passed": d["passed"], "read": d["read"]}})
+        out.append(
+            r
+            | {
+                "state": NAMES.get(r["state"], r["state"] or "not given"),
+                "months": [[m["month"][:7], round(m["paid"], 2), round(m["again"], 2)] for m in r["months"]],
+                "draft": d and {"text": d["draft"], "passed": d["passed"], "read": d["read"]},
+            }
+        )
     save("review", out)
 
 
@@ -98,8 +107,18 @@ def hashes():
 def your_file():
     from audit import your_file as y
 
-    text = lambda name: (y.FOLDER / f"{name}.sql").read_text()  # noqa: E731
-    save("your-file", {"lines": text("00_lines"), "tests": [head(y.FOLDER / f"{n}.sql") | {"sql": text(n)} for n in y.ORDER], "days": y.DAYS, "amounts": y.AMOUNTS, "weekends": y.WEEKENDS, "planted": json.loads((SITE / "sample" / "planted.json").read_text())})
+    text = lambda name: (y.FOLDER / f"{name}.sql").read_text()
+    save(
+        "your-file",
+        {
+            "lines": text("00_lines"),
+            "tests": [head(y.FOLDER / f"{n}.sql") | {"sql": text(n)} for n in y.ORDER],
+            "days": y.DAYS,
+            "amounts": y.AMOUNTS,
+            "weekends": y.WEEKENDS,
+            "planted": json.loads((SITE / "sample" / "planted.json").read_text()),
+        },
+    )
 
 
 def ai_pages():
@@ -113,7 +132,21 @@ def ai_pages():
     quiz = []
     for report, note in QUIZ.items():
         r = found[report]
-        quiz.append({"report": report, "programme": r["programme"], "proof": r["answer"]["proof"], "columns": r["answer"]["columns"], "totals": r["answer"]["totals"], "says": [r["answer"][k] for k in ("findings", "monetary_effect", "recovery")], "official": list(r["official"].values()), "right": r["right"], "passed": r["passed"], "failed": r["failed"], "note": note})
+        quiz.append(
+            {
+                "report": report,
+                "programme": r["programme"],
+                "proof": r["answer"]["proof"],
+                "columns": r["answer"]["columns"],
+                "totals": r["answer"]["totals"],
+                "says": [r["answer"][k] for k in ("findings", "monetary_effect", "recovery")],
+                "official": list(r["official"].values()),
+                "right": r["right"],
+                "passed": r["passed"],
+                "failed": r["failed"],
+                "note": note,
+            }
+        )
     full = {(c["kind"], c["id"]): c for c in json.loads((ROOT / "ai" / "cases.json").read_text())}
     kinds, letters = {}, []
     for c in draft["cases"]:
@@ -122,8 +155,30 @@ def ai_pages():
     for name in ("paid_twice", "order_after_invoice", "records_and_releases", "paid_without_delivery", "one_account_orders_and_receives", "more_invoices_than_deliveries"):
         bad = next((c for c in kinds[name] if c["read"]["verdict"] == "change"), None) if name in ("one_account_orders_and_receives", "more_invoices_than_deliveries") else None
         c = bad or next(c for c in kinds[name] if c["read"]["verdict"] == "fine")
-        letters.append({"kind": name, "name": head(SQL / ("invoices" if name == "paid_twice" else "purchases") / f"{name}.sql")["name"], "id": c["id"], "to": c["to"], "facts": c["facts"], "source": ask(full[(name, c["id"])]), "draft": c["draft"], "read": c["read"], **draft["read"]["kinds"][name]})
-    save("ai", {"curve": rank["curve"], "quiz": quiz, "fates": read["fates"], "letters": letters, "rules": {"accuse": ACCUSING.pattern, "guess": GUESSING.pattern}, "drafts": {"all": draft["drafts"], "change": draft["read"]["change"]}})
+        letters.append(
+            {
+                "kind": name,
+                "name": head(SQL / ("invoices" if name == "paid_twice" else "purchases") / f"{name}.sql")["name"],
+                "id": c["id"],
+                "to": c["to"],
+                "facts": c["facts"],
+                "source": ask(full[(name, c["id"])]),
+                "draft": c["draft"],
+                "read": c["read"],
+                **draft["read"]["kinds"][name],
+            }
+        )
+    save(
+        "ai",
+        {
+            "curve": rank["curve"],
+            "quiz": quiz,
+            "fates": read["fates"],
+            "letters": letters,
+            "rules": {"accuse": ACCUSING.pattern, "guess": GUESSING.pattern},
+            "drafts": {"all": draft["drafts"], "change": draft["read"]["change"]},
+        },
+    )
 
 
 # Eight answers of the second pilot for the visitor to judge: four right, four wrong, and what each one teaches.

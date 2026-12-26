@@ -134,8 +134,8 @@ class Report:
                 "Three assumptions about the same lines. They never add up. Without a choice the middle one is shown.",
             ),
             ("x_requests", "Requests to ask about", "exposure", "CALCULATE(SUM(Exposure[Request count]), Exposure[Assumption order] = 1)", INT, "Each request counts once."),
-            ("m_once", "Paid once", "months", "SUM(Months[Paid once])", USD, ""),
-            ("m_again", "Paid again", "months", "SUM(Months[Paid again])", USD, ""),
+            ("m_once", "Paid once", "months", "SUM(Months[Once amount])", USD, ""),
+            ("m_again", "Paid again", "months", "SUM(Months[Again amount])", USD, ""),
             ("m_agreed", "Agreed for a month", "months", "SUM(Months[Agreed amount])", USD, ""),
             ("d_repeat", "Repeats paid that day", "days", "SUM(Days[Repeats that day])", INT, "Repeats that no record explains, by the day the invoice arrived."),
             ("d_money", "Paid on those repeats", "days", "SUM(Days[Repeat money that day])", USD, ""),
@@ -163,18 +163,23 @@ class Report:
         ]  # fmt: skip
         return [{"id": i, "name": n, "tableId": t, "expression": e, "format": f, "description": d} for i, n, t, e, f, d in rows]
 
+    def still_open(self):
+        """The tests that a reader can choose. A test whose lines were all stopped would only show empty charts."""
+        found = self.frames["found"]
+        return [t for t in self.frames["tests"]["Test"] if ((found["Test"] == t) & (found["Status"] == "Question to ask")).any()]
+
     def layout(self):
         nxt = self.plan["time_left"]["next"]
-        again = lambda n, *more: [only(n, "tests", "Test", AGAIN), *more]  # noqa: E731
+        again = lambda n, *more: [only(n, "tests", "Test", AGAIN), *more]
         return [
             {"id": "risk", "name": "Risk patterns", "visuals": [
                 text("r_text", (0, 0, 24, 5), "Most problems were already stopped. What is left sits in few places.", "All 3.3 million invoice lines were checked, one by one. Choose a test to see where its open questions are. A question is not a finding: only the invoice, and the people who sent it, can settle it."),
                 visual("r_checked", "card", (0, 5, 6, 4), None, values=m("checked")),
                 visual("r_paid", "card", (6, 5, 6, 4), None, values=m("paid")),
-                visual("r_open", "card", (12, 5, 6, 4), None, values=m("open"), filters=again("f1")),
-                visual("r_money", "card", (18, 5, 6, 4), None, values=m("open_money"), filters=again("f2")),
+                visual("r_open", "card", (12, 5, 6, 4), None, values=m("open")),
+                visual("r_money", "card", (18, 5, 6, 4), None, values=m("open_money")),
                 visual("r_dots", "dots", (0, 9, 24, 13), "What happened to every line", {"unit": 2000, "subtitle": "One dot stands for 2,000 lines. A group that is smaller than that still gets one dot."}, legend=col("lines", "Outcome"), values=m("checked")),
-                visual("r_pick", "slicer", (0, 22, 9, 4), "Choose a test", {"slicerMode": "dropdown", "singleSelect": True, "required": True}, selection=[AGAIN], field=col("tests", "Test")),
+                visual("r_pick", "slicer", (0, 22, 9, 4), "Choose a test", {"slicerMode": "dropdown", "singleSelect": True, "required": True}, selection=[AGAIN], field=col("tests", "Test"), filters=[only("f0", "tests", "Test", *self.still_open())]),
                 visual("r_pick2", "slicer", (9, 22, 6, 4), "Funding year", {"slicerMode": "dropdown"}, field=col("years", "Year")),
                 reading("r_say1", (0, 26, 12, 6), "The states, in words", col("states", "State name"), m("open_money"), "state", "states"),
                 reading("r_say2", (12, 26, 12, 6), "The suppliers, in words", col("found", "Supplier"), m("open_money"), "supplier", "suppliers", [only("fr", "found", "Status", "Question to ask")]),
@@ -286,7 +291,15 @@ def pack(frame) -> dict:
 
 def write(r: Report) -> None:
     shape = squares()
-    geo = {"id": "squares", "name": "States as squares", "fileName": "states-as-squares.geojson", "bytes": len(json.dumps(shape, separators=(",", ":"))), "featureCount": len(shape["features"]), "properties": ["State", "Name"], "data": shape}
+    geo = {
+        "id": "squares",
+        "name": "States as squares",
+        "fileName": "states-as-squares.geojson",
+        "bytes": len(json.dumps(shape, separators=(",", ":"))),
+        "featureCount": len(shape["features"]),
+        "properties": ["State", "Name"],
+        "data": shape,
+    }
     report = {
         "format": "nusabi-report", "version": 14, "app": "NusaBI 0.1.0", "savedAt": f"{r.day}T23:59:00.000Z", "name": "Every Line Checked",
         "model": {"tables": r.tables(), "relationships": r.relationships(), "measures": r.measures},

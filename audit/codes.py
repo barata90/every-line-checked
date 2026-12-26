@@ -32,7 +32,9 @@ def register(con):
     for kind, column in (("S", "supplier"), ("C", "customer"), ("R", "request")):
         # Numbered by first appearance, so that a number never changes when new lines arrive.
         # Suppliers and customers that stand only in the agreements come last.
-        rows = con.sql(f"select {column} as official, row_number() over (order by min(line), {column})::int as number from (select {column}, line from lines union all select {column}, 2000000000 from agreements) where {column} is not null group by 1").df()
+        rows = con.sql(
+            f"select {column} as official, row_number() over (order by min(line), {column})::int as number from (select {column}, line from lines union all select {column}, 2000000000 from agreements) where {column} is not null group by 1"
+        ).df()
         rows["kind"], rows["code"] = kind, [code(kind, v) for v in rows.official]
         if rows.code.duplicated().any():
             raise SystemExit(f"two {column}s share a code; make the codes longer")

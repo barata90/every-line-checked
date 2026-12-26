@@ -1,6 +1,6 @@
 """Is the file on this computer still complete? Compares it with the publisher's own count and sum, today.
 
-    python -m audit.control        # writes data/control.json, stops with an error if anything differs
+python -m audit.control        # writes data/control.json, stops with an error if anything differs
 """
 
 import csv
@@ -27,7 +27,14 @@ def compare(name):
                 total += Decimal(r[t["sum"]] or 0)
         rows += got
         files.append({"file": f.name, "rows": got, "sha256": sha(f)})
-    return {"table": t["id"], "column": t["sum"], "publisher": {"rows": int(theirs["n"]), "sum": theirs["s"]}, "here": {"rows": rows, "sum": str(total)}, "equal": rows == int(theirs["n"]) and total == Decimal(theirs["s"]), "files": files}
+    return {
+        "table": t["id"],
+        "column": t["sum"],
+        "publisher": {"rows": int(theirs["n"]), "sum": theirs["s"]},
+        "here": {"rows": rows, "sum": str(total)},
+        "equal": rows == int(theirs["n"]) and total == Decimal(theirs["s"]),
+        "files": files,
+    }
 
 
 def main():

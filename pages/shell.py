@@ -39,7 +39,7 @@ def pct(v, digits=0):
 
 def table(head, rows, *, cls="", caption="", right=()):
     """Green-bar table. `right` lists the columns with numbers."""
-    side = lambda i: ' class="r"' if i in right else ""  # noqa: E731
+    side = lambda i: ' class="r"' if i in right else ""
     top = "".join(f"<th scope=col{side(i)}>{h}</th>" for i, h in enumerate(head))
     body = "".join("<tr>" + "".join(f"<td{side(i)}>{c}</td>" for i, c in enumerate(r)) + "</tr>" for r in rows)
     title = f"<caption>{caption}</caption>" if caption else ""
@@ -55,7 +55,7 @@ def pic(name, alt, lazy=True):
 
 
 def page(file, title, description, body, current="", scripts=()):
-    link = lambda name, href: f'<li><a href="{href}"{" aria-current=page" if href == current else ""}>{name}</a></li>'  # noqa: E731
+    link = lambda name, href: f'<li><a href="{href}"{" aria-current=page" if href == current else ""}>{name}</a></li>'
     url = URL + ("" if file == "index" else f"/{file}")
     modules = "".join(f'<script type="module" src="/js/{s}.js"></script>' for s in scripts)
     html = f"""<!doctype html>

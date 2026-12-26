@@ -16,13 +16,13 @@ from pathlib import Path
 
 from .excerpts import excerpt, reports
 
-RULES = '''You copy facts from an excerpt of an audit report. Use only the excerpt. "|" separates the columns of a table. Answer with JSON only:
+RULES = """You copy facts from an excerpt of an audit report. Use only the excerpt. "|" separates the columns of a table. Answer with JSON only:
 "findings": number of audit findings, 0 if the report says there are none. "Other matters" are not findings.
 "proof": the words of the excerpt that say so, at most 20 words.
 "columns": the headings of the money columns, from left to right.
 "totals": the amounts of the total row, from left to right, exactly as written.
 "monetary_effect": the total monetary effect as a plain number. Amounts in parentheses are negative.
-"recovery": the total amount to recover as a plain number.'''
+"recovery": the total amount to recover as a plain number."""
 
 EXAMPLES = json.loads((Path(__file__).parent / "examples.json").read_text())  # invented reports, none of them from the test
 
@@ -133,7 +133,22 @@ def main():
                 answer = json.loads(raw)
             except json.JSONDecodeError:
                 answer = {"raw": raw}
-            f.write(json.dumps({"report": r["report"], "book": r["book"].rsplit("/", 1)[1], "model": name, "turn": a.turn, "answer": answer, "failed": checks(answer, text), "seconds": round(time.time() - began, 1), "tokens": reply["usage"]["prompt_tokens"], "length": len(text)}) + "\n")
+            f.write(
+                json.dumps(
+                    {
+                        "report": r["report"],
+                        "book": r["book"].rsplit("/", 1)[1],
+                        "model": name,
+                        "turn": a.turn,
+                        "answer": answer,
+                        "failed": checks(answer, text),
+                        "seconds": round(time.time() - began, 1),
+                        "tokens": reply["usage"]["prompt_tokens"],
+                        "length": len(text),
+                    }
+                )
+                + "\n"
+            )
             f.flush()
             print(r["report"], answer.get("findings"), answer.get("monetary_effect"), answer.get("recovery"), flush=True)
 

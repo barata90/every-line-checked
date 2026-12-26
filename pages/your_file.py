@@ -51,10 +51,17 @@ def main():
 <section><div class="wrap split">
 <div class="head"><h2>How can you be sure that nothing is sent?</h2></div>
 <div><p>This page may only talk to its own address. The browser enforces that rule, and you can read it in the header of the page (Content-Security-Policy, connect-src).</p><p>You can also test it: load the page, press the button for the invented list once, switch off the network, and then choose your file. It still works.</p>
-<p>The same tests run on a server or in a scheduled job with {code('audit/your_file.py', 'one command')}. The files are {code('sql/your-file', 'plain SQL')}, so a colleague can read and change them.</p></div>
+<p>The same tests run on a server or in a scheduled job with {code("audit/your_file.py", "one command")}. The files are {code("sql/your-file", "plain SQL")}, so a colleague can read and change them.</p></div>
 </div></section>
 """
-    page("your-file", "Check your own payment list with twelve audit tests", "Drop a CSV or Excel file. Twelve tests run inside your browser: repeated invoices, near duplicates, split purchases, one person who enters and approves, and more. Nothing is uploaded.", body, "/your-file", ["your-file"])
+    page(
+        "your-file",
+        "Check your own payment list with twelve audit tests",
+        "Drop a CSV or Excel file. Twelve tests run inside your browser: repeated invoices, near duplicates, split purchases, one person who enters and approves, and more. Nothing is uploaded.",
+        body,
+        "/your-file",
+        ["your-file"],
+    )
 
 
 if __name__ == "__main__":

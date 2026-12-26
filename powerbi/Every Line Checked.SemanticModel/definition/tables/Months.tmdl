@@ -1,11 +1,11 @@
 table Months
 	lineageTag: c65ee0e0-26fd-5f3d-841e-48bc50bc70ae
 
-	measure 'Paid once' = SUM(Months[Paid once])
+	measure 'Paid once' = SUM(Months[Once amount])
 		formatString: """$""#,0"
 		lineageTag: 42767102-10c3-571f-a368-8967c3250896
 
-	measure 'Paid again' = SUM(Months[Paid again])
+	measure 'Paid again' = SUM(Months[Again amount])
 		formatString: """$""#,0"
 		lineageTag: ac8f5070-2774-51f4-bec9-7f5d547bab3a
 
@@ -26,17 +26,17 @@ table Months
 		summarizeBy: none
 		sourceColumn: Month
 
-	column 'Paid once'
+	column 'Once amount'
 		dataType: double
-		lineageTag: cfd6bd57-71c1-56db-af30-06fce28d8770
+		lineageTag: e29742b6-82fd-508b-b602-a80b023c1ccb
 		summarizeBy: none
-		sourceColumn: Paid once
+		sourceColumn: Once amount
 
-	column 'Paid again'
+	column 'Again amount'
 		dataType: double
-		lineageTag: dbf6aaa0-2d91-5bc6-981d-1b016744a495
+		lineageTag: 87293af8-f297-5a07-abcc-8e2678142f53
 		summarizeBy: none
-		sourceColumn: Paid again
+		sourceColumn: Again amount
 
 	column 'Agreed amount'
 		dataType: double

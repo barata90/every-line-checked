@@ -1,6 +1,6 @@
 """The same twelve tests for any payment list. The page "Your own file" runs these SQL files in the browser.
 
-    python -m audit.your_file payments.csv --supplier Vendor --number "Invoice no" --day Date --amount Amount --limit 10000
+python -m audit.your_file payments.csv --supplier Vendor --number "Invoice no" --day Date --amount Amount --limit 10000
 """
 
 import argparse

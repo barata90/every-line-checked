@@ -72,13 +72,13 @@ def readings(r: Report) -> dict:
             axis, m, o = v["fields"]["axis"][0], by_id[v["fields"]["values"][0]["measureId"]], v["options"]
             column, thing, words = f"{quoted(names[axis['tableId']])}[{axis['column']}]", m["name"][0].lower() + m["name"][1:], o["words"]
             show = lambda x: f"FORMAT({x}, {json.dumps(format_string(m['format'])).replace(chr(92) + chr(34), chr(34) * 2)})"  # noqa: B023, E731
-            start = f"VAR items = FILTER(ADDCOLUMNS(VALUES({column}), \"@v\", [{m['name']}]), [@v] <> BLANK())\nVAR best = TOPN(1, items, [@v], DESC)\nVAR name = CONCATENATEX(best, {column}, \" and \")\n"
+            start = f'VAR items = FILTER(ADDCOLUMNS(VALUES({column}), "@v", [{m["name"]}]), [@v] <> BLANK())\nVAR best = TOPN(1, items, [@v], DESC)\nVAR name = CONCATENATEX(best, {column}, " and ")\n'
             if m["format"]["kind"] == "percent":
-                rest = f"VAR worst = TOPN(1, items, [@v], ASC)\nRETURN \"It runs from \" & {show('MINX(items, [@v])')} & \" (\" & CONCATENATEX(worst, {column}, \" and \") & \") to \" & {show('MAXX(items, [@v])')} & \" (\" & name & \").\""
+                rest = f'VAR worst = TOPN(1, items, [@v], ASC)\nRETURN "It runs from " & {show("MINX(items, [@v])")} & " (" & CONCATENATEX(worst, {column}, " and ") & ") to " & {show("MAXX(items, [@v])")} & " (" & name & ")."'
             elif o.get("overlap"):
-                rest = f"RETURN \"The highest is \" & name & \" with \" & {show('MAXX(best, [@v])')} & \".\""
+                rest = f'RETURN "The highest is " & name & " with " & {show("MAXX(best, [@v])")} & "."'
             else:
-                rest = f"VAR total = [{m['name']}]\nRETURN IF(ISBLANK(total), \"Nothing is left with this selection.\", name & \" holds \" & FORMAT(DIVIDE(MAXX(best, [@v]), total), \"0%\") & \" of the {thing}. In total \" & {show('total')} & \", over \" & COUNTROWS(items) & \" {words['many']}.\")"
+                rest = f'VAR total = [{m["name"]}]\nRETURN IF(ISBLANK(total), "Nothing is left with this selection.", name & " holds " & FORMAT(DIVIDE(MAXX(best, [@v]), total), "0%") & " of the {thing}. In total " & {show("total")} & ", over " & COUNTROWS(items) & " {words["many"]}.")'
             out[v["id"]] = {"name": f"{v['title']} ({page['name']})", "tableId": m["tableId"], "expression": start + rest}
     return out
 
@@ -255,7 +255,11 @@ class Pages:
         if kind == "reading":
             entity, name = self.said[v["id"]]
             shown = {"field": {"Measure": {"Expression": {"SourceRef": {"Entity": entity}}, "Property": name}}, "queryRef": f"{entity}.{name}", "nativeQueryRef": name}
-            objects = {"value": [props({"id": "default"}, fontSize=13, fontColor=color(INK), horizontalAlignment="left", textWrap=True)], "label": [props({"id": "default"}, show=False)], "outline": [props({"id": "default"}, show=False)]}
+            objects = {
+                "value": [props({"id": "default"}, fontSize=13, fontColor=color(INK), horizontalAlignment="left", textWrap=True)],
+                "label": [props({"id": "default"}, show=False)],
+                "outline": [props({"id": "default"}, show=False)],
+            }
             return {"visualType": "cardVisual", "query": {"queryState": {"Data": {"projections": [shown]}}}, "objects": objects}
         if kind == "slicer":
             objects = {"data": [props(mode="Dropdown")], "selection": [props(singleSelect=bool(o.get("singleSelect")))], "header": [props(show=False)]}

@@ -1,0 +1,279 @@
+{
+ "as_of": "2026-12-21",
+ "accepted": "2026-12-21",
+ "limits": {
+  "share_stopped": 0.85,
+  "enough_to_judge": 20,
+  "wrong_sum": 100,
+  "late_lines": 10,
+  "missing_points": 0.02,
+  "volume": [
+   0.5,
+   2.0
+  ]
+ },
+ "compared": {
+  "paid_twice": {
+   "open": 2796,
+   "new": 0,
+   "new_money": 0,
+   "gone": 0,
+   "gone_money": 0,
+   "keys": []
+  },
+  "too_late": {
+   "open": 7865,
+   "new": 0,
+   "new_money": 0,
+   "gone": 0,
+   "gone_money": 0,
+   "keys": []
+  },
+  "future_date": {
+   "open": 0,
+   "new": 0,
+   "new_money": 0,
+   "gone": 0,
+   "gone_money": 0,
+   "keys": []
+  },
+  "above_agreement": {
+   "open": 610,
+   "new": 0,
+   "new_money": 0,
+   "gone": 0,
+   "gone_money": 0,
+   "keys": []
+  },
+  "cost_times_discount": {
+   "open": 2315,
+   "new": 0,
+   "new_money": 0,
+   "gone": 0,
+   "gone_money": 0,
+   "keys": []
+  }
+ },
+ "months": [
+  {
+   "month": "2025-12",
+   "lines": 19417,
+   "usual": 24044.5,
+   "repeats": 185,
+   "stopped": 163,
+   "share": 0.8810810810810811,
+   "new": 22,
+   "money": 9421.25,
+   "wrong": 0,
+   "wrong_money": 0.0,
+   "late": 3,
+   "missing": 0.00020600504712365452,
+   "usual_missing": 0.0005999880002399952,
+   "calls": [
+    "22 repeated lines without an explanation, US$9,421"
+   ]
+  },
+  {
+   "month": "2026-01",
+   "lines": 24333,
+   "usual": 24044.5,
+   "repeats": 320,
+   "stopped": 315,
+   "share": 0.984375,
+   "new": 5,
+   "money": 13316.75,
+   "wrong": 0,
+   "wrong_money": 0.0,
+   "late": 0,
+   "missing": 8.219290675214729e-05,
+   "usual_missing": 0.0005803934494359078,
+   "calls": [
+    "5 repeated lines without an explanation, US$13,317"
+   ]
+  },
+  {
+   "month": "2026-02",
+   "lines": 31555,
+   "usual": 24073.0,
+   "repeats": 127,
+   "stopped": 111,
+   "share": 0.8740157480314961,
+   "new": 16,
+   "money": 23694.9,
+   "wrong": 2,
+   "wrong_money": 5.0,
+   "late": 2,
+   "missing": 6.33813975598162e-05,
+   "usual_missing": 0.0005014721790398957,
+   "calls": [
+    "16 repeated lines without an explanation, US$23,695"
+   ]
+  },
+  {
+   "month": "2026-03",
+   "lines": 22565,
+   "usual": 24073.0,
+   "repeats": 43,
+   "stopped": 27,
+   "share": 0.627906976744186,
+   "new": 16,
+   "money": 57762.28,
+   "wrong": 1,
+   "wrong_money": 2.0,
+   "late": 2,
+   "missing": 0.00022158209616662973,
+   "usual_missing": 0.0004593185126559916,
+   "calls": [
+    "16 repeated lines without an explanation, US$57,762",
+    "the reviewer stopped 63% of the unexplained repeats, less than 85%"
+   ]
+  },
+  {
+   "month": "2026-04",
+   "lines": 24485,
+   "usual": 24073.0,
+   "repeats": 96,
+   "stopped": 70,
+   "share": 0.7291666666666666,
+   "new": 26,
+   "money": 38813.23,
+   "wrong": 0,
+   "wrong_money": 0.0,
+   "late": 2,
+   "missing": 0.00016336532570961814,
+   "usual_missing": 0.0004598710270801325,
+   "calls": [
+    "26 repeated lines without an explanation, US$38,813",
+    "the reviewer stopped 73% of the unexplained repeats, less than 85%"
+   ]
+  },
+  {
+   "month": "2026-05",
+   "lines": 22684,
+   "usual": 24384.5,
+   "repeats": 69,
+   "stopped": 54,
+   "share": 0.782608695652174,
+   "new": 15,
+   "money": 26235.98,
+   "wrong": 0,
+   "wrong_money": 0.0,
+   "late": 0,
+   "missing": 0.00022041967906894728,
+   "usual_missing": 0.0004631501816309108,
+   "calls": [
+    "15 repeated lines without an explanation, US$26,236",
+    "the reviewer stopped 78% of the unexplained repeats, less than 85%"
+   ]
+  },
+  {
+   "month": "2026-06",
+   "lines": 25224,
+   "usual": 24384.5,
+   "repeats": 190,
+   "stopped": 172,
+   "share": 0.9052631578947369,
+   "new": 18,
+   "money": 20150.08,
+   "wrong": 0,
+   "wrong_money": 0.0,
+   "late": 0,
+   "missing": 0.0003171582619727244,
+   "usual_missing": 0.0004744061329024717,
+   "calls": [
+    "18 repeated lines without an explanation, US$20,150"
+   ]
+  },
+  {
+   "month": "2026-07",
+   "lines": 27375,
+   "usual": 24460.5,
+   "repeats": 75,
+   "stopped": 65,
+   "share": 0.8666666666666667,
+   "new": 10,
+   "money": 40026.82,
+   "wrong": 0,
+   "wrong_money": 0.0,
+   "late": 0,
+   "missing": 0.0007305936073059361,
+   "usual_missing": 0.0004550104173437655,
+   "calls": [
+    "10 repeated lines without an explanation, US$40,027"
+   ]
+  },
+  {
+   "month": "2026-08",
+   "lines": 19589,
+   "usual": 24460.5,
+   "repeats": 90,
+   "stopped": 84,
+   "share": 0.9333333333333333,
+   "new": 6,
+   "money": 700314.36,
+   "wrong": 0,
+   "wrong_money": 0.0,
+   "late": 0,
+   "missing": 0.0006125886977385267,
+   "usual_missing": 0.00048802129547471164,
+   "calls": [
+    "6 repeated lines without an explanation, US$700,314"
+   ]
+  },
+  {
+   "month": "2026-09",
+   "lines": 23104,
+   "usual": 24409.0,
+   "repeats": 116,
+   "stopped": 104,
+   "share": 0.896551724137931,
+   "new": 12,
+   "money": 52630.13,
+   "wrong": 0,
+   "wrong_money": 0.0,
+   "late": 0,
+   "missing": 0.0002596952908587258,
+   "usual_missing": 0.0005205206594649742,
+   "calls": [
+    "12 repeated lines without an explanation, US$52,630"
+   ]
+  },
+  {
+   "month": "2026-10",
+   "lines": 24076,
+   "usual": 23718.5,
+   "repeats": 138,
+   "stopped": 130,
+   "share": 0.9420289855072463,
+   "new": 8,
+   "money": 6246.68,
+   "wrong": 2,
+   "wrong_money": 4.5,
+   "late": 6,
+   "missing": 0.0011629838843661739,
+   "usual_missing": 0.0004888387635172647,
+   "calls": [
+    "8 repeated lines without an explanation, US$6,247"
+   ]
+  },
+  {
+   "month": "2026-11",
+   "lines": 20848,
+   "usual": 23590.0,
+   "repeats": 45,
+   "stopped": 40,
+   "share": 0.8888888888888888,
+   "new": 5,
+   "money": 14784.05,
+   "wrong": 0,
+   "wrong_money": 0.0,
+   "late": 41,
+   "missing": 0.0003837298541826554,
+   "usual_missing": 0.00035357678273413855,
+   "calls": [
+    "5 repeated lines without an explanation, US$14,784",
+    "41 lines were paid after the last day for invoices"
+   ]
+  }
+ ]
+}

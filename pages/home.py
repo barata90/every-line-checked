@@ -37,7 +37,11 @@ def switches(r):
     ]
     out = []
     for text, key in names:
-        proof = f"Tried on {n(tested[key]['tried_on'])} repeats that the reviewer had refused: it would have cleared {pct(tested[key]['share'])} of them." if key else "Seen by comparing two systems that hold the same payments."
+        proof = (
+            f"Tried on {n(tested[key]['tried_on'])} repeats that the reviewer had refused: it would have cleared {pct(tested[key]['share'])} of them."
+            if key
+            else "Seen by comparing two systems that hold the same payments."
+        )
         out.append(f'<label><input type="checkbox" checked><span>{text}<small>{proof}</small></span><output></output></label>')
     bad = tested["No more payments than months"]
     note = f"A sixth rule was tried and thrown out: “no more payments than months”. It would have cleared {pct(bad['share'])} of the repeats that the reviewer had refused. The limit was 25%, set before the test."
@@ -46,13 +50,19 @@ def switches(r):
 
 def levels(r):
     top = r["exposure"]["levels"][0]["money"]
-    return "".join(f'<label><input type="radio" name="level" value="{x["id"]}"{" checked" if x["id"] == "above_month" else ""}><span>{x["assumption"]}</span><b class="num">{usd(x["money"])}</b><i style="width:{max(0.6, x["money"] / top * 100):.1f}%"></i></label>' for x in r["exposure"]["levels"])
+    return "".join(
+        f'<label><input type="radio" name="level" value="{x["id"]}"{" checked" if x["id"] == "above_month" else ""}><span>{x["assumption"]}</span><b class="num">{usd(x["money"])}</b><i style="width:{max(0.6, x["money"] / top * 100):.1f}%"></i></label>'
+        for x in r["exposure"]["levels"]
+    )
 
 
 def pilots():
     v = json.loads((DATA / "ai" / "verdicts.json").read_text())
     words = {
-        "rank": ("A model that ranks the lines by risk, so that a small team checks the right ones first.", "It finds almost four times as many refused lines as “largest first”, but in its weakest month it found 29.2% of the money and the limit was 30%."),
+        "rank": (
+            "A model that ranks the lines by risk, so that a small team checks the right ones first.",
+            "It finds almost four times as many refused lines as “largest first”, but in its weakest month it found 29.2% of the money and the limit was 30%.",
+        ),
         "read": ("A small language model reads audit reports and copies the number of findings and the amounts. It runs without any outside service.", ""),
         "draft": ("The same model writes the first draft of a letter with a question.", ""),
     }
@@ -81,15 +91,15 @@ def main():
     body = f"""
 <section class="wall"><div class="wrap">
 <h1>Most audits check a sample.<br>This one checks every line.</h1>
-<div class="intro"><p class="lead">This sheet holds {n(i['lines'])} real invoice lines of a telecom fund, in the order they arrived. {usd(i['paid'])} was paid on them. Try both ways.</p>
+<div class="intro"><p class="lead">This sheet holds {n(i["lines"])} real invoice lines of a telecom fund, in the order they arrived. {usd(i["paid"])} was paid on them. Try both ways.</p>
 <div class="row"><button type="button" class="main" {DO}="check">Check every line</button><button type="button" {DO}="sample">Take a sample of 25</button></div></div>
 </div>
-<div class="sheet" id="sheet" data-result="{n(by['open']['n'])} of {n(i['lines'])} lines need a question.">
+<div class="sheet" id="sheet" data-result="{n(by["open"]["n"])} of {n(i["lines"])} lines need a question.">
 <span class="holes left" aria-hidden="true"></span><span class="holes right" aria-hidden="true"></span>
-<div class="paper"><canvas role="img" aria-label="All {n(i['lines'])} invoice lines as dots in order of arrival. The result stands in words below the sheet." style="aspect-ratio:3.2"></canvas><div class="years" aria-hidden="true"></div><div class="wait"><p>Loading {n(i['lines'])} lines</p></div><div class="lens" id="lens" hidden><canvas></canvas><p></p></div></div>
+<div class="paper"><canvas role="img" aria-label="All {n(i["lines"])} invoice lines as dots in order of arrival. The result stands in words below the sheet." style="aspect-ratio:3.2"></canvas><div class="years" aria-hidden="true"></div><div class="wait"><p>Loading {n(i["lines"])} lines</p></div><div class="lens" id="lens" hidden><canvas></canvas><p></p></div></div>
 </div>
 <div class="wrap under">
-<div class="says" id="wall-says" aria-live="polite"><p class="main-point">{n(by['open']['n'])} of {n(i['lines'])} lines need a question.</p></div>
+<div class="says" id="wall-says" aria-live="polite"><p class="main-point">{n(by["open"]["n"])} of {n(i["lines"])} lines need a question.</p></div>
 <div><div class="row"><button type="button" {DO}="thousand">Take 1,000 samples</button><button type="button" class="plain" {DO}="clear">Start again</button></div>
 <ul class="key" id="wall-key" hidden style="margin-top:18px"><li class="tag stop">refused or reduced</li><li class="tag known">explained</li><li class="tag blind">cannot be checked</li><li class="tag ask">question to ask</li></ul></div>
 </div></section>
@@ -97,18 +107,18 @@ def main():
 <section><div class="wrap split">
 <div class="head"><h2>Three decisions for the people in charge</h2><p class="quiet">Everything else on this page explains why these three come first.</p></div>
 <ol class="list">
-<li><div><h3>Send three letters to one supplier</h3><p>{n(pair['lines'])} repeated lines in {pair['requests']} requests of one supplier hold {pct(pair['share'])} of the open money.</p></div><b class="num">{usd(pair['money'])}</b></li>
-<li><div><h3>Ask about funding year {left['next']['year']} before 30 June {left['next']['aim'][:4]}</h3><p>The regulator aims to finish its inquiries within five years after the service ended. For {n(left['next']['requests'])} requests that day is near. For {usd(left['passed']['money'])} it has already passed.</p></div><b class="num">{usd(left['next']['money'])}</b></li>
+<li><div><h3>Send three letters to one supplier</h3><p>{n(pair["lines"])} repeated lines in {pair["requests"]} requests of one supplier hold {pct(pair["share"])} of the open money.</p></div><b class="num">{usd(pair["money"])}</b></li>
+<li><div><h3>Ask about funding year {left["next"]["year"]} before 30 June {left["next"]["aim"][:4]}</h3><p>The regulator aims to finish its inquiries within five years after the service ended. For {n(left["next"]["requests"])} requests that day is near. For {usd(left["passed"]["money"])} it has already passed.</p></div><b class="num">{usd(left["next"]["money"])}</b></li>
 <li><div><h3>Run the check every month</h3><p>Half of the open questions have waited longer than {wait:.1f} years. A monthly run would have raised them within 31 days of the payment. <a href="/evidence#monthly">The monthly run is built</a> and waits for a yes.</p></div><b class="num">31 days</b></li>
 </ol></div></section>
 
 <section><div class="wrap split late">
-<div class="head"><h2>From {i['lines'] / 1e6:.1f} million lines to 50 letters</h2><p>A test with too many false alarms is soon ignored. So most of the work went into the lines that are fine.</p><p class="quiet">The full text of the test is {code('sql/invoices/paid_twice.sql', 'one readable SQL file')}.</p></div>
+<div class="head"><h2>From {i["lines"] / 1e6:.1f} million lines to 50 letters</h2><p>A test with too many false alarms is soon ignored. So most of the work went into the lines that are fine.</p><p class="quiet">The full text of the test is {code("sql/invoices/paid_twice.sql", "one readable SQL file")}.</p></div>
 {ledger(r)}
 </div>
 <div class="wrap split" style="margin-top:var(--space)">
 <div><h3>Switch the rules off and see what happens</h3><p style="margin:10px 0 20px">Five rules clear a repeated line without asking anybody. Each one was itself tested first.</p>{switches(r)}</div>
-<div><p class="big" id="rules-lines">{n(by['open']['n'])}</p><p id="rules-money">lines to ask about, worth {usd(by['open']['money'])}</p>
+<div><p class="big" id="rules-lines">{n(by["open"]["n"])}</p><p id="rules-money">lines to ask about, worth {usd(by["open"]["money"])}</p>
 <div style="margin:26px 0"><label for="minutes">Time to look into one line: <span id="minutes-now">20 minutes</span></label><input type="range" id="minutes" min="5" max="60" step="5" value="20"></div>
 <div class="says" id="rules-says" aria-live="polite"></div></div>
 </div></section>
@@ -133,12 +143,12 @@ def main():
 </div></section>
 
 <section><div class="wrap">
-<div class="head wide"><h2>The same method on the purchases of a large company</h2><p class="lead">{n(p['lines'])} purchase lines and {p['steps'] / 1e6:.1f} million recorded steps, straight from a real company system. {n(p['any_question']['lines'])} lines have at least one open question.</p></div>
+<div class="head wide"><h2>The same method on the purchases of a large company</h2><p class="lead">{n(p["lines"])} purchase lines and {p["steps"] / 1e6:.1f} million recorded steps, straight from a real company system. {n(p["any_question"]["lines"])} lines have at least one open question.</p></div>
 <div class="split even"><a href="/report#purchases">{pic("purchases.webp", "Process map: orders, deliveries, invoices and payments, with two paths in pink that need a question")}</a>
 <ol class="list">
-<li><div><h3>One account orders and receives</h3><p>The account {p['one_account']['account']} did both on {n(p['one_account']['lines'])} lines. It also works at night and at weekends, so people or programs may share it.</p></div><b class="num">{eur(p['one_account']['value'])}</b></li>
-<li><div><h3>One person records and releases</h3><p>{n(p['one_person']['lines'])} invoices were recorded and released by the same person, half of them within {p['one_person']['minutes']:.0f} minutes.</p></div><b class="num">{eur(p['one_person']['value'])}</b></li>
-<li><div><h3>The order comes after the invoice</h3><p>On {n(buy['order_after_invoice']['found'])} lines nobody had approved the purchase when the bill was written.</p></div><b class="num">{eur(buy['order_after_invoice']['value'])}</b></li>
+<li><div><h3>One account orders and receives</h3><p>The account {p["one_account"]["account"]} did both on {n(p["one_account"]["lines"])} lines. It also works at night and at weekends, so people or programs may share it.</p></div><b class="num">{eur(p["one_account"]["value"])}</b></li>
+<li><div><h3>One person records and releases</h3><p>{n(p["one_person"]["lines"])} invoices were recorded and released by the same person, half of them within {p["one_person"]["minutes"]:.0f} minutes.</p></div><b class="num">{eur(p["one_person"]["value"])}</b></li>
+<li><div><h3>The order comes after the invoice</h3><p>On {n(buy["order_after_invoice"]["found"])} lines nobody had approved the purchase when the bill was written.</p></div><b class="num">{eur(buy["order_after_invoice"]["value"])}</b></li>
 </ol></div>
 <p class="note" style="margin-top:20px">The publisher of this file hid all names and multiplied all amounts by one secret number. The proportions are real, the euros are not.</p>
 </div></section>
@@ -163,7 +173,14 @@ def main():
 <li><div><h3><a href="/downloads">Everything else</a></h3><p>The Power BI project, the SQL files, the coded evidence and the letters.</p></div></li>
 </ul></div></section>
 """
-    page("index", "Every Line Checked: audit analytics on 3.3 million real invoice lines", f"{n(i['lines'])} real invoice lines, every one checked. {n(by['open']['n'])} need a question. With a live dashboard, tests that you can run yourself, and three AI pilots with limits.", body, "/", ["home"])
+    page(
+        "index",
+        "Every Line Checked: audit analytics on 3.3 million real invoice lines",
+        f"{n(i['lines'])} real invoice lines, every one checked. {n(by['open']['n'])} need a question. With a live dashboard, tests that you can run yourself, and three AI pilots with limits.",
+        body,
+        "/",
+        ["home"],
+    )
 
 
 if __name__ == "__main__":

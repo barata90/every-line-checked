@@ -1,6 +1,6 @@
 """Compares the answers of a language model with the official answers of the audit committee's own tables.
 
-    python -m ai.score_read folder-with-answers [--use test]
+python -m ai.score_read folder-with-answers [--use test]
 """
 
 import argparse
@@ -26,7 +26,24 @@ def judge(answers, truth):
         n = usable and x["findings"] == int(t["findings"])
         near = lambda k, v: usable and abs(x[k] - float(v)) < 1  # noqa: B023, E731
         effect, recovery = near("monetary_effect", t["effect"]), near("recovery", t["recovery"])
-        rows.append({"report": a["report"], "book": a["book"], "model": a["model"], "programme": t["programme"], "findings": n, "effect": effect, "recovery": recovery, "amounts": effect and recovery, "right": n and effect and recovery, "passed": not a["failed"], "failed": a["failed"], "answer": x, "official": {"findings": int(t["findings"]), "effect": float(t["effect"]), "recovery": float(t["recovery"])}, "seconds": a["seconds"]})
+        rows.append(
+            {
+                "report": a["report"],
+                "book": a["book"],
+                "model": a["model"],
+                "programme": t["programme"],
+                "findings": n,
+                "effect": effect,
+                "recovery": recovery,
+                "amounts": effect and recovery,
+                "right": n and effect and recovery,
+                "passed": not a["failed"],
+                "failed": a["failed"],
+                "answer": x,
+                "official": {"findings": int(t["findings"]), "effect": float(t["effect"]), "recovery": float(t["recovery"])},
+                "seconds": a["seconds"],
+            }
+        )
     return rows
 
 
@@ -64,4 +81,21 @@ if __name__ == "__main__":
         for r in rows:
             if not r["right"] or not r["passed"]:
                 x = r["answer"]
-                print(r["report"], r["programme"], "| model", x.get("findings"), x.get("monetary_effect"), x.get("recovery"), "| official", *r["official"].values(), "| checks", r["failed"], "|", x.get("columns"), "|", x.get("totals"), "|", x.get("proof"))
+                print(
+                    r["report"],
+                    r["programme"],
+                    "| model",
+                    x.get("findings"),
+                    x.get("monetary_effect"),
+                    x.get("recovery"),
+                    "| official",
+                    *r["official"].values(),
+                    "| checks",
+                    r["failed"],
+                    "|",
+                    x.get("columns"),
+                    "|",
+                    x.get("totals"),
+                    "|",
+                    x.get("proof"),
+                )

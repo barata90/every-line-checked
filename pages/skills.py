@@ -6,7 +6,7 @@ from audit.paths import DATA
 
 from .shell import code, load, n, page, usd
 
-A = lambda href, text: f'<a href="{href}">{text}</a>'  # noqa: E731
+A = lambda href, text: f'<a href="{href}">{text}</a>'
 
 
 def groups(r, ai):
@@ -88,7 +88,13 @@ def main():
 <li><div><h3>How it was made</h3><p>I worked with an AI coding assistant. The questions, the limits, the decisions and the responsibility for each number are mine.</p></div></li>
 </ul></div></section>
 """
-    page("skills", "Skills: what audit analytics and AI work asks for, and the proof", f"Planning, full-population tests, dashboards, continuous auditing, AI pilots with limits, training, SQL, Python and Power BI. {count} skills, each with a link to the work.", body, "/skills")
+    page(
+        "skills",
+        "Skills: what audit analytics and AI work asks for, and the proof",
+        f"Planning, full-population tests, dashboards, continuous auditing, AI pilots with limits, training, SQL, Python and Power BI. {count} skills, each with a link to the work.",
+        body,
+        "/skills",
+    )
     print(count, "skills")
 
 

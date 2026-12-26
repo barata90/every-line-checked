@@ -9,7 +9,11 @@ from .shell import esc, page
 
 def main():
     tests = json.loads((SITE / "data" / "tests.json").read_text())
-    groups = [("Invoices of the telecom fund", [t for t in tests if t["area"] == "Invoices" and t["approved"]]), ("Purchases of a large company", [t for t in tests if t["area"] == "Purchases"]), ("Tried and not approved", [t for t in tests if not t["approved"]])]
+    groups = [
+        ("Invoices of the telecom fund", [t for t in tests if t["area"] == "Invoices" and t["approved"]]),
+        ("Purchases of a large company", [t for t in tests if t["area"] == "Purchases"]),
+        ("Tried and not approved", [t for t in tests if not t["approved"]]),
+    ]
     menu = "".join(f'<optgroup label="{esc(g)}">' + "".join(f'<option value="{t["id"]}">{esc(t["question"])}</option>' for t in ts) + "</optgroup>" for g, ts in groups)
     side = "".join(f"<h4>{esc(g)}</h4><ul>" + "".join(f'<li><button type="button" data-test="{t["id"]}">{esc(t["question"])}</button></li>' for t in ts) + "</ul>" for g, ts in groups)
     body = f"""

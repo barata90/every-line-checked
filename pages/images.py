@@ -1,6 +1,6 @@
 """Pictures of the finished pages, taken by a browser, and of the first page of each document. Start a server for site/public first.
 
-    python -m pages.images http://127.0.0.1:8123
+python -m pages.images http://127.0.0.1:8123
 """
 
 import io

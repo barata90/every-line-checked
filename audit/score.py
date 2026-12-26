@@ -15,15 +15,21 @@ def tests(con):
     for name in MONTHLY + TRIED:
         h = head(SQL / "invoices" / f"{name}.sql")
         by_line = name != "above_agreement"
-        n, stopped, explained, unknown, still_open, stake, stake_open = one(con, f"""
+        n, stopped, explained, unknown, still_open, stake, stake_open = one(
+            con,
+            f"""
             select count(*), count(*) filter (status = 'stopped'), count(*) filter (status in ('explained', 'returned')), count(*) filter (status = 'cannot be checked'), count(*) filter (status = 'open'),
-                   coalesce(sum(at_stake), 0)::double, coalesce(sum(at_stake) filter (status = 'open'), 0)::double from t_{name}""")
+                   coalesce(sum(at_stake), 0)::double, coalesce(sum(at_stake) filter (status = 'open'), 0)::double from t_{name}""",
+        )
         r = {"id": name, "name": h["name"], "found": n, "stopped": stopped, "explained": explained, "unknown": unknown, "open": still_open, "paid": stake, "open_amount": stake_open, "monthly": name in MONTHLY}
         r["open_requests"] = one(con, f"select count(distinct request) from t_{name} where status = 'open'")[0]
         if by_line:
             codes = ", ".join(f"'{c}'" for c in h["codes"])
-            official, both = one(con, f"""
-                select count(*), count(*) filter (line in (select line from t_{name})) from lines where len(list_intersect(reasons, [{codes}])) > 0 and asked > 0""")
+            official, both = one(
+                con,
+                f"""
+                select count(*), count(*) filter (line in (select line from t_{name})) from lines where len(list_intersect(reasons, [{codes}])) > 0 and asked > 0""",
+            )
             r |= {"official": official, "official_found": both, "recall": both / official if official else None, "refused_or_cut": one(con, f"select count(*) from t_{name} where paid < asked")[0]}
             r["agreement"] = r["refused_or_cut"] / n if n else None
         out.append(r)
@@ -57,15 +63,22 @@ def control_trend(con):
         select year(received) y, count(*) n, count(*) filter (status = 'stopped') stopped, count(*) filter (status = 'open') open, coalesce(sum(at_stake) filter (status = 'open'), 0)::double open_amount, sum(paid)::double paid,
                count(*) filter (explained_by is null and agreed is not null) unexplained, count(*) filter (explained_by is null and agreed is not null and status = 'stopped') unexplained_stopped
         from t_paid_twice where year(received) >= 2017 group by 1 order by 1""").df()
-    sums = con.sql("select year(received) y, count(*) n, count(*) filter (status = 'stopped') stopped, coalesce(sum(at_stake), 0)::double paid from t_cost_times_discount where year(received) >= 2017 group by 1 order by 1").df()
+    sums = con.sql(
+        "select year(received) y, count(*) n, count(*) filter (status = 'stopped') stopped, coalesce(sum(at_stake), 0)::double paid from t_cost_times_discount where year(received) >= 2017 group by 1 order by 1"
+    ).df()
     return {"paid_twice": repeats.to_dict("records"), "cost_times_discount": sums.to_dict("records")}
 
 
 def reconcile(con):
     """Two systems hold the same money: the invoice lines and the funding requests."""
-    rows = con.sql("""
+    rows = (
+        con.sql("""
         select case when abs(t.paid - a.paid) < 0.01 then 'equal' else 'different' end as state, count(*) n, sum(t.paid)::double invoices, sum(a.paid)::double requests, sum(abs(t.paid - a.paid))::double apart
-        from request_totals t join agreements a using (request) group by 1""").df().set_index("state").to_dict("index")
+        from request_totals t join agreements a using (request) group by 1""")
+        .df()
+        .set_index("state")
+        .to_dict("index")
+    )
     higher = one(con, "select count(*) from request_totals t join agreements a using (request) where t.paid - a.paid >= 0.01")[0]
     outside = one(con, "select count(*), sum(paid)::double from request_totals t anti join agreements a using (request)")
     return {"equal": rows["equal"], "different": rows["different"], "invoices_higher": higher, "without_agreement": {"n": outside[0], "paid": outside[1]}}
@@ -88,7 +101,16 @@ def exposure(con):
     """What could the open questions be worth? The same lines, counted under three written assumptions."""
     seen = one(con, "select sum(paid) filter (status = 'returned')::double, sum(paid) filter (status in ('returned', 'open'))::double from t_paid_twice")
     total = dict(zip([k for k, _, _ in LEVELS], one(con, f"select {', '.join(f'sum({k})::double' for k, _, _ in LEVELS)} from open_requests"), strict=True))
-    top = dict(zip([k for k, _, _ in LEVELS], one(con, f"select {', '.join(f'sum({k})::double' for k, _, _ in LEVELS)} from open_requests where (supplier, customer) in (select supplier, customer from open_requests group by 1, 2 order by sum(repeated) desc limit 1)"), strict=True))
+    top = dict(
+        zip(
+            [k for k, _, _ in LEVELS],
+            one(
+                con,
+                f"select {', '.join(f'sum({k})::double' for k, _, _ in LEVELS)} from open_requests where (supplier, customer) in (select supplier, customer from open_requests group by 1, 2 order by sum(repeated) desc limit 1)",
+            ),
+            strict=True,
+        )
+    )
     kinds = {p: r for p, *r in con.execute("select pattern, count(*), sum(lines)::int, sum(repeated)::double, sum(above_month)::double, sum(above_year)::double from open_requests group by 1").fetchall()}
     return {
         "came_back": seen[0], "unexplained_with_returned": seen[1], "share_that_came_back": seen[0] / seen[1],

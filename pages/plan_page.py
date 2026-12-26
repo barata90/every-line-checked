@@ -61,7 +61,14 @@ def main():
 <ol class="list six">{"".join(f"<li><div><h3>{i}. {a}</h3><p>{b}</p></div></li>" for i, (a, b) in enumerate(steps, 1))}</ol>
 </div></section>
 """
-    page("plan", "Audit analytics plan: which test should come first?", "Eighteen test ideas for a telecom group with data, rule and false alarms. Weigh risk, ready data and value, and see what one person can do in the time you have.", body, "/plan", ["plan"])
+    page(
+        "plan",
+        "Audit analytics plan: which test should come first?",
+        "Eighteen test ideas for a telecom group with data, rule and false alarms. Weigh risk, ready data and value, and see what one person can do in the time you have.",
+        body,
+        "/plan",
+        ["plan"],
+    )
 
 
 if __name__ == "__main__":

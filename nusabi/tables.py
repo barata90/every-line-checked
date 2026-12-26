@@ -97,19 +97,36 @@ class Tables:
     def requests(self):
         rows = []
         for r in self.review["list"]:
-            rows.append((r["rank"], r["request"], r["supplier"], r["state"] or "--", str(r["year"]), r["service"] or "Not given", "The supplier" if r["sender"] == "S" else "The customer", r["open_lines"], round(r["open_money"], 2), pd.Timestamp(r["last_received"]).date(), "Letter ready, not sent"))
+            rows.append(
+                (
+                    r["rank"],
+                    r["request"],
+                    r["supplier"],
+                    r["state"] or "--",
+                    str(r["year"]),
+                    r["service"] or "Not given",
+                    "The supplier" if r["sender"] == "S" else "The customer",
+                    r["open_lines"],
+                    round(r["open_money"], 2),
+                    pd.Timestamp(r["last_received"]).date(),
+                    "Letter ready, not sent",
+                )
+            )
         return pd.DataFrame(rows, columns=["Rank", "Request", "Supplier code", "State", "Funding year", "Service", "Who sent the invoice", "Repeated lines", "Question amount", "Last invoice", "Step reached"])
 
     def exposure(self):
         """The same open lines, counted under three assumptions. The three amounts must never be added up."""
-        parts = [f"select year::varchar as y, coalesce(state, '--') as state, pattern, {i} as k, '{a}' as assumption, count(*)::bigint as n, round(sum({c}), 2)::double as v from open_requests group by all" for i, (c, a, _) in enumerate(LEVELS, 1)]
+        parts = [
+            f"select year::varchar as y, coalesce(state, '--') as state, pattern, {i} as k, '{a}' as assumption, count(*)::bigint as n, round(sum({c}), 2)::double as v from open_requests group by all"
+            for i, (c, a, _) in enumerate(LEVELS, 1)
+        ]
         d = self.q(" union all ".join(parts) + " order by all")
         d.insert(3, "Kind order", d["pattern"].map({p: i for i, p in enumerate(PATTERNS, 1)}))
         return d.rename(columns={"y": "Funding year", "state": "State", "pattern": "Kind of question", "k": "Assumption order", "assumption": "Assumption", "n": "Request count", "v": "Loss amount"})
 
     def months(self):
         rows = [(r["request"], pd.Timestamp(m["month"]).date(), round(m["paid"] - m["again"], 2), round(m["again"], 2), round(r["per_month"] or 0, 2)) for r in self.review["list"] for m in r["months"]]
-        return pd.DataFrame(rows, columns=["Request", "Month", "Paid once", "Paid again", "Agreed amount"])
+        return pd.DataFrame(rows, columns=["Request", "Month", "Once amount", "Again amount", "Agreed amount"])
 
     def days(self):
         return self.q("""
@@ -131,12 +148,27 @@ class Tables:
         a["year"] = a["year"].astype(str)
         a["Answer order"] = a["answer"].map({"Agrees": 1, "Partly": 2, "Disagrees": 3, "Not asked": 4})
         a["answer"] = a["answer"].map({"Agrees": "Agrees", "Partly": "Agrees in part", "Disagrees": "Disagrees", "Not asked": "No answer needed"})
-        names = {"report": "Report", "programme": "Programme", "year": "Audit year", "findings": "Finding count", "reviewed": "Reviewed amount", "effect": "Effect amount", "recovery": "Recovery amount", "answer": "Answer"}
+        names = {
+            "report": "Report",
+            "programme": "Programme",
+            "year": "Audit year",
+            "findings": "Finding count",
+            "reviewed": "Reviewed amount",
+            "effect": "Effect amount",
+            "recovery": "Recovery amount",
+            "answer": "Answer",
+        }
         return a.rename(columns=names)[[*names.values(), "Answer order", "Result", "Result order"]]
 
     def purchases(self):
-        parts = [f"select '{head(SQL / 'purchases' / f'{t}.sql')['name'].replace(chr(39), chr(39) * 2)}' as Test, status, because as Reason, count(*)::bigint as 'Purchase count', sum(value)::double as 'Purchase value' from p_{t} group by all" for t in TESTS]
+        parts = [
+            f"select '{head(SQL / 'purchases' / f'{t}.sql')['name'].replace(chr(39), chr(39) * 2)}' as Test, status, because as Reason, count(*)::bigint as 'Purchase count', sum(value)::double as 'Purchase value' from p_{t} group by all"
+            for t in TESTS
+        ]
         d = self.q(" union all ".join(parts) + " order by all")
+        # A test without an open line shows 0, not an empty cell.
+        quiet = [t for t in d["Test"].unique() if not ((d["Test"] == t) & (d["status"] == "open")).any()]
+        d = pd.concat([d, pd.DataFrame([(t, "open", "No open line", 0, 0.0) for t in quiet], columns=d.columns)], ignore_index=True)
         d.insert(2, "Status order", d["status"].map(lambda s: STATUS[s][0]))
         d["status"] = d["status"].map(lambda s: STATUS[s][1])
         return d.rename(columns={"status": "Status"})
@@ -144,7 +176,9 @@ class Tables:
     def areas(self):
         """Purchase lines with at least one open question, by kind of purchase. A line that fails three tests counts once here."""
         any_test = " union ".join(f"select id from p_{t} where status = 'open'" for t in TESTS)
-        return self.q(f"select coalesce(nullif(area, ''), 'Not given') as 'Kind of purchase', count(*)::bigint as 'Area count', sum(value)::double as 'Area value' from purchases where id in ({any_test}) group by 1 order by 3 desc")
+        return self.q(
+            f"select coalesce(nullif(area, ''), 'Not given') as 'Kind of purchase', count(*)::bigint as 'Area count', sum(value)::double as 'Area value' from purchases where id in ({any_test}) group by 1 order by 3 desc"
+        )
 
     def paths(self):
         d = self.q("""
@@ -167,7 +201,9 @@ class Tables:
         """Pilot 1: what a team finds when it checks 5% of the lines of each month, for five ways to choose them."""
         r = json.loads((DATA / "ai" / "rank.json").read_text())["ways"]
         ways = {"largest": "Largest amounts first", "rule": "Repeated lines first", "model": "The model", "model_times_amount": "Model and amount together", "chance": "By chance"}
-        return pd.DataFrame([(name, i, r[k]["money_found"], r[k]["lines_found"], r[k]["hits"]) for i, (k, name) in enumerate(ways.items(), 1)], columns=["Way to choose", "Way order", "Money share", "Lines share", "Hit share"])
+        return pd.DataFrame(
+            [(name, i, r[k]["money_found"], r[k]["lines_found"], r[k]["hits"]) for i, (k, name) in enumerate(ways.items(), 1)], columns=["Way to choose", "Way order", "Money share", "Lines share", "Hit share"]
+        )
 
     def actions(self):
         order = {"First": 1, "Next": 2, "Watch": 3}

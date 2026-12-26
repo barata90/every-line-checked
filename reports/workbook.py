@@ -1,6 +1,6 @@
 """Working papers in Excel. The evidence is in the file, and the summary adds it up again with formulas.
 
-    python -m reports.workbook
+python -m reports.workbook
 """
 
 import datetime as dt
@@ -24,6 +24,8 @@ from openpyxl.worksheet.datavalidation import DataValidation
 from audit.invoices import connect
 from audit.paths import DATA, SITE
 from audit.score import LEVELS
+
+from . import steady
 
 OUT = SITE / "files" / "working-papers.xlsx"
 INK, BAR, SOFT, INPUT = "0D3324", "E6F3EA", "4D665A", "FFF9D6"
@@ -82,7 +84,13 @@ def build():
     wb.remove(wb.active)
 
     # ------------------------------------------------ read me
-    s = sheet(wb, "Read me", "Working papers: Every Line Checked", f"Audit tests on every invoice line of a public telecom fund. State of the data: {r['as_of']}. Nobody outside this project has been asked anything, so nothing in this file is a finding.", (26, 100))
+    s = sheet(
+        wb,
+        "Read me",
+        "Working papers: Every Line Checked",
+        f"Audit tests on every invoice line of a public telecom fund. State of the data: {r['as_of']}. Nobody outside this project has been asked anything, so nothing in this file is a finding.",
+        (26, 100),
+    )
     table(s, 4, ("Sheet", "What it is for"), [
         ("Summary", "The main numbers. Every one is a formula that adds up the other sheets."),
         ("Control totals", "Lines and money at the publisher and here. If they differ, no test counts."),
@@ -94,7 +102,15 @@ def build():
         ("Actions", "Twelve proposals with owner, first step and a column for the status."),
         ("Sample size", "How large would a sample have to be to find one of the open lines? Change the yellow cells."),
     ], wrap=(2,))  # fmt: skip
-    for n, (a, b) in enumerate([("Yellow cells", "Only these are meant to be changed. One example is filled in on the first line of the short list."), ("Codes", "Names of suppliers, customers and requests are replaced by codes, because a question is not a judgement."), ("Sources", "USAC Open Data, tables jpiu-tj8h and qdmp-ygft (public domain). Purchases: BPI Challenge 2019, B. van Dongen, 4TU.ResearchData, CC BY 4.0."), ("Made by", "Amrin Barata. The programs behind every sheet: github.com/barata90/every-line-checked")], 15):
+    for n, (a, b) in enumerate(
+        [
+            ("Yellow cells", "Only these are meant to be changed. One example is filled in on the first line of the short list."),
+            ("Codes", "Names of suppliers, customers and requests are replaced by codes, because a question is not a judgement."),
+            ("Sources", "USAC Open Data, tables jpiu-tj8h and qdmp-ygft (public domain). Purchases: BPI Challenge 2019, B. van Dongen, 4TU.ResearchData, CC BY 4.0."),
+            ("Made by", "Amrin Barata. The programs behind every sheet: github.com/barata90/every-line-checked"),
+        ],
+        15,
+    ):
         s.cell(n, 1, a).font, s.cell(n, 2, b).font = font(bold=True), font()
         s.cell(n, 1).alignment, s.cell(n, 2).alignment = Alignment(vertical="top", indent=1), Alignment(wrap_text=True, vertical="top", indent=1)
         s.row_dimensions[n].height = 30
@@ -104,7 +120,19 @@ def build():
 
     # ------------------------------------------------ control totals
     s = sheet(wb, "Control totals", "Is the file complete?", f"The publisher was asked for its own count and sum on {control['checked'][:10]}. The difference must be zero.", (24, 20, 20, 16, 24, 24, 16, 14))
-    rows = [(n.capitalize(), control[n]["publisher"]["rows"], control[n]["here"]["rows"], f"=C{i}-B{i}", float(control[n]["publisher"]["sum"]), float(control[n]["here"]["sum"]), f"=ROUND(F{i}-E{i},2)", f'=IF(AND(D{i}=0,G{i}=0),"complete","STOP")') for i, n in enumerate(("invoices", "agreements"), 5)]
+    rows = [
+        (
+            n.capitalize(),
+            control[n]["publisher"]["rows"],
+            control[n]["here"]["rows"],
+            f"=C{i}-B{i}",
+            float(control[n]["publisher"]["sum"]),
+            float(control[n]["here"]["sum"]),
+            f"=ROUND(F{i}-E{i},2)",
+            f'=IF(AND(D{i}=0,G{i}=0),"complete","STOP")',
+        )
+        for i, n in enumerate(("invoices", "agreements"), 5)
+    ]
     table(s, 4, ("File", "Lines at the publisher", "Lines here", "Difference", "Money at the publisher", "Money here", "Difference", "Decision"), rows, {2: INT, 3: INT, 4: INT, 5: USD, 6: USD, 7: USD})
     s["A9"], s["A10"] = "Purchases", "The publisher gives a fingerprint of the file (MD5) instead of a count. It is equal: " + control["purchases"]["here"]["md5"]
     s["A9"].font, s["A10"].font = font(bold=True), font()
@@ -149,9 +177,62 @@ def build():
     chart.height, chart.width = 7, 22
     s.add_chart(chart, "A21")
 
-    s = sheet(wb, "Short list", "The 50 requests with most of the open money", "Yellow columns are for the reviewer: decision, reason, initials and date. The first line shows an example.", (7, 15, 14, 14, 8, 9, 10, 19, 11, 12, 19, 19, 54, 19, 46, 11, 14))
-    rows = [(x["rank"], x["request"], x["supplier"], x["customer"], x["state"] or "", x["year"], x["open_lines"], x["open_money"], f"=H{i}/'Exposure'!$B$5", f"=SUM(I$5:I{i})", x["above_month"], x["above_year"], x["pattern"], "Ask the question" if i == 5 else None, "Example: March 2021 is far above the agreed month" if i == 5 else None, "AB" if i == 5 else None, dt.date(2026, 12, 26) if i == 5 else None) for i, x in enumerate(review["list"], 5)]
-    a, b = table(s, 4, ("Rank", "Request", "Supplier", "Customer", "State", "Year", "Lines", "Paid on repeated lines", "Share", "Share so far", "Above the agreed month", "Above the agreed year", "Kind of question", "Decision", "Reason", "Initials", "Date"), rows, {7: INT, 8: USD, 9: PCT, 10: PCT, 11: USD, 12: USD, 17: "yyyy-mm-dd"}, wrap=(13, 15), inputs=(14, 15, 16, 17))
+    s = sheet(
+        wb,
+        "Short list",
+        "The 50 requests with most of the open money",
+        "Yellow columns are for the reviewer: decision, reason, initials and date. The first line shows an example.",
+        (7, 15, 14, 14, 8, 9, 10, 19, 11, 12, 19, 19, 54, 19, 46, 11, 14),
+    )
+    rows = [
+        (
+            x["rank"],
+            x["request"],
+            x["supplier"],
+            x["customer"],
+            x["state"] or "",
+            x["year"],
+            x["open_lines"],
+            x["open_money"],
+            f"=H{i}/'Exposure'!$B$5",
+            f"=SUM(I$5:I{i})",
+            x["above_month"],
+            x["above_year"],
+            x["pattern"],
+            "Ask the question" if i == 5 else None,
+            "Example: March 2021 is far above the agreed month" if i == 5 else None,
+            "AB" if i == 5 else None,
+            dt.date(2026, 12, 26) if i == 5 else None,
+        )
+        for i, x in enumerate(review["list"], 5)
+    ]
+    a, b = table(
+        s,
+        4,
+        (
+            "Rank",
+            "Request",
+            "Supplier",
+            "Customer",
+            "State",
+            "Year",
+            "Lines",
+            "Paid on repeated lines",
+            "Share",
+            "Share so far",
+            "Above the agreed month",
+            "Above the agreed year",
+            "Kind of question",
+            "Decision",
+            "Reason",
+            "Initials",
+            "Date",
+        ),
+        rows,
+        {7: INT, 8: USD, 9: PCT, 10: PCT, 11: USD, 12: USD, 17: "yyyy-mm-dd"},
+        wrap=(13, 15),
+        inputs=(14, 15, 16, 17),
+    )
     dv = DataValidation(type="list", formula1='"Ask the question,Leave it,More data first"', allow_blank=True)
     s.add_data_validation(dv)
     dv.add(f"N{a}:N{b}")
@@ -162,15 +243,33 @@ def build():
     short = (a, b)
 
     s = sheet(wb, "Open requests", "All requests with a repeated line that no record explains", "One line for each request, the largest amount first.", (15, 14, 14, 8, 9, 15, 9, 20, 20, 20, 20, 20, 54))
-    _, last_req = table(s, 4, ("Request", "Supplier", "Customer", "State", "Year", "Billed", "Lines", "Every repeated line", "Above the agreed month", "Above the agreed year", "Agreed for the year", "Paid for the year", "Kind of question"), req, {7: INT, 8: USD, 9: USD, 10: USD, 11: USD, 12: USD})
+    _, last_req = table(
+        s,
+        4,
+        ("Request", "Supplier", "Customer", "State", "Year", "Billed", "Lines", "Every repeated line", "Above the agreed month", "Above the agreed year", "Agreed for the year", "Paid for the year", "Kind of question"),
+        req,
+        {7: INT, 8: USD, 9: USD, 10: USD, 11: USD, 12: USD},
+    )
     s.freeze_panes, s.auto_filter.ref = "B5", f"A4:M{last_req}"
 
-    s = sheet(wb, "Open lines", "All repeated lines that were paid and that no record explains", "The line number counts the lines of the public file, sorted as in audit/fetch.py. The earlier line is the one it repeats.", (13, 15, 14, 8, 9, 14, 14, 14, 18, 18))
+    s = sheet(
+        wb,
+        "Open lines",
+        "All repeated lines that were paid and that no record explains",
+        "The line number counts the lines of the public file, sorted as in audit/fetch.py. The earlier line is the one it repeats.",
+        (13, 15, 14, 8, 9, 14, 14, 14, 18, 18),
+    )
     _, last_line = table(s, 4, ("Line", "Request", "Supplier", "State", "Year", "Received", "Month billed", "Earlier line", "Asked", "Paid"), lines, {1: INT, 6: "yyyy-mm-dd", 7: "yyyy-mm", 8: INT, 9: USD, 10: USD})
     s.freeze_panes, s.auto_filter.ref = "B5", f"A4:J{last_line}"
 
     # ------------------------------------------------ tests
-    s = sheet(wb, "Tests", "Fifteen tests and what became of every line they found", "The last column checks that the parts add up to the whole. Purchase values are multiplied by a secret number of the publisher.", (11, 34, 50, 12, 14, 13, 15, 12, 20, 10, 12))
+    s = sheet(
+        wb,
+        "Tests",
+        "Fifteen tests and what became of every line they found",
+        "The last column checks that the parts add up to the whole. Purchase values are multiplied by a secret number of the publisher.",
+        (11, 34, 50, 12, 14, 13, 15, 12, 20, 10, 12),
+    )
     tests, buy = {t["id"]: t for t in r["tests"]}, r["purchases"]["tests"]
     from audit.invoices import head
     from audit.paths import SQL
@@ -178,17 +277,60 @@ def build():
     rows = []
     for t in tests.values():
         i = 5 + len(rows)
-        rows.append(("Invoices", t["name"], head(SQL / "invoices" / f"{t['id']}.sql")["question"], t["found"], t["stopped"], t["explained"], t["unknown"], t["open"], t["open_amount"], "in use" if t["monthly"] else "not used", f'=IF(D{i}=SUM(E{i}:H{i}),"adds up","CHECK")'))
+        rows.append(
+            (
+                "Invoices",
+                t["name"],
+                head(SQL / "invoices" / f"{t['id']}.sql")["question"],
+                t["found"],
+                t["stopped"],
+                t["explained"],
+                t["unknown"],
+                t["open"],
+                t["open_amount"],
+                "in use" if t["monthly"] else "not used",
+                f'=IF(D{i}=SUM(E{i}:H{i}),"adds up","CHECK")',
+            )
+        )
     for t in buy:
         i, k = 5 + len(rows), lambda name, t=t: t["by_status"].get(name, {}).get("n", 0)
-        rows.append(("Purchases", t["name"], head(SQL / "purchases" / f"{t['id']}.sql")["question"], t["found"], k("stopped"), k("explained") + k("returned"), k("cannot be checked"), k("open"), t["by_status"].get("open", {}).get("value", 0), "in use", f'=IF(D{i}=SUM(E{i}:H{i}),"adds up","CHECK")'))
-    a, b = table(s, 4, ("Area", "Test", "Question", "Found", "Stopped before", "Explained", "Cannot be checked", "Open", "Open amount (US$, or €)", "Status", "Check"), rows, {4: INT, 5: INT, 6: INT, 7: INT, 8: INT, 9: "#,##0"}, wrap=(2, 3))
+        rows.append(
+            (
+                "Purchases",
+                t["name"],
+                head(SQL / "purchases" / f"{t['id']}.sql")["question"],
+                t["found"],
+                k("stopped"),
+                k("explained") + k("returned"),
+                k("cannot be checked"),
+                k("open"),
+                t["by_status"].get("open", {}).get("value", 0),
+                "in use",
+                f'=IF(D{i}=SUM(E{i}:H{i}),"adds up","CHECK")',
+            )
+        )
+    a, b = table(
+        s,
+        4,
+        ("Area", "Test", "Question", "Found", "Stopped before", "Explained", "Cannot be checked", "Open", "Open amount (US$, or €)", "Status", "Check"),
+        rows,
+        {4: INT, 5: INT, 6: INT, 7: INT, 8: INT, 9: "#,##0"},
+        wrap=(2, 3),
+    )
     s.freeze_panes = "C5"
     checks = (a, b)
 
     # ------------------------------------------------ actions
     s = sheet(wb, "Actions", "Twelve proposals", "No action has been started. Choose a status when that changes.", (6, 12, 11, 46, 28, 20, 62, 52, 16))
-    a, b = table(s, 4, ("No.", "Area", "Priority", "Action", "Owner", "Amount", "Why", "First step", "Status"), [(x["id"], x["area"], x["priority"], x["action"], x["owner"], x["money"], x["why"], x["first_step"], x["status"]) for x in plan["actions"]], {6: "#,##0"}, wrap=(4, 5, 7, 8), inputs=(9,))
+    a, b = table(
+        s,
+        4,
+        ("No.", "Area", "Priority", "Action", "Owner", "Amount", "Why", "First step", "Status"),
+        [(x["id"], x["area"], x["priority"], x["action"], x["owner"], x["money"], x["why"], x["first_step"], x["status"]) for x in plan["actions"]],
+        {6: "#,##0"},
+        wrap=(4, 5, 7, 8),
+        inputs=(9,),
+    )
     dv = DataValidation(type="list", formula1='"Proposed,Agreed,Started,Done,Refused"', allow_blank=False)
     s.add_data_validation(dv)
     dv.add(f"I{a}:I{b}")
@@ -197,11 +339,28 @@ def build():
 
     # ------------------------------------------------ sample size
     s = sheet(wb, "Sample size", "Why not take a sample?", "How likely is it that a sample contains at least one of the open lines? Change the yellow cells.", (52, 20, 60))
-    table(s, 4, ("Assumption", "Value", "Where it comes from"), [("Lines in the file", f"='Control totals'!C5", "Sheet Control totals"), ("Open lines", f"=COUNT('Open lines'!A5:A{last_line})", "Sheet Open lines"), ("Size of the sample", 25, "A common choice for a control that runs many times a day"), ("Wanted chance to see at least one", 0.95, "Your choice")], {2: INT})
+    table(
+        s,
+        4,
+        ("Assumption", "Value", "Where it comes from"),
+        [
+            ("Lines in the file", "='Control totals'!C5", "Sheet Control totals"),
+            ("Open lines", f"=COUNT('Open lines'!A5:A{last_line})", "Sheet Open lines"),
+            ("Size of the sample", 25, "A common choice for a control that runs many times a day"),
+            ("Wanted chance to see at least one", 0.95, "Your choice"),
+        ],
+        {2: INT},
+    )
     s["B8"].number_format = "0%"
     for c in ("B7", "B8"):
         s[c].fill = PatternFill("solid", fgColor=INPUT)
-    for n, (a_, f, fmt, why) in enumerate([("Chance that this sample shows at least one open line", "=1-(1-B6/B5)^B7", "0.0%", "1 − (share of good lines) to the power of the sample size"), ("Lines needed for the wanted chance", "=ROUNDUP(LN(1-B8)/LN(1-B6/B5),0)", INT, "Only one of the open lines would be seen, not all of them")], 10):
+    for n, (a_, f, fmt, why) in enumerate(
+        [
+            ("Chance that this sample shows at least one open line", "=1-(1-B6/B5)^B7", "0.0%", "1 − (share of good lines) to the power of the sample size"),
+            ("Lines needed for the wanted chance", "=ROUNDUP(LN(1-B8)/LN(1-B6/B5),0)", INT, "Only one of the open lines would be seen, not all of them"),
+        ],
+        10,
+    ):
         s.cell(n, 1, a_).font, s.cell(n, 2, f).font, s.cell(n, 3, why).font = font(bold=True), font(bold=True, size=13), font(color=SOFT)
         s.cell(n, 2).number_format = fmt
         s.row_dimensions[n].height = 24
@@ -274,4 +433,5 @@ def fill_values():
 
 if __name__ == "__main__":
     print(build())
-    print(fill_values(), "formulas with a stored result,", OUT.stat().st_size, "bytes")
+    print(fill_values(), "formulas with a stored result")
+    steady(OUT)
