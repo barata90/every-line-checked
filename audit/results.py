@@ -11,6 +11,15 @@ from .paths import DATA, SQL
 from .purchases import TESTS
 
 
+def tidy(v):
+    """Adding up in another order changes the ninth digit behind the point. Six digits are kept, so every run writes the same file."""
+    if isinstance(v, dict):
+        return {k: tidy(x) for k, x in v.items()}
+    if isinstance(v, list | tuple):
+        return [tidy(x) for x in v]
+    return round(float(v), 6) if type(v).__name__ in ("float", "float32", "float64", "Decimal") else v
+
+
 def rows(con, query):
     return [{k: (v.isoformat() if hasattr(v, "isoformat") else v) for k, v in r.items()} for r in con.sql(query).df().astype(object).where(lambda d: d.notna(), None).to_dict("records")]
 
@@ -106,7 +115,7 @@ def main():
         "monthly": MONTHLY, "tried": TRIED,
     }  # fmt: skip
     DATA.mkdir(exist_ok=True)
-    (DATA / "results.json").write_text(json.dumps(out, indent=1, default=float))
+    (DATA / "results.json").write_text(json.dumps(tidy(out), indent=1, default=int))
     return out
 
 

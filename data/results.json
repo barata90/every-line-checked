@@ -15,7 +15,7 @@
    "cut": 307737,
    "refused": 247895,
    "money": 3887149802.1,
-   "share": 0.09443174390808971
+   "share": 0.094432
   },
   "paid_twice": {
    "found": 59118,
@@ -102,15 +102,15 @@
     "money": 95889368.59
    },
    "top50": {
-    "money": 16652827.900000004,
-    "share": 0.8421980644648138
+    "money": 16652827.9,
+    "share": 0.842198
    },
    "biggest_pair": {
     "money": 10990307.18,
     "requests": 3,
     "lines": 665,
     "years": 3,
-    "share": 0.5558224399154289
+    "share": 0.555822
    }
   },
   "too_late_cluster": {
@@ -118,7 +118,7 @@
    "lines": 7028,
    "money": 607667.32,
    "days_late": 62,
-   "share": 0.8935791481246027
+   "share": 0.893579
   },
   "nothing_approved": {
    "requests": 539,
@@ -126,7 +126,7 @@
    "biggest_pair": {
     "requests": 78,
     "money": 14054112.78,
-    "share": 0.45934396813049927
+    "share": 0.459344
    }
   },
   "no_discount": 913035,
@@ -151,9 +151,9 @@
    "open_requests": 1360,
    "official": 22572,
    "official_found": 20203,
-   "recall": 0.8950469608364345,
+   "recall": 0.895047,
    "refused_or_cut": 46558,
-   "agreement": 0.7875435569538888,
+   "agreement": 0.787544,
    "question": "Was the same line paid before?",
    "auditors_call_it": "duplicate payment",
    "risk": "The fund pays two times for one month of service.",
@@ -182,9 +182,9 @@
    "open_requests": 1058,
    "official": 16737,
    "official_found": 14015,
-   "recall": 0.837366314154269,
+   "recall": 0.837366,
    "refused_or_cut": 14425,
-   "agreement": 0.5622028217320134,
+   "agreement": 0.562203,
    "question": "Did the invoice arrive after the last day for invoices?",
    "auditors_call_it": "cut-off",
    "risk": "Late invoices are paid although the rules close the request.",
@@ -214,7 +214,7 @@
    "open_requests": 0,
    "official": 13994,
    "official_found": 6157,
-   "recall": 0.4399742746891525,
+   "recall": 0.439974,
    "refused_or_cut": 6238,
    "agreement": 1.0,
    "question": "Is the bill dated after the invoice that asks for it?",
@@ -267,15 +267,15 @@
    "explained": 0,
    "unknown": 0,
    "open": 2315,
-   "paid": 21817159.63999996,
-   "open_amount": 21817159.63999996,
+   "paid": 21817159.64,
+   "open_amount": 21817159.64,
    "monthly": true,
    "open_requests": 1280,
    "official": 8952,
    "official_found": 4551,
-   "recall": 0.5083780160857909,
+   "recall": 0.508378,
    "refused_or_cut": 5845,
-   "agreement": 0.7252760888447698,
+   "agreement": 0.725276,
    "question": "Is the amount paid higher than cost times discount?",
    "auditors_call_it": "recalculation",
    "risk": "The fund pays more than its share of the bill.",
@@ -306,9 +306,9 @@
    "open_requests": 0,
    "official": 18669,
    "official_found": 17351,
-   "recall": 0.9294016819326155,
+   "recall": 0.929402,
    "refused_or_cut": 32322,
-   "agreement": 0.43048359815137915,
+   "agreement": 0.430484,
    "question": "Is the bill dated outside the year that the request pays for?",
    "auditors_call_it": "period test",
    "risk": "A request pays for services of another year.",
@@ -338,9 +338,9 @@
    "open_requests": 0,
    "official": 7041,
    "official_found": 3659,
-   "recall": 0.5196705013492402,
+   "recall": 0.519671,
    "refused_or_cut": 8152,
-   "agreement": 0.21902203116603977,
+   "agreement": 0.219022,
    "question": "Was somebody other than the approved supplier paid?",
    "auditors_call_it": "vendor match",
    "risk": "Money goes to a company that was not chosen.",
@@ -362,35 +362,35 @@
    "rule": "Several equal lines on one invoice",
    "tried_on": 20203,
    "would_clear": 219,
-   "share": 0.010839974261248329,
+   "share": 0.01084,
    "used": true
   },
   {
    "rule": "Within the agreed cost of that period",
    "tried_on": 12804,
    "would_clear": 978,
-   "share": 0.07638238050609185,
+   "share": 0.076382,
    "used": true
   },
   {
    "rule": "Each line covers several months of the agreed year",
    "tried_on": 1993,
    "would_clear": 318,
-   "share": 0.15955845459106874,
+   "share": 0.159558,
    "used": true
   },
   {
    "rule": "Within the agreed one-time cost",
    "tried_on": 324,
    "would_clear": 65,
-   "share": 0.2006172839506173,
+   "share": 0.200617,
    "used": true
   },
   {
    "rule": "No more payments than months",
    "tried_on": 12577,
    "would_clear": 9862,
-   "share": 0.7841297606742467,
+   "share": 0.78413,
    "used": false
   }
  ],
@@ -502,13 +502,13 @@
     "y": 2017,
     "n": 1494,
     "stopped": 1060,
-    "paid": 3300035.1199999987
+    "paid": 3300035.12
    },
    {
     "y": 2018,
     "n": 1082,
     "stopped": 762,
-    "paid": 3083777.0300000003
+    "paid": 3083777.03
    },
    {
     "y": 2019,
@@ -520,25 +520,25 @@
     "y": 2020,
     "n": 895,
     "stopped": 504,
-    "paid": 3798334.6100000017
+    "paid": 3798334.61
    },
    {
     "y": 2021,
     "n": 1118,
     "stopped": 776,
-    "paid": 4712121.309999999
+    "paid": 4712121.31
    },
    {
     "y": 2022,
     "n": 1002,
     "stopped": 669,
-    "paid": 3235101.7899999972
+    "paid": 3235101.79
    },
    {
     "y": 2023,
     "n": 864,
     "stopped": 665,
-    "paid": 1934299.0700000005
+    "paid": 1934299.07
    },
    {
     "y": 2024,
@@ -582,7 +582,7 @@
  "exposure": {
   "came_back": 3595283.7,
   "unexplained_with_returned": 23368337.81,
-  "share_that_came_back": 0.15385277845741654,
+  "share_that_came_back": 0.153853,
   "levels": [
    {
     "id": "repeated",
@@ -595,8 +595,8 @@
     "id": "above_month",
     "assumption": "Only the part above the agreed cost of that month",
     "note": "If a bill is not for a month, the whole line counts.",
-    "money": 13518743.530000016,
-    "biggest_pair": 5263502.279999999
+    "money": 13518743.53,
+    "biggest_pair": 5263502.28
    },
    {
     "id": "above_year",
@@ -622,7 +622,7 @@
     "requests": 608,
     "lines": 1064,
     "repeated": 5715896.72,
-    "above_month": 5216886.969999997,
+    "above_month": 5216886.97,
     "above_year": 0.0
    },
    {
@@ -631,7 +631,7 @@
     "requests": 229,
     "lines": 978,
     "repeated": 11423659.87,
-    "above_month": 5778005.930000004,
+    "above_month": 5778005.93,
     "above_year": 0.0
    },
    {
@@ -640,7 +640,7 @@
     "requests": 501,
     "lines": 621,
     "repeated": 1464416.2,
-    "above_month": 1464156.7599999993,
+    "above_month": 1464156.76,
     "above_year": 2670.73
    }
   ]
@@ -854,8 +854,8 @@
    "account": "user_000",
    "lines": 1323,
    "value": 44461402.0,
-   "share": 0.6560819460943121,
-   "night": 0.07630306286942504
+   "share": 0.656082,
+   "night": 0.076303
   },
   "one_person": {
    "account": "user_015",

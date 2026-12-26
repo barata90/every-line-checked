@@ -7,7 +7,7 @@ import json
 
 from .invoices import one
 from .paths import DATA
-from .results import rows
+from .results import rows, tidy
 from .score import PATTERNS
 
 SUPPLIER = "(select code from codes where kind = 'S' and official = {0}) as supplier"
@@ -99,7 +99,7 @@ def main():
 
     con = connect(read_only=True)
     out = {"list": short_list(con), "exercise": exercise(con)}
-    (DATA / "review.json").write_text(json.dumps(out, indent=1, default=float))
+    (DATA / "review.json").write_text(json.dumps(tidy(out), indent=1, default=int))
     return out
 
 
