@@ -4,7 +4,7 @@ import json
 
 from audit.paths import DATA
 
-from .shell import code, eur, load, n, page, pct, usd
+from .shell import code, eur, load, n, page, pct, pic, usd
 
 DO = "data-do"
 
@@ -52,8 +52,8 @@ def levels(r):
 def pilots():
     v = json.loads((DATA / "ai" / "verdicts.json").read_text())
     words = {
-        "rank": ("A model that ranks the lines by risk, so that a small team checks the right ones first.", "It finds four times as many refused lines as “largest first”, but in its weakest month it found 29.2% of the money and the limit was 30%."),
-        "read": ("A small language model on the own computer reads audit reports and copies the number of findings and the amounts.", ""),
+        "rank": ("A model that ranks the lines by risk, so that a small team checks the right ones first.", "It finds almost four times as many refused lines as “largest first”, but in its weakest month it found 29.2% of the money and the limit was 30%."),
+        "read": ("A small language model reads audit reports and copies the number of findings and the amounts. It runs without any outside service.", ""),
         "draft": ("The same model writes the first draft of a letter with a question.", ""),
     }
     out = []
@@ -134,7 +134,7 @@ def main():
 
 <section><div class="wrap">
 <div class="head wide"><h2>The same method on the purchases of a large company</h2><p class="lead">{n(p['lines'])} purchase lines and {p['steps'] / 1e6:.1f} million recorded steps, straight from a real company system. {n(p['any_question']['lines'])} lines have at least one open question.</p></div>
-<div class="split even"><a href="/report#purchases"><img class="shot" src="/img/purchases.webp" width="1400" height="560" alt="Process map: orders, deliveries, invoices and payments, with two paths in pink that need a question"></a>
+<div class="split even"><a href="/report#purchases">{pic("purchases.webp", "Process map: orders, deliveries, invoices and payments, with two paths in pink that need a question")}</a>
 <ol class="list">
 <li><div><h3>One account orders and receives</h3><p>The account {p['one_account']['account']} did both on {n(p['one_account']['lines'])} lines. It also works at night and at weekends, so people or programs may share it.</p></div><b class="num">{eur(p['one_account']['value'])}</b></li>
 <li><div><h3>One person records and releases</h3><p>{n(p['one_person']['lines'])} invoices were recorded and released by the same person, half of them within {p['one_person']['minutes']:.0f} minutes.</p></div><b class="num">{eur(p['one_person']['value'])}</b></li>
@@ -151,7 +151,7 @@ def main():
 
 <section><div class="wrap split">
 <div class="head"><h2>The dashboard runs on a tool that I built myself</h2><p>NusaBI is my own version of Power BI. It has tables and relationships, formulas close to DAX, charts that filter each other, and an editor. It runs in the browser and sends no data anywhere.</p><p>For this project I built three new visuals: dots that never hide a small group, a map of a process, and a text that rewrites itself with every click.</p><div class="row" style="margin-top:8px"><a class="button main" href="/report">Open the dashboard</a><a class="button" href="/nusabi">About NusaBI</a></div></div>
-<a href="/report"><img class="shot" src="/img/dashboard.webp" width="1400" height="1000" loading="lazy" alt="The dashboard in NusaBI: key figures, one dot for every 2,000 lines, and a map of the states"></a>
+<a href="/report">{pic("dashboard.webp", "The dashboard in NusaBI: key figures, one dot for every 2,000 lines, and a map of the states")}</a>
 </div></section>
 
 <section><div class="wrap split">

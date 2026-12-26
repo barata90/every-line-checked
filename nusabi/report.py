@@ -72,7 +72,7 @@ class Report:
         t = Tables()
         self.day, self.results, self.review, self.plan = t.day, t.results, t.review, t.plan
         self.names = {
-            "years": "Years", "states": "States", "tests": "Tests", "lines": "Lines", "found": "Found", "requests": "Requests", "months": "Months", "days": "Days", "coverage": "Coverage",
+            "years": "Years", "states": "States", "tests": "Tests", "lines": "Lines", "found": "Found", "requests": "Requests", "exposure": "Exposure", "months": "Months", "days": "Days", "coverage": "Coverage",
             "audits": "Audits", "purchases": "Purchases", "areas": "Areas", "paths": "Paths", "actions": "Actions", "ranking": "Ranking", "pilots": "Pilots",
         }  # fmt: skip
         self.frames = {k: getattr(t, k)() for k in self.names if k != "pilots"}
@@ -86,6 +86,7 @@ class Report:
             "tests": {"Test": "Test order"},
             "lines": {"Outcome": "Outcome order"},
             "found": {"Status": "Status order"},
+            "exposure": {"Kind of question": "Kind order", "Assumption": "Assumption order"},
             "audits": {"Answer": "Answer order", "Result": "Result order"},
             "purchases": {"Status": "Status order"},
             "paths": {"From": "From order", "To": "To order", "Path": "Path order"},
@@ -96,6 +97,7 @@ class Report:
             ("lines", "Funding year", "years", "Funding year"), ("lines", "State", "states", "State"),
             ("found", "Funding year", "years", "Funding year"), ("found", "State", "states", "State"), ("found", "Test", "tests", "Test"),
             ("requests", "Funding year", "years", "Funding year"), ("requests", "State", "states", "State"), ("months", "Request", "requests", "Request"),
+            ("exposure", "Funding year", "years", "Funding year"), ("exposure", "State", "states", "State"),
             ("coverage", "Funding year", "years", "Funding year"), ("coverage", "Test", "tests", "Test"), ("purchases", "Test", "tests", "Test"),
         ]  # fmt: skip
         self.measures = self.formulas()
@@ -123,6 +125,15 @@ class Report:
             ),
             ("r_money", "Money in question", "requests", "SUM(Requests[Question amount])", USD, ""),
             ("r_lines", "Repeated lines paid", "requests", "SUM(Requests[Repeated lines])", INT, ""),
+            (
+                "x_loss",
+                "Possible loss",
+                "exposure",
+                "IF(HASONEVALUE(Exposure[Assumption]), SUM(Exposure[Loss amount]), CALCULATE(SUM(Exposure[Loss amount]), Exposure[Assumption order] = 2))",
+                USD | {"compact": True},
+                "Three assumptions about the same lines. They never add up. Without a choice the middle one is shown.",
+            ),
+            ("x_requests", "Requests to ask about", "exposure", "CALCULATE(SUM(Exposure[Request count]), Exposure[Assumption order] = 1)", INT, "Each request counts once."),
             ("m_once", "Paid once", "months", "SUM(Months[Paid once])", USD, ""),
             ("m_again", "Paid again", "months", "SUM(Months[Paid again])", USD, ""),
             ("m_agreed", "Agreed for a month", "months", "SUM(Months[Agreed amount])", USD, ""),
@@ -185,14 +196,16 @@ class Report:
                 visual("c_heat", "heatmap", (0, 34, 24, 11), "Can the test see the line?", {"colorScale": "green", "dataLabels": True, "subtitle": "Share of the lines that carry every field the test needs. At 0% nobody can check them with this file, and the test says so."}, rows=col("tests", "Test"), columns=col("years", "Year"), values=m("cover"), filters=[only("f4", "tests", "Area", "Invoices"), only("f4b", "years", "Year", *[str(y) for y in range(2015, 2027)])]),
             ]},
             {"id": "exceptions", "name": "Exceptions", "visuals": [
-                text("e_text", (0, 0, 24, 4), "Fifty requests hold 84% of the money in question", "Click a row of the list to see its months. The pink part was paid a second time."),
+                text("e_text", (0, 0, 24, 4), "Fifty requests hold 84% of the money in question", "Click a row of the list to see its months. The pink part repeats a line that had been paid before."),
                 visual("e_state", "slicer", (0, 4, 7, 4), "State", {"slicerMode": "dropdown"}, field=col("states", "State name")),
                 visual("e_left", "slicer", (7, 4, 8, 4), "Time left", {"slicerMode": "dropdown"}, field=col("years", "Time left")),
                 visual("e_n", "card", (15, 4, 4, 4), None, values=m("r_lines")),
                 visual("e_m", "card", (19, 4, 5, 4), None, values=m("r_money")),
                 reading("e_say", (0, 8, 24, 5), "The list, in words", col("requests", "Request"), m("r_money"), "request", "requests"),
-                visual("e_months", "column", (0, 13, 24, 11), "Paid by month", {"stacking": "stacked", "sort": "axisAsc", "slots": [4, 3], "subtitle": "All fifty requests together, until you click one."}, axis=col("months", "Month"), values=[m("m_once"), m("m_again")]),
-                visual("e_table", "table", (0, 24, 24, 24), "The short list", {"totals": False}, columns=[col("requests", "Rank"), col("requests", "Request"), col("requests", "Supplier code"), col("requests", "State"), col("requests", "Funding year"), col("requests", "Who sent the invoice"), col("requests", "Last invoice")], values=[m("r_lines"), m("r_money")]),
+                visual("e_level", "bar", (0, 13, 11, 11), "How much could be lost?", {"sort": "axisAsc", "dataLabels": True, "slots": [3], "subtitle": "The same open lines under three assumptions. Click one to see it in the table."}, axis=col("exposure", "Assumption"), values=m("x_loss")),
+                visual("e_kind", "table", (11, 13, 13, 11), "What kind of question is it?", {"totals": True, "wrap": True}, columns=[col("exposure", "Kind of question")], values=[m("x_requests"), m("x_loss")]),
+                visual("e_months", "column", (0, 24, 24, 11), "Paid by month", {"stacking": "stacked", "sort": "axisAsc", "slots": [4, 3], "subtitle": "All fifty requests together, until you click one."}, axis=col("months", "Month"), values=[m("m_once"), m("m_again")]),
+                visual("e_table", "table", (0, 35, 24, 24), "The short list", {"totals": False}, columns=[col("requests", "Rank"), col("requests", "Request"), col("requests", "Supplier code"), col("requests", "State"), col("requests", "Funding year"), col("requests", "Who sent the invoice"), col("requests", "Last invoice")], values=[m("r_lines"), m("r_money")]),
             ]},
             {"id": "actions", "name": "Action status", "visuals": [
                 text("a_text", (0, 0, 24, 5), "Twelve actions are proposed. None is done, because nobody has been asked yet.", f"The regulator aims to finish its inquiries within five years after the service ended. For {nxt['requests']} requests of funding year {nxt['year']} that day is 30 June {nxt['aim'][:4]}, so they come first."),

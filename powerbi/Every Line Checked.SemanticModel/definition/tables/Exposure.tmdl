@@ -1,0 +1,75 @@
+table Exposure
+	lineageTag: 0a9228c2-492d-56ae-8c38-d30d2fe6da06
+
+	/// Three assumptions about the same lines. They never add up. Without a choice the middle one is shown.
+	measure 'Possible loss' = IF(HASONEVALUE(Exposure[Assumption]), SUM(Exposure[Loss amount]), CALCULATE(SUM(Exposure[Loss amount]), Exposure[Assumption order] = 2))
+		formatString: """$""#,0.0,,""M"""
+		lineageTag: b095a6ce-61d3-59ba-a77f-87c755e1baad
+
+	/// Each request counts once.
+	measure 'Requests to ask about' = CALCULATE(SUM(Exposure[Request count]), Exposure[Assumption order] = 1)
+		formatString: "#,0"
+		lineageTag: c5764189-6f7e-5686-8357-c78c9e54565a
+
+	column 'Funding year'
+		dataType: string
+		lineageTag: cc14f015-01b5-5392-a2ba-0319e4d1ae2c
+		summarizeBy: none
+		sourceColumn: Funding year
+
+	column State
+		dataType: string
+		lineageTag: 08bf4913-e523-5229-8571-b68dddf254c4
+		summarizeBy: none
+		sourceColumn: State
+
+	column 'Kind of question'
+		dataType: string
+		lineageTag: 24a84e34-e95b-52d5-9163-8f979fe2adf9
+		summarizeBy: none
+		sourceColumn: Kind of question
+		sortByColumn: 'Kind order'
+
+	column 'Kind order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4c256994-2be5-5ade-b6ef-1e677c42c7c0
+		summarizeBy: none
+		sourceColumn: Kind order
+
+	column 'Assumption order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 70aae3fb-7384-5f8b-adca-031857221949
+		summarizeBy: none
+		sourceColumn: Assumption order
+
+	column Assumption
+		dataType: string
+		lineageTag: b1d9ff09-4867-5582-a65c-0409e4c748f2
+		summarizeBy: none
+		sourceColumn: Assumption
+		sortByColumn: 'Assumption order'
+
+	column 'Request count'
+		dataType: int64
+		formatString: 0
+		lineageTag: 68651d37-fcba-5ba1-aec2-4f42e26e7616
+		summarizeBy: none
+		sourceColumn: Request count
+
+	column 'Loss amount'
+		dataType: double
+		lineageTag: cd88d69d-4fa7-52e3-ab4a-c1ed666650d5
+		summarizeBy: none
+		sourceColumn: Loss amount
+
+	partition Exposure = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "exposure.parquet"]))
+				in
+				    Source

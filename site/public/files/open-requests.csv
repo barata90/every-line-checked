@@ -1,0 +1,1361 @@
+rank,request,supplier,customer,state,funding year,billed,repeated lines,paid on repeated lines,above the agreed month,above the agreed year,agreed for the year,paid for the year,kind of question
+1,R-G1WBPRAX,S-D2T35F,C-Q8G4DC5,NM,2020,monthly,509,7296363.01,2132075.79,0.00,9656438.38,9656438.38,"The month is above the agreement, the year is not"
+2,R-JXMHMHGH,S-D2T35F,C-Q8G4DC5,NM,2018,monthly,78,2502778.27,2241088.88,0.00,11752144.60,7652779.59,Another month was never paid
+3,R-ADHQYCTQ,S-D2T35F,C-Q8G4DC5,NM,2019,monthly,78,1191165.90,890337.61,0.00,9682965.10,8786301.33,"The month is above the agreement, the year is not"
+4,R-3YAWDWQF,S-H3T222,C-2ARWA0K,MI,2017,other,17,615394.08,615394.08,0.00,1774396.05,1774396.05,The bill is not for a month
+5,R-HE0WEMAZ,S-181QWY,C-BSJPB57,OK,2019,one-time,39,584877.52,584877.52,41650.08,2105132.46,2146782.54,More was paid than agreed for the whole year
+6,R-2WTEPK8P,S-57YX20,C-PE6QYYZ,PA,2019,monthly,11,390215.53,390215.53,0.00,425689.67,425689.67,Another month was never paid
+7,R-RKYN4QRT,S-94PEYH,C-6S67HR7,AK,2025,monthly,1,374582.40,374582.40,0.00,5844748.80,5844748.80,"The month is above the agreement, the year is not"
+8,R-568PJEVR,S-7EH6YQ,C-F0ZSNJ3,AK,2025,monthly,1,323874.00,323874.00,0.00,3886488.00,3886488.00,Another month was never paid
+9,R-HGMYYN5R,S-01TJ4A,C-49XFRSS,AZ,2024,monthly,5,314820.00,291924.00,0.00,1030320.00,778464.00,Another month was never paid
+10,R-7H1BZ24E,S-SRZKCT,C-39G01YG,CT,2021,quarterly,1,299835.00,280422.00,0.00,1653192.00,1367188.09,"The month is above the agreement, the year is not"
+11,R-CBF77463,S-GD1FS2,C-ZKR3D06,CA,2018,monthly,3,207560.62,181961.68,0.00,1077319.44,1077319.44,Another month was never paid
+12,R-VH08T9VQ,S-01TJ4A,C-49XFRSS,AZ,2024,monthly,5,171720.00,145008.00,0.00,732672.00,412128.00,Another month was never paid
+13,R-VNC7S8R8,S-9J00BD,C-6T6CEMX,VA,2019,one-time,14,148387.14,148387.14,78203.84,958447.15,1036650.99,More was paid than agreed for the whole year
+14,R-NDMC8V37,S-H3T222,C-2ARWA0K,MI,2018,annually,3,128472.67,20611.27,20611.22,393864.05,414475.27,More was paid than agreed for the whole year
+15,R-XESDFXP5,S-GD1FS2,C-W90A2G4,CA,2018,monthly,2,123744.96,115009.92,0.00,794880.00,794880.00,"The month is above the agreement, the year is not"
+16,R-RXT003T4,S-TPK42V,C-EZRMKM6,FL,2022,one-time,13,104244.72,104244.72,2670.73,4890541.50,4893212.23,The bill is not for a month
+17,R-A81QS3JZ,S-GD1FS2,C-V3VGVNV,CA,2018,monthly,2,99664.84,99153.26,0.00,601058.52,601058.52,"The month is above the agreement, the year is not"
+18,R-K6V2C6J3,S-33YTA9,C-CYMJ8GY,GA,2017,on delivery,3,93716.80,93716.80,38900.84,492229.44,531130.28,More was paid than agreed for the whole year
+19,R-NWZ9WBEC,S-V6J5JS,C-KRGBBX9,MI,2022,semi-annually,1,91905.09,91905.06,0.00,183810.18,183810.18,"The month is above the agreement, the year is not"
+20,R-KKRC6HJ7,S-GD1FS2,C-MGHXVE8,CA,2018,monthly,2,88789.64,77640.98,0.00,599629.82,577573.18,"The month is above the agreement, the year is not"
+21,R-H3Q6EKMX,S-GD1FS2,C-N56KJ14,GA,2018,monthly,2,88000.00,81000.00,0.00,570000.00,570000.00,"The month is above the agreement, the year is not"
+22,R-6EJ376KT,S-94PEYH,C-JDBZB65,AK,2018,monthly,1,87580.56,87580.54,0.00,1050967.01,1050966.72,Another month was never paid
+23,R-44GDBPSG,S-GD1FS2,C-WC7GW2R,CA,2018,monthly,2,71437.02,59654.64,0.00,499316.40,480057.27,"The month is above the agreement, the year is not"
+24,R-ND32C09N,S-GD1FS2,C-PA19ZGS,CA,2018,monthly,2,68368.37,68368.35,0.00,803621.95,803621.95,"The month is above the agreement, the year is not"
+25,R-Y40BCCTJ,S-GD1FS2,C-RE783EX,CA,2018,monthly,2,67972.60,57771.64,0.00,469041.41,442366.88,"The month is above the agreement, the year is not"
+26,R-XF61R21K,S-GD1FS2,C-K2XSAFS,CA,2018,monthly,2,67230.68,62602.60,0.00,431152.56,431152.56,"The month is above the agreement, the year is not"
+27,R-6SPCJSEM,S-GD1FS2,C-SRTK2JX,GA,2019,monthly,1,67032.00,67032.00,0.00,804384.00,804384.00,Another month was never paid
+28,R-QX4MHAMB,S-GD1FS2,C-3PSRWBQ,CA,2018,monthly,3,66096.40,62787.58,0.00,299464.78,299464.78,"The month is above the agreement, the year is not"
+29,R-163A08MB,S-6D49BE,C-TDYSCQT,OR,2019,semi-annually,1,58455.00,54405.00,0.00,125010.00,116910.00,"The month is above the agreement, the year is not"
+30,R-QYWVNMV4,S-GD1FS2,C-SYGGXKG,CA,2018,monthly,2,55466.50,50710.22,0.00,361336.68,361336.68,"The month is above the agreement, the year is not"
+31,R-2GY36QBJ,S-KC2V9H,C-YZD122S,CA,2023,monthly,5,52458.04,52458.04,0.00,114131.27,94597.20,Another month was never paid
+32,R-AVPB0R58,S-JRQ7BG,C-87GJSQ2,CA,2018,monthly,2,51494.40,51089.28,0.00,311397.12,311397.12,"The month is above the agreement, the year is not"
+33,R-D85SH8AJ,S-F9CVC1,C-DFFSC3V,KY,2025,monthly,2,49717.80,49717.80,0.00,298306.75,298306.75,Another month was never paid
+34,R-PBE4Z6P7,S-GD1FS2,C-5MDWXVT,CA,2018,monthly,4,49222.64,43619.48,0.00,164477.38,147666.90,Another month was never paid
+35,R-4MZ2XE19,S-HCA6QQ,C-AB55KWQ,IN,2017,monthly,2,48749.74,48749.74,0.00,292498.46,292498.46,Another month was never paid
+36,R-XE0CD5EJ,S-7Y9X9K,C-88Q0VGM,PA,2017,semi-annually,1,47887.64,47887.64,0.00,95775.32,95775.32,"The month is above the agreement, the year is not"
+37,R-KA3ZGZ2S,S-MDD617,C-6K7YNXE,MO,2021,monthly,1,43179.67,36413.84,0.00,599346.00,419038.65,Another month was never paid
+38,R-Q2WES0NR,S-JNE53V,C-7AD36WY,LA,2023,monthly,1,42032.50,42032.50,0.00,504390.00,504390.00,Another month was never paid
+39,R-F1SS0ZF9,S-D82ZKZ,C-RPVB7YX,CA,2021,semi-annually,1,38960.00,38959.96,0.00,77920.13,77920.00,"The month is above the agreement, the year is not"
+40,R-EDP853H4,S-SMGFRF,C-5SY3JXA,OH,2020,annually,1,36291.88,36291.88,36291.88,0.00,85780.80,More was paid than agreed for the whole year
+41,R-SP7X1ECG,S-5RK89T,C-55SHTZA,KS,2018,one-time,1,35695.57,35695.57,0.00,428347.39,428347.39,The bill is not for a month
+42,R-43KVNH5K,S-C65SV3,C-ASPT9VW,CO,2017,semi-annually,1,35175.01,35175.01,0.00,70350.05,70350.05,"The month is above the agreement, the year is not"
+43,R-VT1Q1X6E,S-B1G7A4,C-B6DG9D7,TN,2020,monthly,1,34983.35,34983.35,0.00,419800.86,419800.86,Another month was never paid
+44,R-XQG8Y7CV,S-GD1FS2,C-2J7H3F1,CA,2018,monthly,2,34758.72,32257.44,0.00,223560.00,223560.00,"The month is above the agreement, the year is not"
+45,R-XFD2D30Z,S-S8267G,C-CV51CSN,CO,2022,quarterly,1,34524.00,34500.00,0.00,138096.00,138096.00,"The month is above the agreement, the year is not"
+46,R-DWVSPWZ7,S-N4M932,C-A3WSSRR,AZ,2020,monthly,1,34088.54,20717.29,0.00,575820.00,445436.32,"The month is above the agreement, the year is not"
+47,R-NC7Z450R,S-01WDXE,C-7V2NX9F,NJ,2022,one-time,1,33874.22,33874.22,0.00,422050.05,422045.62,The bill is not for a month
+48,R-PJAEWNH9,S-5B34NG,C-WACXP3Y,FL,2018,quarterly,1,33840.00,24840.00,0.00,173760.00,169200.00,"The month is above the agreement, the year is not"
+49,R-09XM6Y9G,S-0C3JEG,C-KX9BZ23,CA,2021,other,22,33444.46,33444.46,1777.84,239352.62,241130.46,More was paid than agreed for the whole year
+50,R-GTNM01XM,S-ZK47JB,C-FF81N76,TX,2021,monthly,1,32698.40,31819.20,0.00,402931.20,392380.80,Another month was never paid
+51,R-F4W869BZ,S-GD1FS2,C-H0Z6TPD,CA,2018,monthly,2,30246.15,27794.91,0.00,204211.10,204211.10,"The month is above the agreement, the year is not"
+52,R-R89RY37Q,S-GD1FS2,C-4F4T1GW,CA,2018,monthly,2,29866.76,24910.86,0.00,208935.94,194373.52,"The month is above the agreement, the year is not"
+53,R-QXDPR5ZX,S-GD1FS2,C-RMB94VD,NJ,2018,monthly,2,29700.00,29699.94,0.00,178200.32,178200.32,"The month is above the agreement, the year is not"
+54,R-BVJ06ZXA,S-GD1FS2,C-XZHDKH7,CA,2018,monthly,2,29544.92,27556.42,0.00,189200.56,189200.56,"The month is above the agreement, the year is not"
+55,R-6Z6EHPJQ,S-31BW19,C-9TZSP7N,GA,2022,monthly,1,28263.60,27742.03,0.00,345422.02,345422.02,"The month is above the agreement, the year is not"
+56,R-EN4D3VPF,S-5Q851S,C-1FF933X,AZ,2017,quarterly,1,28080.00,28080.00,0.00,112320.00,112320.00,"The month is above the agreement, the year is not"
+57,R-1XAN29F7,S-GD1FS2,C-K5EVTMV,TX,2017,monthly,1,28072.80,28072.80,0.00,336873.60,336873.60,Another month was never paid
+58,R-5M6F2FZ7,S-GD1FS2,C-RVK21V7,CA,2018,monthly,1,27463.68,23402.50,0.00,378298.37,357468.16,Another month was never paid
+59,R-2H3H7HJW,S-ZHC0GN,C-DNXFMQQ,PR,2025,monthly,1,27000.00,27000.00,0.00,324000.00,324000.00,Another month was never paid
+60,R-VMGFF80Y,S-04JTQH,C-HBX3XC5,NY,2017,annually,1,26730.00,26730.00,26730.00,0.00,62100.00,More was paid than agreed for the whole year
+61,R-AW05V9RH,S-GD1FS2,C-WE4NBXY,CA,2018,monthly,3,26451.18,25598.73,0.00,122896.22,122896.22,"The month is above the agreement, the year is not"
+62,R-S74E2Z4E,S-KK2PZ0,C-PVTYQF5,IL,2025,monthly,7,26054.28,10627.92,0.00,185723.68,185723.68,Another month was never paid
+63,R-JXXS6KSF,S-01WDXE,C-7V2NX9F,NJ,2023,monthly,1,25796.07,25796.07,0.00,309552.86,309552.86,Another month was never paid
+64,R-CD1EME0Z,S-SRZKCT,C-39G01YG,CT,2021,quarterly,1,25650.00,25650.00,0.00,108000.00,108000.00,"The month is above the agreement, the year is not"
+65,R-1EGWN5WQ,S-HCA6QQ,C-VSTVWWD,IN,2017,monthly,2,25605.00,25605.00,0.00,153630.00,153630.00,Another month was never paid
+66,R-9DJTM1WW,S-ZK47JB,C-FF81N76,TX,2021,monthly,1,25495.22,23847.06,0.00,325720.51,252224.99,Another month was never paid
+67,R-MTKCP63Q,S-F9CVC1,C-DFFSC3V,KY,2023,one-time,1,24858.90,24858.90,0.00,298306.75,298306.75,The bill is not for a month
+68,R-ENYB09TN,S-3ZNBH6,C-2ZJHRFP,OH,2021,semi-annually,1,22440.00,22440.00,0.00,44880.00,44880.00,"The month is above the agreement, the year is not"
+69,R-JNDTPBFK,S-00VSBM,C-ZGVS3JC,IN,2018,semi-annually,1,22050.00,22050.00,0.00,44100.00,44100.00,"The month is above the agreement, the year is not"
+70,R-T86WTD5D,S-SWS43X,C-WWAHKKX,NM,2026,monthly,1,21190.10,21190.10,0.00,254281.25,127140.60,Another month was never paid
+71,R-Y5ZAFC8R,S-GD1FS2,C-1DGZBJW,CA,2018,monthly,2,20662.12,20542.16,0.00,124692.48,124692.48,"The month is above the agreement, the year is not"
+72,R-2X9NBDSJ,S-G4A6W2,C-B7TGBAS,CA,2017,other,1,20377.36,20377.36,0.00,243540.10,243389.19,The bill is not for a month
+73,R-22NK12E6,S-3ZNBH6,C-NSM4H29,OH,2021,semi-annually,1,20113.05,20113.03,0.00,40226.11,40226.11,"The month is above the agreement, the year is not"
+74,R-175SJ5RE,S-0C3JEG,C-P2E2W45,CA,2020,other,21,19822.55,19822.55,1756.38,333967.24,335723.62,More was paid than agreed for the whole year
+75,R-MZJ9F41M,S-MWJ7RJ,C-DSZM9MM,CT,2024,one-time,2,19807.20,19807.20,0.00,120103.20,118843.20,The bill is not for a month
+76,R-9375G914,S-04JTQH,C-HBX3XC5,NY,2017,annually,1,19512.04,19512.04,19512.04,0.00,39060.04,More was paid than agreed for the whole year
+77,R-SDK5D6AD,S-R0SHBW,C-VY8BWJY,CA,2023,one-time,1,19289.40,19289.40,19289.40,39525.21,78507.90,More was paid than agreed for the whole year
+78,R-HM84G9XE,S-57YX20,C-W3YA6KX,GA,2019,one-time,1,19000.00,19000.00,0.00,228000.00,228000.00,The bill is not for a month
+79,R-SXR7BFJB,S-D82ZKZ,C-FE0TBW5,CA,2021,semi-annually,1,18900.00,18900.00,0.00,37800.00,37800.00,"The month is above the agreement, the year is not"
+80,R-4QD40J1H,S-GD1FS2,C-9MXRYM4,CA,2018,monthly,2,18605.42,17440.20,0.00,182687.23,182687.23,"The month is above the agreement, the year is not"
+81,R-KFMCFWJ0,S-GD1FS2,C-1GZRT0G,CA,2018,monthly,2,18079.28,16546.24,0.00,117673.92,117673.92,Another month was never paid
+82,R-VP3G81QX,S-HEQ6JE,C-TM5VJW4,OH,2017,other,4,17784.00,17784.00,0.00,53352.00,53352.00,The bill is not for a month
+83,R-Z2NKE6QH,S-GD1FS2,C-M5697BN,NJ,2018,monthly,2,17280.00,16784.00,0.00,106656.00,106656.00,"The month is above the agreement, the year is not"
+84,R-5AF70MP3,S-GD1FS2,C-YAXFYCD,CA,2018,monthly,2,17164.80,16009.60,0.00,36640.00,36640.00,"The month is above the agreement, the year is not"
+85,R-RDPM4DWT,S-MDD617,C-R3XNFVV,MO,2017,other,1,17037.47,17037.47,0.00,204449.62,204446.77,The bill is not for a month
+86,R-MPMRZJKZ,S-MDD617,C-R3XNFVV,MO,2019,other,1,17037.46,17037.46,0.00,204449.62,204449.62,The bill is not for a month
+87,R-RZMJJWMX,S-VN55GP,C-96JW9TB,MS,2019,other,1,16340.00,16340.00,0.00,469560.00,204666.14,The bill is not for a month
+88,R-SBG9H21V,S-GD1FS2,C-ECKXGKF,PA,2018,monthly,3,16318.61,15420.53,0.00,79381.73,79381.73,"The month is above the agreement, the year is not"
+89,R-625J4KCN,S-D82ZKZ,C-5MBD2Q2,CA,2021,semi-annually,1,16200.00,16200.00,0.00,32400.00,32400.00,"The month is above the agreement, the year is not"
+90,R-06WHAFQN,S-GD1FS2,C-CC8JBED,CA,2018,monthly,3,15840.91,13631.05,0.00,76466.78,76466.78,"The month is above the agreement, the year is not"
+91,R-29YRJWXR,S-MDD617,C-BYS0Q0K,TX,2020,other,1,15758.98,15758.98,0.00,191437.34,190964.46,The bill is not for a month
+92,R-KMP18ACC,S-GD1FS2,C-AH453HK,CA,2018,monthly,1,15593.15,13052.83,0.00,217601.66,202960.41,Another month was never paid
+93,R-5983F891,S-3ZNBH6,C-CRQS55S,OH,2021,semi-annually,1,15300.00,15300.00,0.00,30600.00,30600.00,"The month is above the agreement, the year is not"
+94,R-FSAJQDW7,S-K8NM13,C-9P41M6N,OK,2019,monthly,1,15274.50,15274.50,0.00,183294.00,183294.00,Another month was never paid
+95,R-D8T4MKX8,S-X7P6ZD,C-AXGCMXB,VA,2023,monthly,2,15037.10,14701.70,0.00,184470.00,180154.31,"The month is above the agreement, the year is not"
+96,R-DWSN9TQV,S-3Q3782,C-PZEMTMS,LA,2019,monthly,1,14866.68,13937.51,0.00,189550.15,178400.16,Another month was never paid
+97,R-NJ5FEBG2,S-GD1FS2,C-Y1ACW7X,CA,2018,monthly,2,14786.84,12578.68,0.00,101970.00,101970.00,"The month is above the agreement, the year is not"
+98,R-QHB84KAE,S-GD1FS2,C-SE0TX09,NY,2019,monthly,2,14760.00,9693.14,0.00,383400.00,352998.84,"The month is above the agreement, the year is not"
+99,R-Z5BZSRC5,S-D2T35F,C-PN7VKC6,NY,2019,monthly,12,14625.68,2986.60,0.00,61182.00,44259.28,Another month was never paid
+100,R-SC609M3Y,S-G4A6W2,C-33D8CQQ,CA,2017,other,1,14470.84,14470.84,0.00,465503.00,156274.76,The bill is not for a month
+101,R-DMYJD5X5,S-T48EDQ,C-KC5GV3N,CA,2023,monthly,1,14400.00,8501.90,0.00,243577.15,172800.00,Another month was never paid
+102,R-GV1B5EG0,S-D92ZGA,C-QW6DRN3,OH,2022,monthly,1,14175.00,9450.00,0.00,226800.00,56700.00,Another month was never paid
+103,R-Y4YKJS16,S-GD1FS2,C-H7F5CCG,CA,2018,monthly,1,14000.00,11654.98,0.00,196140.29,188358.80,Another month was never paid
+104,R-9N6CPEEH,S-FXQ4DD,C-8CVYTX3,CO,2020,monthly,4,13910.40,12916.80,0.00,47692.80,41731.20,Another month was never paid
+105,R-3GHZARCA,S-0C3JEG,C-EB4PA0S,CA,2022,other,1,13863.51,13863.51,1088.00,84308.94,85396.94,More was paid than agreed for the whole year
+106,R-3GXVQ36B,S-C299G8,C-A5FGXQB,IL,2018,other,1,13348.06,13348.06,0.00,166221.29,160176.72,The bill is not for a month
+107,R-C6S5SP4X,S-MDD617,C-BYS0Q0K,TX,2021,other,1,13106.34,13106.34,0.00,208178.10,189336.80,The bill is not for a month
+108,R-N4GKJ2MJ,S-0C3JEG,C-CBNSQS8,CA,2023,other,13,12982.66,12982.66,460.48,419887.88,420348.36,More was paid than agreed for the whole year
+109,R-3B66C167,S-VN55GP,C-RBN12RJ,LA,2021,other,1,12230.32,12230.32,0.00,209664.00,209664.00,The bill is not for a month
+110,R-GZ3HT5CE,S-GD1FS2,C-53KQ543,CA,2018,monthly,5,12068.34,11536.68,0.00,30240.00,28964.28,Another month was never paid
+111,R-ZB20KBFK,S-GD1FS2,C-09B5VBC,CA,2018,monthly,2,11958.40,10997.94,0.00,81393.41,81393.41,"The month is above the agreement, the year is not"
+112,R-ZH7ZNNW5,S-G4A6W2,C-J6JQP0S,CA,2019,monthly,1,11920.87,9550.96,0.00,171491.04,143040.56,Another month was never paid
+113,R-9H9AFMRG,S-C4RR07,C-6N96DN2,KS,2024,monthly,1,11868.00,8071.79,0.00,188930.50,143296.00,Another month was never paid
+114,R-0W51VF97,S-ZK47JB,C-W0M1BNH,MA,2022,monthly,16,11865.24,9447.68,0.00,31508.40,31508.40,"The month is above the agreement, the year is not"
+115,R-0R5Q7D0S,S-T48EDQ,C-32Q4S6H,CA,2023,monthly,1,11842.09,6113.73,0.00,210845.40,138453.84,Another month was never paid
+116,R-5ZSY3N5B,S-XT8EMH,C-Y8CQ0NE,GA,2017,quarterly,1,11600.72,11600.72,0.00,46403.28,46403.28,"The month is above the agreement, the year is not"
+117,R-245FRNZ9,S-MM57KM,C-4F4GW15,MN,2025,monthly,1,11583.60,11583.60,0.00,139003.20,139003.20,Another month was never paid
+118,R-F95ZVX2T,S-45JV2K,C-E4SGQ9Y,PR,2020,monthly,1,11083.50,6943.50,0.00,186282.00,159444.00,Another month was never paid
+119,R-8SH80NX0,S-3ZNBH6,C-FRHEMAQ,OH,2021,semi-annually,1,11067.00,11067.00,0.00,22134.00,22134.00,"The month is above the agreement, the year is not"
+120,R-C1QW2WGX,S-X7P6ZD,C-79R7XMF,VA,2020,monthly,1,10800.00,5400.00,0.00,129600.00,129600.00,"The month is above the agreement, the year is not"
+121,R-530BN7ZN,S-WE8TEY,C-S6M6T78,OK,2026,monthly,1,10740.60,10740.60,0.00,128887.20,64443.60,Another month was never paid
+122,R-6EHRWSX8,S-F5PG67,C-T4MSX1J,NY,2018,other,1,10680.00,10680.00,10680.00,0.00,32040.00,More was paid than agreed for the whole year
+123,R-PSPJEV6W,S-VN55GP,C-96JW9TB,MS,2019,other,1,10659.70,10659.70,0.00,153716.40,127916.40,The bill is not for a month
+124,R-ZP5CVN0P,S-N4M932,C-PZRYH0N,AZ,2021,monthly,1,10593.58,4539.52,0.00,199771.68,140415.16,"The month is above the agreement, the year is not"
+125,R-XKTCB9X2,S-3Q3782,C-H95E4RN,LA,2017,one-time,1,10327.50,10327.50,0.00,123930.00,123930.00,The bill is not for a month
+126,R-ZS40BD60,S-GD1FS2,C-DC4W15Z,CA,2018,monthly,1,10298.88,8429.67,0.00,146017.08,134050.66,Another month was never paid
+127,R-9F558CWN,S-6E2R6H,C-H9V1HGD,LA,2017,monthly,3,10251.21,10184.51,0.00,42248.64,37863.37,Another month was never paid
+128,R-RG335MJ5,S-GD1FS2,C-GCKG1AJ,CA,2018,monthly,2,10222.72,9320.24,0.00,66751.20,66751.20,"The month is above the agreement, the year is not"
+129,R-ADS5TP59,S-GD1FS2,C-W1N652T,CA,2018,monthly,1,10155.99,8769.48,0.00,138510.06,138510.06,Another month was never paid
+130,R-XQFB3561,S-D2T35F,C-PN7VKC6,NY,2021,monthly,8,9988.32,2288.40,0.00,61182.00,29288.92,Another month was never paid
+131,R-W7Q9NX3E,S-ACQE13,C-14ZKY9P,LA,2021,monthly,1,9945.00,9945.00,0.00,119340.00,119340.00,Another month was never paid
+132,R-BBEAEBRX,S-4Q1XR0,C-JMN6RXV,MN,2019,monthly,1,9860.76,9860.76,0.00,117648.72,114055.46,Another month was never paid
+133,R-9KYSDW0X,S-MDD617,C-SG2SASR,TX,2018,other,1,9692.00,9692.00,0.00,144128.05,116235.45,The bill is not for a month
+134,R-Z2M0SNEM,S-3ZNBH6,C-MVBM0DT,OH,2021,semi-annually,1,9567.60,9567.60,0.00,19135.20,19135.20,"The month is above the agreement, the year is not"
+135,R-CA3AMS5D,S-5AFDGZ,C-CJPWDE8,CA,2024,monthly,4,9514.64,9514.64,0.00,28543.92,27150.62,Another month was never paid
+136,R-1PPTFSZP,S-V6J5JS,C-B240SKA,MI,2022,semi-annually,1,9352.80,9352.80,0.00,18705.60,18705.60,"The month is above the agreement, the year is not"
+137,R-HZNWD9WG,S-1E7SBX,C-1J9N7H6,SC,2019,monthly,4,9307.52,5584.56,0.00,27922.50,27922.50,"The month is above the agreement, the year is not"
+138,R-GG5DN0J4,S-KWZV3R,C-WJ71Y7G,CA,2024,other,11,9211.38,9211.38,0.00,32950.37,30148.20,The bill is not for a month
+139,R-RHV03Y6W,S-MDD617,C-0A1PRA9,TX,2017,other,1,8921.32,8921.32,0.00,129359.81,110832.63,The bill is not for a month
+140,R-3BCDPKS2,S-XPBCCD,C-BXV395H,TX,2026,monthly,1,8865.00,8730.90,0.00,107989.20,44325.00,Another month was never paid
+141,R-E9A0JQM6,S-VN55GP,C-MNYRRQ4,TN,2020,other,10,8816.40,8816.40,0.00,21591.36,19396.08,The bill is not for a month
+142,R-MX0NY36Q,S-3Q3782,C-AMF0WZS,LA,2017,one-time,1,8815.46,8815.46,0.00,105785.57,105785.52,The bill is not for a month
+143,R-DN4A3HWR,S-8BK2C7,C-JY9E1GH,AL,2024,monthly,1,8761.50,8761.50,0.00,105138.00,105138.00,Another month was never paid
+144,R-9AAPWDKB,S-CD97WZ,C-7BXFRNT,CA,2020,monthly,9,8585.09,3757.31,0.00,84247.78,59840.65,Another month was never paid
+145,R-B0BN9E6V,S-D2T35F,C-S333DJC,MA,2022,monthly,3,8411.37,8411.37,0.00,125454.42,71535.94,Another month was never paid
+146,R-XGRCFE9H,S-MWJ7RJ,C-GJAN633,CT,2021,monthly,1,8385.73,6871.25,3143.83,100628.74,103772.57,More was paid than agreed for the whole year
+147,R-PS7CRQTT,S-X21TTK,C-G0PSSV6,CA,2017,quarterly,1,8305.20,8305.20,0.00,33220.80,27820.80,"The month is above the agreement, the year is not"
+148,R-0Q7YK8SA,S-AGTD1M,C-FDS93CN,AZ,2018,monthly,1,8303.94,8303.94,0.00,99647.28,99647.28,Another month was never paid
+149,R-Q2ZS6RYF,S-MDD617,C-X460ZTF,MO,2017,other,1,8251.60,8251.60,0.00,107520.00,99019.20,The bill is not for a month
+150,R-KP64VVJV,S-MDD617,C-106K2GE,TX,2017,other,1,8186.40,8186.40,0.00,98237.45,98236.80,The bill is not for a month
+151,R-YHX9M608,S-57YX20,C-6CQBRKD,OR,2021,monthly,4,8100.56,8100.56,0.00,24301.62,24301.62,Another month was never paid
+152,R-N8CE8QDE,S-NJ8QJR,C-9KDCCQG,KS,2018,one-time,1,8034.40,8034.40,0.00,96412.80,96412.80,The bill is not for a month
+153,R-7J391H54,S-3ZNBH6,C-NCAH315,OH,2021,semi-annually,1,7788.90,7495.44,0.00,16164.66,15577.80,"The month is above the agreement, the year is not"
+154,R-HTXQDYV9,S-6D49BE,C-BVGV13V,CA,2025,monthly,1,7688.80,4897.77,0.00,125757.98,92265.60,Another month was never paid
+155,R-1S10YRXE,S-MDD617,C-SG2SASR,TX,2017,other,1,7605.79,7605.79,0.00,108915.84,90498.95,The bill is not for a month
+156,R-V5N3Q40C,S-MDD617,C-5BZDP12,TX,2018,other,1,7048.24,7048.24,0.00,99737.09,84546.76,The bill is not for a month
+157,R-A77FFP78,S-T48EDQ,C-81BFWVT,CA,2023,monthly,1,7040.00,4156.48,0.00,119082.24,84480.00,Another month was never paid
+158,R-9H6WJQ6M,S-15QKD8,C-9YJRV4R,NY,2018,quarterly,1,7020.00,7020.00,0.00,28080.00,28080.00,"The month is above the agreement, the year is not"
+159,R-EV8C0YX1,S-SWS43X,C-WWAHKKX,NM,2026,monthly,1,6931.03,6931.03,0.00,83172.31,41586.18,Another month was never paid
+160,R-G510WS35,S-44AGCY,C-RRQWKCA,IN,2018,monthly,2,6930.00,6930.00,0.00,41580.00,38115.00,"The month is above the agreement, the year is not"
+161,R-EEM866PT,S-8Z0RAM,C-E3R9KXS,OH,2024,quarterly,1,6766.20,6766.20,0.00,27064.80,27064.80,"The month is above the agreement, the year is not"
+162,R-7PY0N94B,S-3ZNBH6,C-8F7P3SN,OH,2021,semi-annually,1,6720.00,6720.00,0.00,13440.00,13440.00,"The month is above the agreement, the year is not"
+163,R-CWX2BQFP,S-BZHHFN,C-J5P7MYJ,NC,2023,monthly,1,6703.90,6703.90,0.00,80446.85,80446.80,Another month was never paid
+164,R-99XZCC5Q,S-BBBBEV,C-AJNVPB1,ME,2025,monthly,1,6592.00,6592.00,0.00,79104.00,79104.00,Another month was never paid
+165,R-CPY42Y4P,S-8BK2C7,C-43PHA2M,AL,2025,monthly,2,6588.00,6588.00,0.00,39528.00,39528.00,Another month was never paid
+166,R-5WWXGQD4,S-G4A6W2,C-DGP2XTN,CA,2019,monthly,1,6397.31,4960.21,0.00,94013.35,54715.40,Another month was never paid
+167,R-CJKH9J4F,S-C299G8,C-Y8WC2MH,IL,2017,monthly,2,6366.80,6366.79,0.00,38200.90,38200.90,Another month was never paid
+168,R-K9VSJBSR,S-GD1FS2,C-5JP8BXM,CA,2018,monthly,2,6354.90,6345.62,0.00,38185.02,38185.02,"The month is above the agreement, the year is not"
+169,R-6TXTQ5C7,S-V6J5JS,C-ZA6ZQWW,MI,2022,semi-annually,1,6328.80,6328.80,0.00,12657.60,12657.60,"The month is above the agreement, the year is not"
+170,R-WW7C8781,S-8Z0RAM,C-56AYB2H,OH,2024,quarterly,1,6270.60,6270.60,0.00,25082.40,25082.40,"The month is above the agreement, the year is not"
+171,R-1DFR61EC,S-KER610,C-BE4P2V1,TX,2025,monthly,1,6247.50,6247.50,0.00,74970.00,74970.00,"The month is above the agreement, the year is not"
+172,R-DEY6R235,S-G4A6W2,C-SCQ73A3,CA,2021,monthly,1,6202.66,5021.41,0.00,88607.42,63604.99,Another month was never paid
+173,R-YC4T0CMX,S-9NKJVP,C-7EH8GF9,VA,2020,one-time,2,6174.38,6174.38,0.00,37046.30,37046.30,The bill is not for a month
+174,R-1R9PY0V1,S-GD1FS2,C-GRFMS3H,PA,2018,monthly,2,6128.58,6020.82,0.00,65448.00,65448.00,"The month is above the agreement, the year is not"
+175,R-VRT2FQ58,S-CMBPJD,C-5KXDKDK,AK,2017,monthly,1,6084.85,6084.85,0.00,73004.99,73004.92,Another month was never paid
+176,R-M66Y28GP,S-A4A5JD,C-GK18C5F,PR,2023,monthly,3,6075.00,5400.00,0.00,27000.00,27000.00,"The month is above the agreement, the year is not"
+177,R-E62A3ECX,S-SE8PEN,C-SSYE66Y,OH,2017,semi-annually,1,6000.00,6000.00,0.00,12000.00,12000.00,"The month is above the agreement, the year is not"
+178,R-BKN27P02,S-V6J5JS,C-M3G0X7B,MI,2022,semi-annually,1,5908.80,5908.80,0.00,11817.60,11817.60,"The month is above the agreement, the year is not"
+179,R-47QCAZ6S,S-KK2PZ0,C-5AKV0BD,AR,2023,monthly,1,5869.69,5289.22,0.00,77401.87,70436.28,Another month was never paid
+180,R-YKFR6SPH,S-GD1FS2,C-QCDA40E,CA,2018,monthly,2,5841.88,3386.66,0.00,49782.58,37006.62,Another month was never paid
+181,R-9DA7241E,S-60ZRM3,C-7GQV066,TX,2017,on delivery,3,5801.25,5801.25,0.00,23205.00,23205.00,The bill is not for a month
+182,R-SSJEQG7N,S-0C3JEG,C-CBNSQS8,CA,2022,other,2,5774.33,5774.33,241.99,38909.61,39151.60,More was paid than agreed for the whole year
+183,R-DTTDP1WS,S-PC43DN,C-H5YRASX,KS,2024,monthly,3,5760.00,5760.00,0.00,23040.00,22982.40,Another month was never paid
+184,R-9DS9Z556,S-8Z0RAM,C-9BBFCPA,OH,2024,quarterly,1,5708.48,5708.47,0.00,22833.90,22833.90,"The month is above the agreement, the year is not"
+185,R-09BYBF8T,S-GD1FS2,C-YJ1MG7H,CA,2018,monthly,1,5689.50,5120.55,0.00,161800.20,161800.20,Another month was never paid
+186,R-W717QNNH,S-HVY34E,C-N4BDJ46,NC,2017,on delivery,1,5687.17,5687.17,0.00,71538.48,68246.04,The bill is not for a month
+187,R-H3R785TC,S-2P1VSN,C-WKQV59T,LA,2020,monthly,1,5674.50,4583.70,0.00,81183.60,62418.63,Another month was never paid
+188,R-1B0BXQB3,S-8Z0RAM,C-J9VF7CB,OH,2024,quarterly,1,5624.10,5624.10,0.00,22496.40,22496.40,"The month is above the agreement, the year is not"
+189,R-ZD5MG2S1,S-8Z0RAM,C-91CTSQW,OH,2024,quarterly,1,5620.20,5620.20,0.00,22480.80,22480.80,"The month is above the agreement, the year is not"
+190,R-RMXDBT2B,S-G4A6W2,C-E8EMTRK,CA,2019,monthly,1,5584.10,4777.81,0.00,76684.61,66181.89,Another month was never paid
+191,R-7J1VN96P,S-V6J5JS,C-E66FB4A,MI,2022,semi-annually,1,5502.60,5502.60,0.00,11005.20,11005.20,"The month is above the agreement, the year is not"
+192,R-JCFQD066,S-KWZV3R,C-2QMXTFQ,IN,2018,other,6,5482.76,5482.76,0.00,15492.49,15492.49,The bill is not for a month
+193,R-GDMX1FW9,S-MDD617,C-V7NC5X0,MO,2017,other,1,5431.14,5431.14,0.00,65178.00,65173.68,The bill is not for a month
+194,R-4EECMNMV,S-G4A6W2,C-D0VD8W3,CA,2018,other,2,5429.85,5373.14,0.00,33258.05,32593.65,The bill is not for a month
+195,R-005T7JJ7,S-GD1FS2,C-5MXDKA4,CA,2018,monthly,3,5381.48,4675.76,0.00,24912.00,24912.00,"The month is above the agreement, the year is not"
+196,R-1HSJDGAX,S-QSHB9Y,C-VP38NB3,TN,2019,monthly,1,5378.40,5378.40,0.00,64540.80,64540.80,Another month was never paid
+197,R-8BGF7KM8,S-PH6HS1,C-BT6V8HX,KS,2022,monthly,1,5333.57,3761.12,0.00,82872.19,73746.93,Another month was never paid
+198,R-NM4TH5A4,S-K8NM13,C-BCDGX5R,OK,2019,monthly,1,5320.00,5320.00,0.00,63840.00,63840.00,Another month was never paid
+199,R-J9YTTB81,S-GD1FS2,C-6TEDBV0,CA,2018,monthly,1,5310.36,4321.84,0.00,75586.61,69119.92,Another month was never paid
+200,R-EMBPNAKS,S-1E7SBX,C-1J9N7H6,SC,2019,monthly,4,5304.00,3182.40,0.00,15912.00,15912.00,"The month is above the agreement, the year is not"
+201,R-64QGQWVG,S-V6J5JS,C-MV4B26X,MI,2022,semi-annually,1,5246.40,5246.40,0.00,10492.80,10492.80,"The month is above the agreement, the year is not"
+202,R-463T38B1,S-15QKD8,C-AN91BM5,NY,2025,monthly,2,5220.00,5220.00,0.00,31320.00,31320.00,Another month was never paid
+203,R-6PFKVD11,S-15QKD8,C-WJPDBVZ,NY,2025,monthly,2,5220.00,5220.00,0.00,31320.00,31320.00,Another month was never paid
+204,R-FR0JKZS3,S-15QKD8,C-HM56058,NY,2025,monthly,2,5220.00,5220.00,0.00,31320.00,31320.00,Another month was never paid
+205,R-H98FSXSJ,S-15QKD8,C-0WD3235,NY,2025,monthly,2,5220.00,5220.00,0.00,31320.00,31320.00,Another month was never paid
+206,R-Q2J37T0M,S-15QKD8,C-AEXSWMX,NY,2025,monthly,2,5220.00,5220.00,0.00,31320.00,31320.00,Another month was never paid
+207,R-RQ4YV7R2,S-9MW2E2,C-DNJXPQ1,OK,2017,monthly,1,5200.00,5200.00,0.00,62400.00,62400.00,Another month was never paid
+208,R-96K3DJ3N,S-8Z0RAM,C-02QWNBM,OH,2024,quarterly,1,5158.27,5158.27,0.00,20633.09,20633.08,"The month is above the agreement, the year is not"
+209,R-S96XFD54,S-RV43P1,C-MC1T8PH,TX,2025,monthly,1,5130.00,5130.00,0.00,61560.00,51300.00,Another month was never paid
+210,R-884XGV2N,S-8Z0RAM,C-2N98KJW,OH,2024,quarterly,1,5126.20,5126.18,0.00,20504.83,20504.80,"The month is above the agreement, the year is not"
+211,R-DK9T5JFF,S-8Z0RAM,C-WX6KXFW,OH,2024,quarterly,1,5126.20,5126.18,0.00,20504.83,20504.80,"The month is above the agreement, the year is not"
+212,R-PT2HZE0R,S-8Z0RAM,C-31ZPQCD,OH,2024,quarterly,1,5122.66,5122.66,0.00,20490.62,20490.62,"The month is above the agreement, the year is not"
+213,R-1XFFMYM8,S-8Z0RAM,C-WF9KWN7,OH,2024,quarterly,1,5122.42,5122.42,0.00,20489.70,20489.68,"The month is above the agreement, the year is not"
+214,R-R3KY1C8T,S-CD97WZ,C-7BXFRNT,CA,2023,monthly,4,5117.84,2345.82,0.00,52884.72,27223.49,Another month was never paid
+215,R-N5RCEZR2,S-W57C22,C-91NWBKA,GA,2024,monthly,4,5100.00,5100.00,0.00,15300.00,15300.00,Another month was never paid
+216,R-1G0WK5G4,S-CZR0JS,C-JKC39Q2,VA,2020,monthly,1,5060.00,5060.00,0.00,60720.00,60720.00,Another month was never paid
+217,R-CWEEQS1B,S-52DB5W,C-5QEB7BY,OK,2025,monthly,6,5040.00,3210.48,0.00,13739.04,13739.04,Another month was never paid
+218,R-F9AW3Z2X,S-V6J5JS,C-3ZNJ7SD,MI,2022,semi-annually,1,5011.20,5011.20,0.00,10022.40,10022.40,"The month is above the agreement, the year is not"
+219,R-T9YMRA88,S-D2T35F,C-PN7VKC6,NY,2020,monthly,4,4976.04,1121.55,0.00,61182.00,33645.14,Another month was never paid
+220,R-3N5MT2NZ,S-ABTX6R,C-DFTGJYV,NM,2022,monthly,1,4960.80,4960.80,0.00,59529.60,59529.60,Another month was never paid
+221,R-SD14YJ8Q,S-D82ZKZ,C-K1Z1FXX,CA,2021,semi-annually,1,4900.00,4899.98,0.00,9800.03,9800.00,"The month is above the agreement, the year is not"
+222,R-K2P9928S,S-GD1FS2,C-N8MV654,CA,2018,monthly,2,4897.72,4313.30,0.00,20894.79,20894.79,Another month was never paid
+223,R-X670JKVV,S-TJ4NZ3,C-PY2BHTJ,AZ,2017,monthly,1,4860.00,4860.00,0.00,58320.00,58320.00,Another month was never paid
+224,R-EYKFZK4B,S-G4A6W2,C-B8GGHCD,CA,2019,monthly,1,4859.63,3809.57,0.00,70916.47,57779.76,Another month was never paid
+225,R-09Q0CADB,S-GD1FS2,C-G0PSSV6,CA,2018,monthly,2,4827.60,3962.26,0.00,34157.70,33553.19,Another month was never paid
+226,R-2WPS3MJY,S-W3Y2XN,C-CCVDKCA,TX,2018,monthly,1,4800.00,4800.00,0.00,57600.00,48000.00,Another month was never paid
+227,R-ZAVAF0KH,S-X21TTK,C-WE4NBXY,CA,2018,quarterly,1,4800.00,3996.00,0.00,22416.00,19200.00,"The month is above the agreement, the year is not"
+228,R-D9H1Y10N,S-BZHHFN,C-HV2WSQT,NC,2023,monthly,1,4782.40,4782.40,0.00,57388.80,57388.80,Another month was never paid
+229,R-R50E9VPA,S-BZHHFN,C-HV2WSQT,NC,2024,monthly,1,4782.40,4782.40,0.00,57388.80,57388.80,Another month was never paid
+230,R-6EC4192B,S-SB3NQQ,C-9GG73BM,MI,2025,semi-annually,1,4770.90,4770.90,0.00,57250.80,57250.80,"The month is above the agreement, the year is not"
+231,R-ES1V23R8,S-SB3NQQ,C-YHN2RXY,MI,2021,other,1,4770.90,4770.90,0.00,57250.80,52479.90,The bill is not for a month
+232,R-H6YAPNTD,S-TPK42V,C-N8WEANT,GA,2025,one-time,4,4701.88,4701.88,0.00,14105.58,14105.58,The bill is not for a month
+233,R-8ZXKVVHZ,S-ACQE13,C-14ZKY9P,LA,2021,monthly,1,4677.30,4677.30,0.00,56127.60,56127.60,Another month was never paid
+234,R-G0EN988E,S-MGKGAG,C-7YGV6ZS,PA,2017,monthly,1,4670.40,4630.40,0.00,56524.80,56044.40,Another month was never paid
+235,R-ZFHG3B57,S-PH6HS1,C-PMFD46J,KS,2022,monthly,1,4635.65,2905.64,0.00,76387.97,68262.76,Another month was never paid
+236,R-A7EY55RF,S-G4A6W2,C-SHKWPWD,CA,2020,other,2,4631.10,4500.65,0.00,29352.12,27839.57,The bill is not for a month
+237,R-KYJ020RD,S-SE147B,C-7Q7HVRR,OK,2021,monthly,1,4590.00,4590.00,0.00,55080.00,55080.00,Another month was never paid
+238,R-3ZSVZA0H,S-G4A6W2,C-2EH2PPZ,CA,2017,other,1,4554.05,4554.05,0.00,111729.13,56474.09,The bill is not for a month
+239,R-V60XVMN4,S-AZ09KN,C-2JXVJPV,FL,2022,monthly,1,4455.00,1485.00,0.00,89100.00,66825.00,Another month was never paid
+240,R-3FWN3AVF,S-8Z0RAM,C-BQYEJRR,OH,2024,quarterly,1,4446.22,4446.22,0.00,17784.90,17784.88,"The month is above the agreement, the year is not"
+241,R-VTCH695A,S-4ZSHYY,C-A90MYDP,IN,2022,monthly,1,4410.00,4410.00,0.00,52920.00,52920.00,Another month was never paid
+242,R-7T3NAYB3,S-8Z0RAM,C-YW4SXEJ,OH,2024,quarterly,1,4374.30,4374.30,0.00,17497.20,17497.20,"The month is above the agreement, the year is not"
+243,R-ZCW8FKBS,S-HEQ6JE,C-2SZHF7Y,OH,2019,monthly,1,4370.16,4221.51,0.00,54225.72,53268.53,Another month was never paid
+244,R-358EWYDN,S-3ZNBH6,C-868Q4NY,OH,2021,semi-annually,1,4345.20,4345.20,0.00,8690.40,8690.40,"The month is above the agreement, the year is not"
+245,R-P9TX2ZV0,S-8Z0RAM,C-A2JP7PK,OH,2024,quarterly,1,4294.20,4294.20,0.00,17176.80,17176.80,"The month is above the agreement, the year is not"
+246,R-51BBH7PA,S-GD1FS2,C-TDHGPJ6,PA,2018,monthly,3,4268.44,4252.00,0.00,24857.28,24857.28,"The month is above the agreement, the year is not"
+247,R-GD6FFSF9,S-8Z0RAM,C-NGTECBH,OH,2024,quarterly,1,4261.42,4261.42,0.00,17045.70,17045.68,"The month is above the agreement, the year is not"
+248,R-W5265Y1Q,S-8Z0RAM,C-AHJR9GX,OH,2024,quarterly,1,4261.42,4261.42,0.00,17045.70,17045.68,"The month is above the agreement, the year is not"
+249,R-QHVEBJ1J,S-813VQR,C-57A22K3,NY,2023,monthly,4,4244.40,4244.40,0.00,13183.20,13138.20,"The month is above the agreement, the year is not"
+250,R-S4Q8XC6X,S-8Z0RAM,C-V3AENMT,OH,2024,quarterly,1,4243.20,4243.20,0.00,16972.80,16972.80,"The month is above the agreement, the year is not"
+251,R-MSEK5R70,S-01WDXE,C-Y256T0H,NJ,2021,,1,4187.10,4187.10,0.00,50245.20,50245.20,The bill is not for a month
+252,R-B7HDNW5R,S-8Z0RAM,C-PHT80XK,OH,2024,quarterly,1,4139.10,4139.10,0.00,16556.40,16556.40,"The month is above the agreement, the year is not"
+253,R-3BN5F97Z,S-ZK47JB,C-TDYSCQT,OR,2019,semi-annually,1,4101.30,4101.30,0.00,8202.60,8202.60,"The month is above the agreement, the year is not"
+254,R-1JKGB249,S-V6J5JS,C-J62Y6VM,MI,2022,semi-annually,1,4090.20,4090.20,0.00,8180.40,8180.40,"The month is above the agreement, the year is not"
+255,R-3XX4K8R1,S-60ZRM3,C-7GQV066,TX,2018,monthly,2,4067.20,4067.20,0.00,24403.19,24403.19,Another month was never paid
+256,R-7EWQJ91Q,S-RVQYCN,C-MKSS7PB,PR,2026,monthly,1,4050.00,4050.00,0.00,48600.00,20250.00,Another month was never paid
+257,R-JCT3M0NQ,S-RVQYCN,C-MKSS7PB,PR,2025,one-time,1,4050.00,4050.00,0.00,52650.00,52650.00,The bill is not for a month
+258,R-G0W10XRD,S-J903B8,C-YZK5G21,TX,2021,one-time,1,4000.00,4000.00,0.00,52000.00,52000.00,The bill is not for a month
+259,R-4EACEGMS,S-G4A6W2,C-VAG1C3K,CA,2017,other,1,3981.61,3981.61,0.00,47939.18,47606.14,The bill is not for a month
+260,R-9WCV50YJ,S-DHEN10,C-BD34SMY,NJ,2025,monthly,1,3978.00,3978.00,0.00,47736.00,47736.00,Another month was never paid
+261,R-HGJ8RCQP,S-MDD617,C-HT5ZFNQ,AR,2025,other,1,3956.04,3956.04,0.00,47472.48,47416.16,The bill is not for a month
+262,R-WMX5G66B,S-MDD617,C-M8KGB2B,TX,2017,other,1,3926.46,3926.46,0.00,46936.80,31273.87,The bill is not for a month
+263,R-28ZV8KZS,S-4RCH8E,C-FCB94F2,TX,2021,monthly,1,3900.00,3900.00,0.00,46800.00,46800.00,Another month was never paid
+264,R-BVT5X4W6,S-J7SW9R,C-4CRFTZ5,GA,2026,monthly,1,3893.00,2085.05,0.00,68411.40,23358.00,Another month was never paid
+265,R-JBTMVJRH,S-C299G8,C-WTXMQQ6,IL,2025,other,1,3883.88,3883.88,0.00,73920.00,46594.06,The bill is not for a month
+266,R-G4GZPMA0,S-46P0NB,C-52W81FJ,NJ,2023,monthly,5,3870.00,3870.00,0.00,9300.00,8385.50,Another month was never paid
+267,R-BXWWBPF7,S-QT7EQF,C-GSNMGRR,IL,2023,monthly,1,3855.16,3855.16,0.00,46261.91,46261.91,Another month was never paid
+268,R-5HZBYDX9,S-8Z0RAM,C-P922M9W,OH,2024,quarterly,1,3844.65,3844.65,0.00,15378.62,15378.60,"The month is above the agreement, the year is not"
+269,R-4SDQNG5Z,S-PZBQ3E,C-3MG75CA,KS,2021,monthly,1,3836.80,3836.80,0.00,46041.60,46041.60,Another month was never paid
+270,R-KHGX3DB5,S-W912HX,C-XGR9EN7,VA,2023,monthly,1,3825.00,3825.00,0.00,45900.00,45900.00,Another month was never paid
+271,R-P08H9YP7,S-7RRKMH,C-CCD00FH,NJ,2017,quarterly,1,3825.00,3825.00,0.00,15300.00,15300.00,"The month is above the agreement, the year is not"
+272,R-SGEN4BX7,S-GD1FS2,C-7YQ4PVX,CA,2018,monthly,2,3815.94,3601.80,0.00,24180.48,24180.48,"The month is above the agreement, the year is not"
+273,R-AE2JWM3F,S-G3C58J,C-8YT51DX,NY,2020,other,1,3780.00,3780.00,0.00,45187.20,44100.00,The bill is not for a month
+274,R-9EHYV08C,S-8Z0RAM,C-SDAW9RY,OH,2024,quarterly,1,3778.05,3778.05,0.00,15112.15,15112.15,"The month is above the agreement, the year is not"
+275,R-7B6TBWJB,S-GD1FS2,C-7YQ4PVX,CA,2018,monthly,2,3776.26,3564.36,0.00,23928.96,23928.96,"The month is above the agreement, the year is not"
+276,R-VC02RW55,S-15QKD8,C-RA9H14B,NY,2019,semi-annually,1,3774.60,3774.60,0.00,7549.20,7549.20,"The month is above the agreement, the year is not"
+277,R-6QYQ1ZE0,S-MDD617,C-KGTV2HJ,TX,2021,other,1,3766.50,3766.50,0.00,60294.13,45638.08,The bill is not for a month
+278,R-KHW12H9C,S-GD1FS2,C-0TMY9DP,CA,2018,monthly,1,3715.20,3246.19,0.00,50210.50,50210.50,"The month is above the agreement, the year is not"
+279,R-PW9SS7JX,S-8Z0RAM,C-XFT0R40,OH,2024,quarterly,1,3712.80,3712.80,0.00,14851.20,14851.20,"The month is above the agreement, the year is not"
+280,R-219YMYCP,S-46P0NB,C-52W81FJ,NJ,2024,monthly,3,3680.52,3680.52,0.00,15066.00,12530.20,Another month was never paid
+281,R-QNE06KMC,S-G4A6W2,C-GRKRQA3,CA,2018,other,1,3655.23,3655.23,0.00,44964.61,43880.07,The bill is not for a month
+282,R-RKFJD6AF,S-3Q3782,C-2V9QAZA,LA,2017,one-time,1,3640.00,3640.00,0.00,43680.00,43680.00,The bill is not for a month
+283,R-PE9W7G2P,S-A4A5JD,C-GX786E2,PR,2017,monthly,3,3600.00,3600.00,0.00,16200.00,16200.00,"The month is above the agreement, the year is not"
+284,R-VDK4SGAY,S-3Q3782,C-BYH0AYH,LA,2019,monthly,1,3600.00,3600.00,0.00,43200.00,43200.00,Another month was never paid
+285,R-G02NZJFS,S-G4A6W2,C-S690YET,CA,2017,other,1,3562.12,3562.12,0.00,52399.87,41707.18,The bill is not for a month
+286,R-SAJTXH6T,S-G4A6W2,C-6A8BST9,CA,2017,other,1,3557.31,3557.31,0.00,52128.79,42534.78,The bill is not for a month
+287,R-RF65GVYB,S-G4A6W2,C-6A8BST9,CA,2018,other,1,3547.65,3547.65,0.00,52125.88,42588.74,The bill is not for a month
+288,R-ZJB7M46F,S-G4A6W2,C-S690YET,CA,2019,monthly,1,3526.12,2567.04,0.00,53822.45,42471.36,Another month was never paid
+289,R-6VKDTV47,S-NARKFP,C-Q05BNAD,NC,2021,monthly,1,3520.00,3520.00,0.00,42240.00,42240.00,Another month was never paid
+290,R-MC4XGBBK,S-JD7NHM,C-CKB37E1,AZ,2019,monthly,2,3493.86,3103.26,0.00,25650.32,21438.70,Another month was never paid
+291,R-BMCHMM9G,S-RJ2482,C-GM7Q2A8,LA,2019,monthly,1,3463.20,2862.45,0.00,58357.80,50349.60,Another month was never paid
+292,R-Y7QZ398C,S-KWZV3R,C-WJ71Y7G,CA,2020,other,4,3419.28,3419.28,0.00,30358.80,30358.80,The bill is not for a month
+293,R-6WFMEEAM,S-8Z0RAM,C-BM3DRCE,OH,2024,quarterly,1,3412.65,3412.65,0.00,13650.62,13650.60,"The month is above the agreement, the year is not"
+294,R-JWV5YSX9,S-8Z0RAM,C-11NAVVT,OH,2024,quarterly,1,3412.65,3412.50,0.00,13651.20,13650.60,"The month is above the agreement, the year is not"
+295,R-RGG4NMRG,S-8Z0RAM,C-R2C4W2J,OH,2024,quarterly,1,3412.65,3412.65,0.00,13650.62,13650.60,"The month is above the agreement, the year is not"
+296,R-CWZ6V66K,S-ZK47JB,C-C1VN2CS,NY,2022,monthly,16,3389.88,640.07,0.00,8964.00,8891.18,"The month is above the agreement, the year is not"
+297,R-SDXDQJWF,S-G4A6W2,C-NDBK4T1,CA,2019,monthly,1,3375.73,2601.35,0.00,49801.82,40509.20,Another month was never paid
+298,R-7DECXSWR,S-E4BX11,C-95EV9RQ,FL,2023,monthly,1,3344.40,3344.40,0.00,40132.80,40132.80,Another month was never paid
+299,R-932Q71YY,S-KWZV3R,C-WJ71Y7G,CA,2023,other,4,3338.40,3338.40,0.00,43933.82,30880.20,The bill is not for a month
+300,R-VRZAW8XC,S-MDD617,C-7QK38YC,TX,2017,other,1,3242.56,3242.56,0.00,38909.38,38909.38,The bill is not for a month
+301,R-FDZ15H4K,S-D2T35F,C-P5NRV6J,NY,2023,monthly,3,3229.88,1286.56,0.00,20692.80,16296.14,"The month is above the agreement, the year is not"
+302,R-EBFBPY1D,S-57YX20,C-1TQHJ3B,MA,2021,one-time,1,3198.00,3198.00,0.00,38376.00,38376.00,The bill is not for a month
+303,R-0Z7W6QCW,S-8Z0RAM,C-NQHRV4Z,OH,2024,quarterly,1,3182.40,3182.40,0.00,12729.60,12729.60,"The month is above the agreement, the year is not"
+304,R-GGGPTZFK,S-8Z0RAM,C-PRP4X1T,OH,2024,quarterly,1,3182.40,3182.40,0.00,12729.60,12729.60,"The month is above the agreement, the year is not"
+305,R-XTC0C49V,S-97RADV,C-KBKA4RK,NY,2026,monthly,1,3173.80,3173.80,0.00,38085.66,15869.00,Another month was never paid
+306,R-GB64VFEA,S-E6R97H,C-24YDF52,CO,2025,monthly,1,3164.00,3164.00,0.00,38928.00,38928.00,Another month was never paid
+307,R-5MV4741P,S-W912HX,C-FA4HY2H,VA,2021,monthly,1,3150.00,3150.00,0.00,37800.00,37800.00,Another month was never paid
+308,R-H75F1W61,S-KK2PZ0,C-QW1TXK6,TX,2025,monthly,1,3150.00,2562.48,0.00,44850.24,44850.24,"The month is above the agreement, the year is not"
+309,R-K5PZ06AQ,S-G4A6W2,C-GRKRQA3,CA,2019,monthly,1,3133.05,3118.93,0.00,37766.02,37596.60,Another month was never paid
+310,R-D67HYFMC,S-D2T35F,C-S4BDG16,PA,2024,monthly,1,3120.00,3120.00,0.00,37036.87,37036.87,Another month was never paid
+311,R-HXHA5RCJ,S-NQWGAV,C-N4QAGQN,WI,2017,monthly,2,3120.00,3120.00,0.00,18720.00,18720.00,Another month was never paid
+312,R-T0QZM2S0,S-BTDJN3,C-JWVE76S,TX,2023,monthly,1,3102.50,3102.50,0.00,37230.00,36299.26,Another month was never paid
+313,R-B8PMMA8J,S-H905YE,C-Y0P2PSG,AK,2017,monthly,1,3080.00,3080.00,0.00,36960.00,36960.00,Another month was never paid
+314,R-QERPJXSP,S-D2T35F,C-S6J1HPN,DC,2024,monthly,1,3079.72,2411.98,0.00,44969.47,39856.62,"The month is above the agreement, the year is not"
+315,R-EAMQ7X1M,S-TVE0XC,C-EBH68SP,IN,2025,monthly,1,3060.00,3060.00,0.00,36720.00,36414.00,Another month was never paid
+316,R-EMV3SNK0,S-CP0PWD,C-SDZFMSG,GA,2018,monthly,1,3015.00,2655.83,0.00,654254.06,649154.01,"The month is above the agreement, the year is not"
+317,R-ZKD2D3HX,S-PC43DN,C-S6M6T78,OK,2023,monthly,1,2996.75,2996.75,0.00,35960.98,35960.98,Another month was never paid
+318,R-3J3XBYT0,S-G4A6W2,C-TKE97YB,CA,2022,monthly,1,2950.64,2420.17,0.00,41773.32,41773.32,Another month was never paid
+319,R-7FRP332G,S-BZHHFN,C-EE7AVY9,NC,2023,monthly,1,2920.00,2920.00,0.00,35040.00,35040.00,Another month was never paid
+320,R-9N9BM36F,S-MDD617,C-R3XNFVV,MO,2023,other,1,2919.88,2919.88,0.00,88452.00,88452.00,The bill is not for a month
+321,R-5EQXBMV0,S-A2XR9P,C-6T2TEVZ,OH,2025,other,1,2916.60,2916.60,0.00,51332.16,46665.60,The bill is not for a month
+322,R-439WXH32,S-52DB5W,C-NFEZTZ7,OK,2022,monthly,1,2893.50,2893.50,0.00,34722.00,34722.00,Another month was never paid
+323,R-36Y30TC8,S-15QKD8,C-0WD3235,NY,2025,monthly,2,2876.40,2876.40,0.00,17258.40,17258.40,Another month was never paid
+324,R-6MFG956B,S-8Z0RAM,C-PH1MX54,OH,2024,quarterly,1,2871.38,2871.37,0.00,11485.50,11485.50,"The month is above the agreement, the year is not"
+325,R-83YMPV3Z,S-W67WE9,C-YF3FVGD,PA,2022,one-time,1,2870.00,2870.00,0.00,34440.00,28700.00,The bill is not for a month
+326,R-QJ8Z4YET,S-D2T35F,C-RJV4ATM,MA,2022,monthly,4,2856.82,511.64,0.00,15606.00,12226.90,"The month is above the agreement, the year is not"
+327,R-7KKAN9AA,S-8Z0RAM,C-EXMNXT3,OH,2024,quarterly,1,2843.88,2843.88,0.00,11375.52,11375.52,"The month is above the agreement, the year is not"
+328,R-R038QAXA,S-8Z0RAM,C-G8XN7M6,OH,2024,quarterly,1,2843.88,2843.76,0.00,11376.00,11375.52,"The month is above the agreement, the year is not"
+329,R-WEH24KRW,S-8Z0RAM,C-3TZP80Z,OH,2024,quarterly,1,2843.88,2843.88,0.00,11375.52,11375.52,"The month is above the agreement, the year is not"
+330,R-TMEB3GD4,S-MDD617,C-JCX6BCN,TX,2017,other,1,2822.24,2822.24,0.00,47964.00,34137.50,The bill is not for a month
+331,R-EHPZDHA6,S-1BQK96,C-V7PEG4Q,TN,2025,monthly,1,2797.35,2797.35,0.00,33568.20,33568.20,Another month was never paid
+332,R-29GKHGQJ,S-8Z0RAM,C-8NMMWHA,OH,2024,quarterly,1,2759.40,2759.40,0.00,11037.60,11037.60,"The month is above the agreement, the year is not"
+333,R-W22CS7EY,S-MDD617,C-CRGWRFG,OK,2020,other,1,2747.20,2747.20,0.00,32966.35,29120.31,The bill is not for a month
+334,R-6BRGSJ6S,S-MDD617,C-CZQANV7,TX,2017,other,1,2731.45,2731.45,0.00,44876.16,32777.40,The bill is not for a month
+335,R-P39DS25X,S-MDD617,C-7QK38YC,TX,2017,other,1,2728.33,2728.33,0.00,41229.79,32258.76,The bill is not for a month
+336,R-AV9MVYTE,S-G4A6W2,C-D0VD8W3,CA,2017,other,1,2722.47,2722.47,0.00,46934.21,32550.92,The bill is not for a month
+337,R-GVJ18W43,S-MS87Z5,C-X9DFQ4S,FL,2021,monthly,1,2720.00,2720.00,0.00,32640.00,16320.00,Another month was never paid
+338,R-VXBN6YHD,S-G4A6W2,C-JQC6T6S,CA,2020,monthly,2,2705.96,2705.96,0.00,17188.20,16441.37,Another month was never paid
+339,R-KXQEE2PJ,S-N0VHY2,C-T2C8TV5,NY,2026,monthly,1,2700.00,2700.00,0.00,32400.00,13500.00,Another month was never paid
+340,R-MNM79D94,S-G4A6W2,C-34CT6RQ,CA,2018,other,1,2696.09,2696.09,0.00,25019.93,22376.22,The bill is not for a month
+341,R-P3P928KQ,S-7TJSPJ,C-CDVETNN,TN,2020,monthly,1,2683.85,2683.84,0.00,32206.27,32206.20,Another month was never paid
+342,R-HN5ANVAS,S-BBJBBV,C-EVJJ4FY,AZ,2024,monthly,1,2680.00,2680.00,0.00,32239.20,32160.00,Another month was never paid
+343,R-R803FSJ5,S-G4A6W2,C-S690YET,CA,2020,other,2,2669.01,2669.01,0.00,67877.46,35194.16,The bill is not for a month
+344,R-F6XDGDXA,S-G4A6W2,C-TM1EM40,CA,2023,other,8,2660.61,2660.61,0.00,11464.06,7094.80,The bill is not for a month
+345,R-3A6B1ZV4,S-GD1FS2,C-6TEDBV0,CA,2018,monthly,1,2655.18,2160.92,0.00,37793.30,37255.22,Another month was never paid
+346,R-R3PGGA60,S-MDD617,C-T5CGW73,TX,2017,other,1,2641.05,2641.05,0.00,34336.51,31810.38,The bill is not for a month
+347,R-0FEC6KA8,S-15QKD8,C-9YJRV4R,NY,2025,monthly,2,2610.00,2610.00,0.00,15660.00,15660.00,Another month was never paid
+348,R-N50QBTMJ,S-15QKD8,C-D8PQT88,NY,2025,monthly,2,2610.00,2610.00,0.00,15660.00,15660.00,Another month was never paid
+349,R-639WWZGP,S-8Z0RAM,C-EY9EFEP,OH,2024,quarterly,1,2602.42,2602.42,0.00,10409.70,10409.68,"The month is above the agreement, the year is not"
+350,R-FWKPF85E,S-4RCH8E,C-5R8962Y,TX,2020,quarterly,1,2565.00,2565.00,0.00,297540.00,297540.00,"The month is above the agreement, the year is not"
+351,R-3KBSFGXY,S-KWZV3R,C-WJ71Y7G,CA,2021,other,3,2556.30,2556.30,0.00,30773.52,30626.64,The bill is not for a month
+352,R-E0GD2N8N,S-TK1SKD,C-N9TWKCK,MI,2025,monthly,1,2550.00,2018.75,0.00,36975.00,30600.00,Another month was never paid
+353,R-0AEM8P2J,S-G4A6W2,C-2FZS4N9,CA,2024,other,6,2516.52,2516.52,0.00,12918.54,10573.55,The bill is not for a month
+354,R-41HHRHDY,S-4Q1XR0,C-Y3ZR17E,MN,2024,monthly,1,2499.50,2499.50,0.00,29994.00,29994.00,Another month was never paid
+355,R-B31XP3K0,S-ZXSZJK,C-1WED9WV,NY,2017,other,1,2492.62,2492.62,0.00,29911.50,29911.50,The bill is not for a month
+356,R-VCXA1942,S-ZXSZJK,C-1WED9WV,NY,2018,monthly,1,2492.62,2492.61,0.00,29911.50,29911.44,Another month was never paid
+357,R-AT97WXMW,S-MDD617,C-106K2GE,TX,2017,other,1,2466.76,2466.76,0.00,80028.00,29598.85,The bill is not for a month
+358,R-887KTQP5,S-57YX20,C-6G5JX7H,PA,2017,monthly,9,2430.18,199.62,0.00,6282.92,6212.72,"The month is above the agreement, the year is not"
+359,R-BK38CJB5,S-3Q3782,C-BEJD1C4,LA,2017,one-time,1,2427.30,2427.30,0.00,29127.60,29127.60,The bill is not for a month
+360,R-YBWFMA32,S-GD1FS2,C-MGHXVE8,CA,2018,monthly,1,2413.80,2051.55,0.00,33312.60,31418.18,Another month was never paid
+361,R-20JYY0NA,S-52DB5W,C-XJ307QX,OK,2022,monthly,1,2412.00,2412.00,0.00,28944.00,28944.00,Another month was never paid
+362,R-AB25KVRR,S-GD1FS2,C-W6CD1H7,CA,2018,monthly,1,2402.85,2240.90,0.00,30777.60,27779.61,Another month was never paid
+363,R-DQ4J83V9,S-P6NZV8,C-KVZXZFW,KS,2025,quarterly,1,2400.00,2400.00,0.00,9600.00,9600.00,"The month is above the agreement, the year is not"
+364,R-YRT6V333,S-DG59SN,C-2SPHPW6,CO,2019,monthly,3,2400.00,2400.00,0.00,9600.00,9600.00,Another month was never paid
+365,R-5VG5SNRH,S-NKMM1Q,C-G6WFHND,MA,2021,quarterly,1,2394.00,2394.00,0.00,9576.00,9576.00,"The month is above the agreement, the year is not"
+366,R-JKHY1W6F,S-VZQHDT,C-6A4R59Y,PA,2023,monthly,1,2394.00,2394.00,0.00,28728.00,28728.00,Another month was never paid
+367,R-PV70GQ23,S-VN55GP,C-BECGWNB,MS,2017,other,1,2392.92,2392.92,0.00,44010.00,28491.04,The bill is not for a month
+368,R-9Y28GQF0,S-9FPV55,C-X9NFNNW,MA,2024,monthly,16,2392.00,1503.00,0.00,5382.00,4485.00,Another month was never paid
+369,R-K9D2AHHJ,S-KER610,C-BE4P2V1,TX,2025,monthly,1,2380.00,2380.00,0.00,28560.00,28560.00,"The month is above the agreement, the year is not"
+370,R-KVYCXMZE,S-MWJ7RJ,C-9NC4CNB,CT,2026,monthly,1,2377.80,2377.80,0.00,28533.60,11889.00,Another month was never paid
+371,R-VHKBZ1BQ,S-4Q1XR0,C-JMN6RXV,MN,2019,monthly,1,2362.50,2362.50,0.00,28350.00,28350.00,Another month was never paid
+372,R-AXH5AWVF,S-E4BX11,C-6RM0997,FL,2021,monthly,1,2351.52,2351.52,0.00,28218.24,28218.24,Another month was never paid
+373,R-GR14CHQX,S-3ZNBH6,C-Q33E2FC,OH,2021,semi-annually,1,2343.00,2343.00,0.00,4686.00,4686.00,"The month is above the agreement, the year is not"
+374,R-08K91BKE,S-2P1VSN,C-QA15035,LA,2018,monthly,2,2327.62,2327.62,0.00,106111.84,105529.94,"The month is above the agreement, the year is not"
+375,R-R3W7DEJW,S-NKMM1Q,C-F7NPXYD,MA,2023,quarterly,1,2311.20,2311.20,0.00,9244.80,9244.80,"The month is above the agreement, the year is not"
+376,R-TD1GNF5C,S-G4A6W2,C-01HVTKP,CA,2018,monthly,2,2304.08,1374.46,0.00,19402.18,13831.26,Another month was never paid
+377,R-13G67DXB,S-NKMM1Q,C-G6WFHND,MA,2023,quarterly,1,2301.60,2301.60,0.00,9206.40,9206.40,"The month is above the agreement, the year is not"
+378,R-EGWERH8E,S-ZK47JB,C-C1VN2CS,NY,2022,monthly,7,2287.83,218.16,0.00,7470.00,6427.36,Another month was never paid
+379,R-K2PS4EV5,S-KWZV3R,C-A7TVJX0,KS,2021,other,1,2277.27,2277.27,0.00,54545.40,54545.40,The bill is not for a month
+380,R-H03V9PY4,S-P60014,C-NQX76FG,TX,2023,one-time,1,2263.50,2263.50,1039.50,4275.00,5314.50,More was paid than agreed for the whole year
+381,R-AY701BDR,S-W39EJS,C-E6VN2FV,MO,2021,semi-annually,1,2250.00,2250.00,0.00,4500.00,4500.00,"The month is above the agreement, the year is not"
+382,R-CATZSTW3,S-52DB5W,C-N3XHFZE,OK,2022,monthly,1,2250.00,2250.00,0.00,27000.00,24750.00,Another month was never paid
+383,R-P3V9HHMY,S-ZHC0GN,C-3K6T3RK,PR,2025,monthly,1,2250.00,2250.00,0.00,27000.00,27000.00,Another month was never paid
+384,R-FN4XZMN8,S-YS5PNF,C-51XXZV8,NY,2017,monthly,23,2248.61,477.27,0.00,11035.15,11035.15,Another month was never paid
+385,R-EYZ1MM89,S-MDD617,C-BYS0Q0K,TX,2020,other,1,2217.54,2217.54,0.00,31196.88,19927.67,The bill is not for a month
+386,R-D9J04MBA,S-KWZV3R,C-7QK38YC,TX,2018,other,1,2199.92,2199.92,0.00,27206.11,26412.99,The bill is not for a month
+387,R-N94S2P58,S-GD1FS2,C-4F4T1GW,CA,2018,monthly,2,2188.52,1789.08,0.00,15527.74,14640.70,"The month is above the agreement, the year is not"
+388,R-3WRR65WW,S-4Q1XR0,C-KB3A170,MN,2024,monthly,1,2186.02,2186.02,0.00,26232.12,26232.12,Another month was never paid
+389,R-RNERCN2P,S-3PBCKJ,C-3WEEAA4,ND,2020,monthly,1,2179.80,2179.80,0.00,26157.60,26157.60,Another month was never paid
+390,R-8VR0X9F2,S-GEY8CP,C-ZCZAVY8,IL,2018,monthly,1,2177.60,2177.60,0.00,26131.20,26131.20,Another month was never paid
+391,R-D0337HJE,S-6EJZ5F,C-YECAJA0,OK,2017,quarterly,1,2160.00,2160.00,0.00,8640.00,8640.00,"The month is above the agreement, the year is not"
+392,R-ZVZ3Z3S4,S-Y5XAJ1,C-6D2TF9J,FL,2020,monthly,2,2157.98,2157.98,0.00,15242.68,15242.68,"The month is above the agreement, the year is not"
+393,R-XPW0WRGT,S-GD1FS2,C-RVK21V7,CA,2018,monthly,1,2145.60,1828.32,0.00,29554.56,27927.24,Another month was never paid
+394,R-BFEK8DTN,S-2M9FW3,C-PA35R9R,PA,2025,monthly,1,2145.13,2145.12,0.00,25741.64,25741.64,Another month was never paid
+395,R-AMQSBX7Z,S-3ZNBH6,C-V2QZTWG,OH,2021,semi-annually,1,2142.00,2080.80,0.00,4406.40,4284.00,"The month is above the agreement, the year is not"
+396,R-XYD8G6YY,S-54C88Q,C-QBGQVK5,IN,2017,monthly,1,2135.15,2135.15,0.00,25621.85,23486.65,Another month was never paid
+397,R-S47B137H,S-KK2PZ0,C-DXVDEG1,CO,2023,monthly,2,2132.80,1849.60,0.00,28992.00,27384.15,Another month was never paid
+398,R-KSYKGPEN,S-9NKJVP,C-DJVVRNR,VA,2020,one-time,1,2125.00,2125.00,0.00,33858.90,33858.90,The bill is not for a month
+399,R-YQ10JS88,S-G4A6W2,C-K30937T,CA,2017,monthly,1,2114.91,2104.23,0.00,25509.50,25509.30,Another month was never paid
+400,R-A11P6VJK,S-C299G8,C-3SNMW5M,IL,2017,monthly,2,2112.00,2112.00,0.00,12672.00,12672.00,Another month was never paid
+401,R-8PYJ77AZ,S-9NKJVP,C-DJVVRNR,VA,2022,one-time,1,2082.50,2082.50,0.00,24990.00,24990.00,The bill is not for a month
+402,R-JFY6RXEK,S-GD1FS2,C-67GCF89,MD,2018,monthly,1,2080.00,2079.99,0.00,24960.10,24960.00,Another month was never paid
+403,R-DSMEKJFJ,S-PH6HS1,C-WAXZ7GS,KS,2022,monthly,1,2076.51,563.07,0.00,43079.42,28699.66,Another month was never paid
+404,R-YQYETM1T,S-RQ375Y,C-3H8ENME,MT,2021,monthly,1,2044.31,1489.42,0.00,31190.40,24567.90,Another month was never paid
+405,R-GB8YM9Y1,S-DFBR2X,C-BC9J2WJ,IN,2022,monthly,1,2030.00,2030.00,0.00,24360.00,24360.00,Another month was never paid
+406,R-WTW7KQKE,S-4Q1XR0,C-XNKEJWJ,MN,2024,monthly,1,2027.66,2027.66,0.00,24289.20,24289.20,Another month was never paid
+407,R-7WGT1KWY,S-MDD617,C-XX2STPS,MO,2020,other,1,2025.00,2025.00,0.00,48600.00,23490.00,The bill is not for a month
+408,R-8Y0XFN2Z,S-TJ4NZ3,C-EK3ET52,AZ,2017,monthly,1,2025.00,2025.00,0.00,24300.00,24300.00,Another month was never paid
+409,R-AMVHF66C,S-MDD617,C-XX2STPS,MO,2021,other,1,2025.00,2025.00,0.00,44550.00,20250.00,The bill is not for a month
+410,R-V4MX0XDK,S-35Y1RT,C-JRAZ0X7,AR,2022,other,1,2022.57,2022.57,0.00,24270.95,24270.95,The bill is not for a month
+411,R-JTNT1S50,S-9FPV55,C-FBVK7Y0,NY,2023,monthly,14,1983.00,1983.00,0.00,6330.24,6031.24,Another month was never paid
+412,R-0841P5MZ,S-PC43DN,C-1FS2MDW,KS,2023,monthly,1,1974.00,1974.00,0.00,23688.00,23688.00,Another month was never paid
+413,R-MK7MC8NG,S-G4A6W2,C-TN45MX3,CA,2021,other,1,1965.14,1965.14,0.00,30870.05,23128.38,The bill is not for a month
+414,R-RYSDKY0Z,S-S3X27R,C-V3Z2TTR,NY,2017,monthly,1,1962.00,1962.00,0.00,23544.00,23544.00,Another month was never paid
+415,R-86Y5Q1S8,S-PC43DN,C-1FS2MDW,KS,2021,monthly,1,1925.00,1050.00,0.00,33600.00,21175.00,Another month was never paid
+416,R-HD398KWV,S-RSYM77,C-XABP4J7,LA,2019,one-time,2,1924.63,1924.63,0.00,11547.83,11547.83,The bill is not for a month
+417,R-F9P1DC6V,S-C299G8,C-HJZ7YSK,IL,2017,monthly,2,1919.86,1919.86,0.00,11519.16,11519.16,Another month was never paid
+418,R-K7HDRGSC,S-KDE6Y6,C-JSFV2M8,NY,2018,one-time,1,1908.27,1908.27,0.00,22899.24,22899.24,The bill is not for a month
+419,R-D52BFP96,S-H49FEW,C-SMYE0SH,NY,2022,monthly,1,1890.00,1890.00,0.00,22680.00,22680.00,Another month was never paid
+420,R-SBXF1AND,S-9FPV55,C-X9NFNNW,MA,2025,monthly,29,1870.50,930.00,0.00,3924.00,3730.50,Another month was never paid
+421,R-111V5EN5,S-G4A6W2,C-2THXW9R,CA,2018,other,2,1864.34,1846.05,0.00,11405.23,10787.19,The bill is not for a month
+422,R-BHVYVJSJ,S-97RADV,C-CSGHP7Y,NY,2022,monthly,3,1860.00,1860.00,0.00,7440.00,7440.00,Another month was never paid
+423,R-NHAH4MK7,S-MDD617,C-BYS0Q0K,TX,2021,other,1,1858.99,1858.99,0.00,33925.18,26655.44,The bill is not for a month
+424,R-JF1K0K8C,S-6D49BE,C-BVGV13V,CA,2025,monthly,1,1836.00,1836.00,0.00,22032.00,22032.00,Another month was never paid
+425,R-MHDYPGCX,S-4Q1XR0,C-KTDR550,MN,2024,monthly,1,1832.00,1832.00,0.00,21984.00,21984.00,Another month was never paid
+426,R-NR6PGZNS,S-4Q1XR0,C-KTDR550,MN,2024,monthly,1,1832.00,1832.00,0.00,21984.00,21984.00,Another month was never paid
+427,R-HQ6WMY35,S-G4A6W2,C-V771QTN,CA,2018,monthly,1,1829.00,1770.65,0.00,22648.25,21958.80,Another month was never paid
+428,R-N5QA37WD,S-7RRKMH,C-AGZZ3SZ,NJ,2018,semi-annually,1,1827.48,1827.48,0.00,3654.97,3654.96,"The month is above the agreement, the year is not"
+429,R-9C6AN3SC,S-G4A6W2,C-MGHXVE8,CA,2020,monthly,2,1827.40,1645.49,0.00,13147.27,11452.12,Another month was never paid
+430,R-GRQ6NKZV,S-G4A6W2,C-1Q4QPVK,CA,2017,other,1,1820.62,1820.62,0.00,22238.21,21768.16,The bill is not for a month
+431,R-YEEGK0X7,S-G4A6W2,C-263MN6X,CA,2017,other,1,1795.44,1795.44,0.00,21576.38,21467.62,The bill is not for a month
+432,R-JD4NW64Z,S-FXQ4DD,C-8CVYTX3,CO,2020,monthly,4,1792.00,1664.00,0.00,6144.00,5376.00,Another month was never paid
+433,R-352M785J,S-GD1FS2,C-QFTVHF6,NJ,2018,monthly,1,1784.48,1784.48,0.00,21413.76,21413.76,Another month was never paid
+434,R-60BAE1V1,S-G4A6W2,C-7QTZV6F,CA,2017,other,1,1781.06,1781.06,0.00,22962.96,21296.44,The bill is not for a month
+435,R-ENMYPGCF,S-GD1FS2,C-6RD1M5S,CA,2018,monthly,2,1778.60,1478.10,0.00,19180.80,19180.80,Another month was never paid
+436,R-ZQM86PFC,S-G4A6W2,C-HWSDFMT,CA,2017,other,1,1767.90,1767.90,0.00,21536.71,21137.24,The bill is not for a month
+437,R-ZVT4RGVJ,S-J7SW9R,C-MAHY597,LA,2026,monthly,1,1760.00,1760.00,0.00,22880.00,10560.00,Another month was never paid
+438,R-6RDSZPY7,S-JD7NHM,C-4G56PBK,AZ,2019,one-time,1,1759.50,1759.50,0.00,21114.00,20569.20,The bill is not for a month
+439,R-11M3D9QS,S-C299G8,C-2MWYASM,IL,2018,other,5,1756.96,1756.96,0.00,4723.97,4301.21,The bill is not for a month
+440,R-SP8ZBP30,S-DHEN10,C-NW928C8,NY,2020,monthly,1,1755.00,1215.00,0.00,20655.00,17720.10,"The month is above the agreement, the year is not"
+441,R-9HTNC066,S-G4A6W2,C-ENXZ2Z6,CA,2018,other,2,1753.46,1724.36,0.00,10869.50,10525.48,The bill is not for a month
+442,R-234S02R3,S-G4A6W2,C-35EM477,CA,2018,other,2,1753.44,1728.55,0.00,10818.79,10531.94,The bill is not for a month
+443,R-A7N1N4F9,S-FYNRRF,C-3PEJBR2,UT,2022,monthly,2,1715.99,1715.99,0.00,20591.90,20591.88,Another month was never paid
+444,R-QPFJ2Q85,S-ZHC0GN,C-BM3D157,PR,2025,monthly,1,1710.00,1710.00,0.00,20520.00,20520.00,Another month was never paid
+445,R-49TVE79W,S-PH6HS1,C-5YJ1WVJ,KS,2022,monthly,1,1709.82,1106.84,0.00,27753.60,24299.38,Another month was never paid
+446,R-BBEXJY7C,S-MDD617,C-3XR5XP3,MO,2017,other,1,1700.00,1700.00,0.00,30888.00,20400.00,The bill is not for a month
+447,R-FDHV17FZ,S-MDD617,C-3XR5XP3,MO,2019,other,1,1700.00,1700.00,0.00,30888.00,20400.00,The bill is not for a month
+448,R-1ZH74SG8,S-GD1FS2,C-5JP8BXM,CA,2018,monthly,2,1672.14,1669.74,0.00,10047.30,10047.30,"The month is above the agreement, the year is not"
+449,R-5TTY55C8,S-ABTX6R,C-FK5DAVP,NM,2023,monthly,1,1669.50,1669.50,0.00,18315.00,16695.00,Another month was never paid
+450,R-NCYCS5TB,S-GSHMPG,C-5YKNKDT,MN,2024,monthly,5,1650.00,1650.00,0.00,3960.00,3960.00,Another month was never paid
+451,R-1VR18EK6,S-90N9JT,C-00MAQGW,IL,2019,monthly,1,1645.00,1645.00,0.00,19740.00,19740.00,Another month was never paid
+452,R-SYHMCHD1,S-C9BA6K,C-B02B5KG,IN,2019,monthly,1,1636.24,1636.24,0.00,19634.83,19634.83,Another month was never paid
+453,R-70GYGNDW,S-4Q1XR0,C-XTPMCFD,MN,2019,monthly,1,1628.82,1628.82,0.00,19545.84,19545.84,Another month was never paid
+454,R-R0D322BT,S-VW24M7,C-KVHSTVF,GA,2017,monthly,2,1626.74,1626.74,0.00,9760.48,7320.35,Another month was never paid
+455,R-2APAKM0J,S-8EB1YA,C-VMYTS07,LA,2022,monthly,1,1620.00,1620.00,0.00,19440.00,19440.00,Another month was never paid
+456,R-9KFD3C8E,S-K8NM13,C-5FETH9C,OK,2024,one-time,1,1620.00,1620.00,0.00,38880.00,38880.00,The bill is not for a month
+457,R-NFB5X97K,S-CP0PWD,C-47GQCEA,MD,2025,monthly,1,1620.00,1620.00,0.00,19440.00,19440.00,Another month was never paid
+458,R-EGPSXFGT,S-VW24M7,C-KVHSTVF,GA,2017,monthly,2,1615.86,1615.86,0.00,9695.10,7271.35,Another month was never paid
+459,R-3X190KPP,S-FRP15M,C-3MG75CA,KS,2022,monthly,2,1600.00,1600.00,0.00,9600.00,9600.00,Another month was never paid
+460,R-MDGTQB8A,S-YS5PNF,C-51XXZV8,NY,2017,monthly,11,1589.83,332.85,0.00,16818.15,12580.11,"The month is above the agreement, the year is not"
+461,R-Y2R6AN1G,S-HXANN3,C-9DFJXJY,NH,2018,monthly,3,1589.19,1145.98,0.00,7874.74,7874.74,"The month is above the agreement, the year is not"
+462,R-5GXZYPES,S-G4A6W2,C-VPKB4Y6,CA,2017,other,1,1583.16,1583.16,0.00,19507.97,18930.16,The bill is not for a month
+463,R-A70Q0CM1,S-NCGT0B,C-1A77KV8,FL,2022,monthly,2,1580.40,1580.40,0.00,9482.40,9482.40,Another month was never paid
+464,R-0HECQXBT,S-G4A6W2,C-5WJGMBV,CA,2018,other,1,1578.86,1578.86,0.00,19569.22,18953.94,The bill is not for a month
+465,R-HBVWT9V9,S-G4A6W2,C-7QTZV6F,CA,2019,monthly,1,1578.86,1238.54,0.00,23030.11,18876.24,Another month was never paid
+466,R-PTTGXDS8,S-G4A6W2,C-7QTZV6F,CA,2018,other,1,1578.86,1578.86,0.00,19338.24,18953.94,The bill is not for a month
+467,R-VTR3B7K9,S-G4A6W2,C-5WJGMBV,CA,2019,monthly,1,1578.86,1219.29,0.00,23261.18,18876.24,Another month was never paid
+468,R-Y0HWW4TQ,S-FRP15M,C-6CBNVY0,KS,2021,monthly,1,1560.00,1560.00,0.00,18720.00,18720.00,Another month was never paid
+469,R-8SYT3CG2,S-G4A6W2,C-VBPPTME,CA,2021,monthly,2,1553.41,1112.05,0.00,11968.70,9311.71,Another month was never paid
+470,R-5HWXZE59,S-9FPV55,C-WS83AXT,MA,2022,monthly,30,1546.97,1117.59,0.00,4854.53,4131.10,Another month was never paid
+471,R-7HMJB2V2,S-PH6HS1,C-EPCN04J,KS,2022,monthly,1,1543.86,1274.43,0.00,21759.46,21551.62,Another month was never paid
+472,R-HM0YB0DP,S-VW24M7,C-KVHSTVF,GA,2017,monthly,2,1542.76,1542.76,0.00,9256.50,6942.40,Another month was never paid
+473,R-KSNV0ESD,S-4Q1XR0,C-SDQV95C,MN,2024,monthly,1,1540.01,1540.01,0.00,18480.00,18480.00,Another month was never paid
+474,R-Y4YXHPN6,S-4Q1XR0,C-8X5C8QZ,MN,2024,monthly,1,1540.00,1540.00,0.00,18480.00,18480.00,Another month was never paid
+475,R-5MBNB4XX,S-YS5PNF,C-ZYQKENN,OH,2021,monthly,1,1539.00,1539.00,0.00,18468.00,18468.00,Another month was never paid
+476,R-KEGNM98Q,S-G4A6W2,C-Y9Z3PDP,CA,2021,other,1,1531.80,1531.80,0.00,140764.90,110331.36,The bill is not for a month
+477,R-PB83HYQZ,S-VA439B,C-DZGC1JX,FL,2022,monthly,1,1530.00,1530.00,0.00,18360.00,18360.00,Another month was never paid
+478,R-TCPFB9AB,S-GEY8CP,C-ZCZAVY8,IL,2023,monthly,1,1524.00,1524.00,0.00,18288.00,18288.00,Another month was never paid
+479,R-VF38RZBV,S-VW24M7,C-KVHSTVF,GA,2017,monthly,2,1507.32,1507.32,0.00,9043.93,6782.95,Another month was never paid
+480,R-5QD33459,S-ZK47JB,C-DQJZH5S,NC,2021,monthly,1,1490.63,1490.63,0.00,17887.61,17887.56,Another month was never paid
+481,R-BCTD593Z,S-3ZNBH6,C-KC8YTVS,OH,2021,semi-annually,1,1489.20,1489.20,0.00,2978.40,2978.40,"The month is above the agreement, the year is not"
+482,R-MDBZDT70,S-MDD617,C-3XR5XP3,MO,2020,other,1,1487.50,1487.50,0.00,27027.00,17850.00,The bill is not for a month
+483,R-G2CEV75N,S-DHEN10,C-GDSH3E3,NY,2025,monthly,1,1485.00,1485.00,0.00,10395.00,10395.00,Another month was never paid
+484,R-B3B8J7KT,S-G4A6W2,C-FTRE4J9,CA,2019,monthly,1,1456.29,877.72,0.00,24418.85,16257.00,Another month was never paid
+485,R-NVEWFW08,S-D2T35F,C-1DEYEC2,NY,2024,monthly,1,1452.15,1448.62,0.00,17468.22,17468.22,"The month is above the agreement, the year is not"
+486,R-517YSV5J,S-4B0XJS,C-NXBFN7F,MI,2025,monthly,1,1449.17,1449.17,0.00,17390.70,17390.70,Another month was never paid
+487,R-E98WGRPE,S-MDD617,C-BYS0Q0K,TX,2020,other,1,1443.58,1443.58,0.00,20288.88,17313.48,The bill is not for a month
+488,R-GR9JK409,S-2W4H4S,C-2TZG9HH,CA,2020,monthly,2,1440.00,1440.00,0.00,8640.00,8640.00,Another month was never paid
+489,R-A5BHRQBZ,S-9FPV55,C-FBVK7Y0,NY,2025,monthly,10,1435.00,1435.00,0.00,5538.96,4831.46,Another month was never paid
+490,R-54BJTKE3,S-JD7NHM,C-CGZ0ZEZ,AZ,2021,one-time,1,1422.00,1422.00,0.00,24367.39,17064.00,The bill is not for a month
+491,R-E9YAENSR,S-D2T35F,C-610H9MK,PA,2019,monthly,1,1415.21,1389.85,0.00,17286.80,17101.05,Another month was never paid
+492,R-YKMJQ9D2,S-C9BA6K,C-R4Z7GT1,KS,2018,monthly,1,1410.00,1410.00,0.00,16920.00,16920.00,Another month was never paid
+493,R-PHJHXEAE,S-7RRKMH,C-CCD00FH,NJ,2018,quarterly,1,1402.50,1402.50,0.00,5610.00,5610.00,"The month is above the agreement, the year is not"
+494,R-2WSZMJNV,S-NQ8V4W,C-QVD77M0,KS,2023,monthly,1,1400.00,1400.00,0.00,16800.00,16800.00,Another month was never paid
+495,R-KPG9VKNV,S-T48EDQ,C-7GRXPRP,CA,2021,one-time,1,1400.00,1400.00,0.00,16800.00,16800.00,The bill is not for a month
+496,R-QX8ZGW9S,S-DFBR2X,C-BC9J2WJ,IN,2018,monthly,1,1400.00,1400.00,1400.00,16800.00,18200.00,More was paid than agreed for the whole year
+497,R-WGAC465V,S-VW24M7,C-KVHSTVF,GA,2017,monthly,2,1391.02,1391.02,0.00,8346.15,6259.59,Another month was never paid
+498,R-9V7GB934,S-15QKD8,C-S4FKNN7,NY,2017,quarterly,1,1389.60,1389.60,0.00,5558.40,5558.40,"The month is above the agreement, the year is not"
+499,R-GN1YN8V0,S-9FPV55,C-9V2GGDE,MA,2022,monthly,6,1387.20,994.74,0.00,6621.70,5254.40,Another month was never paid
+500,R-EEJTA12B,S-G4A6W2,C-WVMKHSR,CA,2020,monthly,1,1384.98,1344.36,0.00,17107.20,17107.20,Another month was never paid
+501,R-025DHATZ,S-JD7NHM,C-H617F61,AZ,2020,monthly,1,1371.60,1363.20,0.00,16559.96,16559.96,"The month is above the agreement, the year is not"
+502,R-Q9KQ0FC3,S-W90BTV,C-CRGWRFG,OK,2024,other,1,1369.78,1369.78,0.00,16437.40,16437.36,The bill is not for a month
+503,R-9E19Z0G6,S-N6ZTX6,C-8QE5M6K,AZ,2017,monthly,1,1360.00,1360.00,0.00,19440.00,12000.00,Another month was never paid
+504,R-T4J1766S,S-SZEEP8,C-MYTMWA3,PR,2018,monthly,1,1360.00,1360.00,0.00,16320.00,15488.48,Another month was never paid
+505,R-7FWSDBFS,S-G4A6W2,C-JQC6T6S,CA,2017,other,1,1354.08,1354.08,0.00,32367.60,16190.14,The bill is not for a month
+506,R-BBH9NP7Q,S-RPM1AD,C-07T66K8,GA,2024,monthly,1,1350.00,1350.00,0.00,16200.00,16200.00,Another month was never paid
+507,R-SHSZNRQ9,S-P6TZ85,C-HFH32E8,IL,2024,monthly,1,1350.00,1350.00,0.00,16200.00,16200.00,Another month was never paid
+508,R-XV1TJEZC,S-VN55GP,C-HDWC41P,MS,2019,monthly,1,1350.00,675.00,0.00,24300.00,24300.00,Another month was never paid
+509,R-4PBQSC70,S-G4A6W2,C-PS7MXWS,CA,2021,other,1,1347.90,1347.90,0.00,18516.86,17245.02,The bill is not for a month
+510,R-WV431ECV,S-2N55R8,C-KGMEZME,AL,2025,monthly,1,1340.50,1340.50,0.00,16086.00,16086.00,Another month was never paid
+511,R-AWCTVN8R,S-VJWNT6,C-8Z59GWG,CO,2024,monthly,1,1336.55,1336.55,0.00,16038.58,15712.70,Another month was never paid
+512,R-JZQMK9PY,S-DHEN10,C-XJV10E6,NY,2020,monthly,1,1322.10,1322.10,0.00,95760.00,74727.00,"The month is above the agreement, the year is not"
+513,R-E2AA38BF,S-G4A6W2,C-89FP0VB,CA,2017,other,1,1305.03,1305.03,0.00,16351.30,15579.88,The bill is not for a month
+514,R-K46PY4ZJ,S-15QKD8,C-S4FKNN7,NY,2025,monthly,1,1305.00,1305.00,0.00,15660.00,15660.00,Another month was never paid
+515,R-JPQ77SF6,S-ENKVPZ,C-TT0KJCF,NE,2025,monthly,1,1283.40,1283.40,0.00,15400.80,15400.80,Another month was never paid
+516,R-7TNMWJVS,S-BBBBEV,C-AJNVPB1,ME,2025,monthly,1,1280.00,1280.00,0.00,15360.00,15360.00,Another month was never paid
+517,R-5CSG0MRT,S-9FPV55,C-WS83AXT,MA,2023,monthly,12,1271.20,1018.78,0.00,4070.50,2503.60,Another month was never paid
+518,R-1N17JMHQ,S-DHFQ59,C-WXV6Q4K,LA,2017,monthly,1,1269.90,1269.90,0.00,15238.80,15238.80,Another month was never paid
+519,R-FX73PYNX,S-R7GK5K,C-XR4RS2D,MT,2018,monthly,3,1265.82,1220.94,0.00,5242.82,5242.82,"The month is above the agreement, the year is not"
+520,R-QRC4NB8Y,S-P1F773,C-WFWY75C,FL,2018,monthly,1,1265.40,1209.60,0.00,16079.40,14643.06,Another month was never paid
+521,R-77MF6BZP,S-3Q3782,C-H95E4RN,LA,2017,one-time,1,1264.00,1264.00,0.00,15893.28,15186.56,The bill is not for a month
+522,R-02JQNK8C,S-0F46MV,C-G4W7SSD,PR,2023,monthly,1,1260.00,1260.00,0.00,15120.00,12600.00,Another month was never paid
+523,R-736AA636,S-DHEN10,C-BD34SMY,NJ,2024,monthly,1,1260.00,1260.00,0.00,15120.00,15120.00,Another month was never paid
+524,R-VJHT4H9B,S-PC43DN,C-E0RF8HZ,KS,2021,monthly,1,1260.00,1260.00,0.00,15120.00,15120.00,Another month was never paid
+525,R-FHE4MGJC,S-F1NSM9,C-A00EJZR,OK,2017,monthly,1,1255.46,1255.46,0.00,15065.46,15065.46,Another month was never paid
+526,R-9FK2J9TY,S-MWJ7RJ,C-E1NKZW8,CT,2025,one-time,3,1248.00,1248.00,0.00,6804.12,4992.00,The bill is not for a month
+527,R-KM7HQ2KH,S-57YX20,C-2DS8SWR,MD,2021,one-time,1,1242.00,1242.00,0.00,14904.00,14904.00,The bill is not for a month
+528,R-C0411WP7,S-MDD617,C-DVWFR8R,MO,2020,other,1,1239.31,1239.31,0.00,25877.99,14858.76,The bill is not for a month
+529,R-8VTGHBE8,S-C299G8,C-AEJ31T3,IL,2017,monthly,2,1237.48,1237.48,0.00,7424.93,7424.93,Another month was never paid
+530,R-C63SEMS1,S-G4A6W2,C-8SCYD2Q,CA,2020,other,1,1227.89,1227.89,0.00,18805.54,15144.64,The bill is not for a month
+531,R-28QG6BC3,S-57YX20,C-5YKNKDT,MN,2024,monthly,5,1213.40,1213.40,0.00,2912.16,2912.16,Another month was never paid
+532,R-W1REQYNM,S-MDD617,C-BYS0Q0K,TX,2021,other,1,1209.00,1209.00,0.00,22063.32,17343.87,The bill is not for a month
+533,R-MWKHVASK,S-D1PFJ8,C-GTXEMFX,AZ,2024,monthly,1,1200.00,1200.00,0.00,14400.00,14400.00,Another month was never paid
+534,R-BT60PMWW,S-9FPV55,C-X9NFNNW,MA,2023,monthly,8,1196.00,1004.22,0.00,3843.90,2946.90,Another month was never paid
+535,R-TC1AJ9EY,S-G4A6W2,C-BNADVFQ,CA,2017,other,1,1187.36,1187.36,0.00,14652.00,14197.48,The bill is not for a month
+536,R-JPYXE2M0,S-4Q1XR0,C-MRJAD62,MN,2024,monthly,1,1187.10,1187.10,0.00,14245.20,14245.20,Another month was never paid
+537,R-BGAAYCAF,S-4Q1XR0,C-QNZ8ZYT,MN,2024,monthly,1,1187.06,1187.06,0.00,14652.00,14244.72,Another month was never paid
+538,R-YZRSK23T,S-4Q1XR0,C-ANDWAKP,MN,2019,monthly,1,1184.27,1184.27,0.00,14481.18,14481.18,Another month was never paid
+539,R-68TT7BS6,S-G4A6W2,C-BNADVFQ,CA,2018,monthly,1,1184.04,1145.00,0.00,14676.91,14215.42,Another month was never paid
+540,R-02V8W0CR,S-4Q1XR0,C-X7YXHXG,MN,2024,monthly,1,1183.50,1183.50,0.00,14202.00,14202.00,Another month was never paid
+541,R-DC9610GP,S-4Q1XR0,C-XTPMCFD,MN,2024,monthly,1,1183.38,1183.38,0.00,14189.58,14189.58,Another month was never paid
+542,R-74T7XQ8Z,S-D2T35F,C-EC318NS,NY,2024,monthly,1,1181.07,1167.70,0.00,14333.28,14333.28,"The month is above the agreement, the year is not"
+543,R-96JFT82A,S-G4A6W2,C-YKW27Z1,CA,2019,monthly,1,1175.38,905.76,0.00,17340.05,14104.56,Another month was never paid
+544,R-244VZ3JC,S-WPQK0B,C-JBHQSPM,NV,2024,monthly,1,1167.20,928.00,0.00,16876.80,15173.60,"The month is above the agreement, the year is not"
+545,R-KZD0FNB5,S-8BGXGD,C-R0VV2TJ,LA,2024,monthly,1,1164.00,1164.00,0.00,13968.00,13804.01,Another month was never paid
+546,R-036HJFAY,S-G4A6W2,C-MEYBH1C,CA,2017,other,1,1155.28,1155.28,0.00,14894.98,14500.17,The bill is not for a month
+547,R-1SBV573A,S-MDD617,C-X23N4Y0,TX,2017,other,1,1149.38,1149.38,0.00,13680.00,12445.30,The bill is not for a month
+548,R-4PSCK07A,S-VW24M7,C-KVHSTVF,GA,2017,monthly,2,1141.40,1141.40,0.00,6848.38,5136.29,Another month was never paid
+549,R-0RY5ZTYJ,S-MDD617,C-BYS0Q0K,TX,2017,other,1,1136.36,1136.36,0.00,77866.02,14039.89,The bill is not for a month
+550,R-GWD7X6D4,S-G4A6W2,C-QGVQVV9,CA,2021,other,1,1126.51,1126.51,0.00,18366.91,14148.66,The bill is not for a month
+551,R-5DXCVFWD,S-RDPKPE,C-9KFTZ3Y,FL,2024,monthly,1,1121.08,1121.07,0.00,13453.02,12331.88,Another month was never paid
+552,R-18XVKP17,S-4Q1XR0,C-SSTFJ98,MN,2024,monthly,1,1120.00,1120.00,0.00,13440.00,13440.00,Another month was never paid
+553,R-358KCHFE,S-57YX20,C-GY2NCW8,MA,2021,one-time,1,1120.00,1120.00,0.00,13440.60,13440.00,The bill is not for a month
+554,R-98CSYXJ6,S-K8BB7W,C-2B7HQ6Z,IA,2021,monthly,7,1120.00,640.00,0.00,7680.00,6240.00,Another month was never paid
+555,R-3C75X44R,S-T48EDQ,C-R05DGAB,CA,2023,monthly,1,1118.50,1113.97,0.00,13476.31,13224.76,Another month was never paid
+556,R-N9YRTYH4,S-6D49BE,C-4F1WWBT,CA,2025,monthly,1,1118.00,1118.00,0.00,13416.00,13416.00,Another month was never paid
+557,R-12J03QTD,S-D2T35F,C-3RQ8EE3,PA,2024,monthly,1,1115.06,825.14,0.00,16859.77,14405.91,"The month is above the agreement, the year is not"
+558,R-7NZ6MRNE,S-KWZV3R,C-QK34MCT,FL,2023,monthly,1,1111.05,1111.05,0.00,13291.56,13291.56,Another month was never paid
+559,R-4NKN2VNR,S-D2T35F,C-HD0TPPY,NY,2019,monthly,1,1109.12,144.48,0.00,46717.02,25213.24,"The month is above the agreement, the year is not"
+560,R-KVG17V2W,S-Q6KNSY,C-G6DZT8R,IL,2017,monthly,1,1105.92,1105.92,0.00,13271.04,13271.04,Another month was never paid
+561,R-MRY3RC9S,S-RDPKPE,C-9KFTZ3Y,FL,2024,monthly,1,1099.10,1099.09,0.00,13189.26,12090.10,Another month was never paid
+562,R-F4CC392P,S-4Q1XR0,C-YMXXK5J,MN,2024,monthly,1,1098.00,1098.00,0.00,13626.00,13626.00,"The month is above the agreement, the year is not"
+563,R-3BD5T6PY,S-KWZV3R,C-QK34MCT,FL,2023,monthly,1,1092.84,1092.84,0.00,13291.56,13291.56,Another month was never paid
+564,R-0FNE4XXK,S-MDD617,C-BYS0Q0K,TX,2019,other,1,1090.08,1090.08,0.00,18121.10,8756.30,The bill is not for a month
+565,R-B2XV7PGF,S-0EYZ8H,C-3K0GQ5Z,CO,2023,monthly,2,1088.96,1088.96,0.00,6533.78,6533.78,Another month was never paid
+566,R-CWKH5Q91,S-G4A6W2,C-N8MV654,CA,2021,other,1,1084.69,1084.69,0.00,17631.84,14699.10,The bill is not for a month
+567,R-7F6Q3NKP,S-JNE53V,C-XE4N3BV,LA,2022,monthly,1,1082.00,1082.00,0.00,12984.00,12984.00,Another month was never paid
+568,R-80ZZC3J1,S-4Q1XR0,C-QBVVVC9,MN,2019,monthly,1,1080.00,1080.00,0.00,13410.00,12968.10,Another month was never paid
+569,R-PQ1RQDXY,S-2P1VSN,C-120XJE7,LA,2024,monthly,1,1080.00,1080.00,0.00,12960.00,12960.00,Another month was never paid
+570,R-XV21N7A2,S-3Q3782,C-KRMA1HC,LA,2017,one-time,1,1079.10,1079.10,0.00,12949.20,12949.20,The bill is not for a month
+571,R-77NM6BCB,S-GD1FS2,C-5C882QY,PA,2018,monthly,2,1073.02,1066.04,0.00,6480.00,6480.00,"The month is above the agreement, the year is not"
+572,R-NV93DSBN,S-VW24M7,C-KVHSTVF,GA,2017,monthly,2,1072.28,1072.28,0.00,6433.65,4825.25,Another month was never paid
+573,R-VN0N0TPD,S-MDD617,C-DVWFR8R,MO,2021,other,1,1071.87,1071.87,0.00,25877.99,14862.07,The bill is not for a month
+574,R-FXWSZZKC,S-MEB6HZ,C-HJN3DFJ,CA,2025,monthly,1,1071.00,1071.00,0.00,12852.00,12852.00,Another month was never paid
+575,R-11712ZHG,S-J8Q341,C-QRKMZQQ,LA,2023,monthly,11,1066.01,564.92,0.00,7176.00,7175.99,"The month is above the agreement, the year is not"
+576,R-782DMC2S,S-K8BB7W,C-ZAERG3V,SD,2023,one-time,1,1062.50,1062.50,0.00,12750.00,12750.00,The bill is not for a month
+577,R-FJ12NBE0,S-54C88Q,C-WMCXDRP,MI,2017,monthly,1,1062.50,1062.50,0.00,12750.00,12750.00,Another month was never paid
+578,R-J4BKHCFM,S-K8BB7W,C-ZAERG3V,SD,2022,one-time,1,1062.50,1062.50,0.00,12750.00,12750.00,The bill is not for a month
+579,R-KSZFG666,S-MDD617,C-1SY3PKM,MO,2017,other,1,1060.71,1060.71,0.00,26063.68,14052.77,The bill is not for a month
+580,R-YK98VAN1,S-K4F7SV,C-304J6A1,TX,2025,monthly,1,1060.00,920.00,0.00,14400.00,6570.01,Another month was never paid
+581,R-SPW773V4,S-813VQR,C-QBEYCY5,PA,2023,monthly,1,1053.00,1053.00,0.00,12636.00,12636.00,Another month was never paid
+582,R-ZQ7A2T7J,S-9FPV55,C-X9NFNNW,MA,2022,monthly,8,1051.00,731.00,0.00,8700.00,6984.50,Another month was never paid
+583,R-C1XHE4NV,S-54C88Q,C-QBGQVK5,IN,2017,monthly,1,1050.00,1050.00,0.00,12600.00,12600.00,Another month was never paid
+584,R-6W6PS9R9,S-KK2PZ0,C-XZ1KP89,PA,2025,monthly,1,1049.72,1049.72,0.00,12596.64,12596.64,Another month was never paid
+585,R-FDEEJV59,S-9FPV55,C-VTNVWJ0,NJ,2025,one-time,9,1044.90,1044.90,0.00,5907.60,5559.30,The bill is not for a month
+586,R-9J75C20V,S-PVWS11,C-AJNVPB1,ME,2023,monthly,1,1032.89,1032.89,0.00,12394.70,12394.68,Another month was never paid
+587,R-3VMQ5FCZ,S-1H6DQ7,C-2Y84KBR,PA,2022,monthly,1,1030.32,1030.32,0.00,12363.84,11333.52,Another month was never paid
+588,R-9GRHVJAE,S-1H6DQ7,C-2Y84KBR,PA,2023,monthly,1,1030.32,1030.32,0.00,12363.84,11333.52,Another month was never paid
+589,R-QHP1H9FJ,S-ZK47JB,C-DMHSPTB,NC,2022,monthly,1,1025.78,1025.78,1025.78,1025.78,2051.56,More was paid than agreed for the whole year
+590,R-JC4Y0DJ0,S-MDD617,C-1SY3PKM,MO,2017,other,1,1025.37,1025.37,0.00,14436.36,13136.45,The bill is not for a month
+591,R-8TH6R0ZQ,S-N0VHY2,C-XCSQ01E,NY,2022,monthly,1,1020.00,1020.00,0.00,12240.00,12240.00,Another month was never paid
+592,R-BNNTN1H1,S-G4A6W2,C-XWQBMBP,CA,2020,other,1,1016.32,1016.32,0.00,21865.82,16014.09,The bill is not for a month
+593,R-GR5W00T5,S-4Q1XR0,C-71CPTX8,MN,2024,monthly,1,1012.50,1012.50,0.00,12600.00,12600.00,Another month was never paid
+594,R-06KC3SAF,S-BQVABB,C-QR3J28W,CA,2020,monthly,1,1010.46,1010.46,0.00,12125.52,12125.52,Another month was never paid
+595,R-M08AFAJ7,S-MDD617,C-NFGPF7V,TX,2017,other,1,1009.44,1009.44,0.00,25022.45,12117.08,The bill is not for a month
+596,R-KHTM3G1W,S-ZK47JB,C-C1VN2CS,NY,2022,monthly,2,1004.37,720.52,0.00,28849.77,28806.16,"The month is above the agreement, the year is not"
+597,R-KQN0T61E,S-G4A6W2,C-2FZS4N9,CA,2017,other,1,1000.81,1000.81,0.00,19721.49,11980.90,The bill is not for a month
+598,R-PM8FWEWW,S-CGYKNF,C-DVM7K97,TX,2024,monthly,1,1000.00,1000.00,0.00,12000.00,12000.00,Another month was never paid
+599,R-D3J25G8M,S-ZK47JB,C-W2WJDM7,WI,2023,monthly,1,999.99,999.98,0.00,12000.00,11999.88,Another month was never paid
+600,R-6D2YF8KX,S-MDD617,C-Z90JZN1,TX,2017,other,1,997.50,997.50,0.00,11970.00,11970.00,The bill is not for a month
+601,R-9M5YE4F2,S-JD7NHM,C-202AZ9Y,AZ,2020,monthly,1,996.00,996.00,0.00,11952.00,11952.00,Another month was never paid
+602,R-TB8B05X3,S-PC43DN,C-J8MH1RV,KS,2024,monthly,1,990.00,990.00,0.00,11880.00,11880.00,Another month was never paid
+603,R-2RRSRSEJ,S-T48EDQ,C-01R74ZJ,CA,2023,monthly,1,989.98,697.00,0.00,15395.51,11879.78,Another month was never paid
+604,R-ZVV3DFBD,S-GD1FS2,C-DMZWT5Z,PA,2018,monthly,2,989.48,978.96,0.00,6000.00,6000.00,"The month is above the agreement, the year is not"
+605,R-HT5BCPPN,S-RP4XA6,C-T3KG33A,TX,2024,monthly,1,988.20,988.20,0.00,11858.40,11858.40,Another month was never paid
+606,R-BPAB8Z10,S-G4A6W2,C-ENXZ2Z6,CA,2019,monthly,2,986.37,760.08,0.00,14551.81,9680.81,Another month was never paid
+607,R-PRA1KDDG,S-ZZ3GSZ,C-JZQ4T54,CA,2024,monthly,1,984.00,567.27,0.00,16808.74,9872.80,Another month was never paid
+608,R-2F66WKZZ,S-MDD617,C-QSCS36Z,TX,2017,other,1,983.82,983.82,0.00,15108.31,11663.86,The bill is not for a month
+609,R-0Y03X6Q3,S-G4A6W2,C-PSW0ZC6,CA,2017,other,1,983.56,983.56,0.00,29131.38,11760.04,The bill is not for a month
+610,R-VNW2Q7NY,S-G4A6W2,C-PSW0ZC6,CA,2018,other,1,980.86,980.86,0.00,11998.80,11775.16,The bill is not for a month
+611,R-0E6PPHM9,S-KDE6Y6,C-0Q1RMVD,FL,2019,one-time,1,973.06,973.06,0.00,11676.67,7784.47,The bill is not for a month
+612,R-BK84K4KP,S-G4A6W2,C-E8CG0F7,CA,2021,other,1,965.47,965.47,0.00,145631.20,106932.32,The bill is not for a month
+613,R-WEXKN346,S-9FPV55,C-YDWKDSE,NY,2024,monthly,4,956.80,659.92,0.00,3760.99,2325.79,Another month was never paid
+614,R-E43R7RSJ,S-G4A6W2,C-2THXW9R,CA,2017,other,1,934.73,934.73,0.00,11371.21,11176.62,The bill is not for a month
+615,R-DHKJEFSH,S-MDD617,C-DPGHGR6,MO,2017,other,1,934.11,934.11,0.00,25817.72,11362.64,The bill is not for a month
+616,R-4PM1QKAA,S-G4A6W2,C-4PEPFZ9,CA,2020,monthly,1,931.34,801.68,0.00,12732.01,9722.69,Another month was never paid
+617,R-QX1C20PW,S-A2XR9P,C-6T2TEVZ,OH,2025,other,1,930.00,930.00,0.00,16368.00,14880.00,The bill is not for a month
+618,R-ZRC4ZGD8,S-57YX20,C-B7RXYE9,CA,2025,one-time,1,927.00,927.00,0.00,24417.29,22248.00,The bill is not for a month
+619,R-21PWW2XT,S-3ZNBH6,C-JRKR8B1,OH,2021,semi-annually,1,926.40,926.40,0.00,1852.80,1852.80,"The month is above the agreement, the year is not"
+620,R-W4T8T0YM,S-G4A6W2,C-60EH3GD,CA,2019,monthly,1,925.00,925.00,0.00,10886.98,10714.88,Another month was never paid
+621,R-GGMR4F9S,S-C299G8,C-ZKXY3HX,IL,2017,monthly,2,920.00,920.00,0.00,5520.00,5520.00,Another month was never paid
+622,R-8VT0XQTE,S-9PGCPF,C-JNNY6EF,GA,2017,monthly,1,915.06,915.06,0.00,10980.81,10980.81,Another month was never paid
+623,R-CNXSPHGY,S-KDE6Y6,C-ZYXB1JA,MO,2023,monthly,1,910.00,910.00,0.00,10920.00,10920.00,Another month was never paid
+624,R-1FQBHMJN,S-BZHHFN,C-CCSEGA1,NC,2024,monthly,1,900.00,900.00,0.00,10800.00,10800.00,Another month was never paid
+625,R-NR9XWDBF,S-2XE3V7,C-17WQAQW,MO,2023,one-time,1,900.00,900.00,0.00,120905.98,120905.98,The bill is not for a month
+626,R-ZQTD4GC1,S-7JVWRF,C-Q312114,NY,2024,one-time,1,900.00,900.00,0.00,97063.20,97063.20,The bill is not for a month
+627,R-JF99WQWS,S-0NCYFJ,C-D2NJH3Z,OH,2024,monthly,1,892.14,892.14,0.00,11022.55,11022.55,Another month was never paid
+628,R-ZT67Z4AP,S-5GSPEJ,C-626WD4M,IN,2019,monthly,1,892.00,892.00,0.00,10704.00,10585.11,Another month was never paid
+629,R-1X08TEFF,S-C9BA6K,C-2M68FB0,MD,2018,monthly,1,886.40,601.50,0.00,4432.00,4432.00,Another month was never paid
+630,R-Q13EBPNF,S-G4A6W2,C-35EM477,CA,2017,other,1,885.72,885.72,0.00,13662.00,10590.12,The bill is not for a month
+631,R-RAK8Q1N8,S-9FPV55,C-EANMS0P,RI,2023,monthly,6,884.34,616.32,0.00,2304.72,2152.33,Another month was never paid
+632,R-1D05FRQQ,S-44S6DT,C-4Z92T1Y,SC,2025,monthly,1,884.00,884.00,0.00,10608.00,10608.00,Another month was never paid
+633,R-NKVDE8DJ,S-JD7NHM,C-N9JA1WX,AZ,2020,one-time,1,884.00,884.00,0.00,10608.00,10608.00,The bill is not for a month
+634,R-1A9WH9RK,S-PJGPQ7,C-WHV84TC,NJ,2022,monthly,2,880.76,880.76,0.00,5284.56,5284.56,Another month was never paid
+635,R-VB1BNEXD,S-G4A6W2,C-ENXZ2Z6,CA,2017,other,1,879.17,879.17,0.00,23177.76,10511.42,The bill is not for a month
+636,R-7QB6D5MT,S-G4A6W2,C-60EH3GD,CA,2018,other,1,879.12,879.12,0.00,10611.65,10584.96,The bill is not for a month
+637,R-G8B1DJ48,S-G4A6W2,C-CMA3QJ7,CA,2017,other,1,879.10,879.10,0.00,10730.88,10511.44,The bill is not for a month
+638,R-KHGE1SCR,S-NFYTM0,C-V5232EW,OK,2026,monthly,1,877.50,877.50,0.00,10530.00,5265.00,Another month was never paid
+639,R-4WWQ85BK,S-G4A6W2,C-CMA3QJ7,CA,2019,monthly,1,876.76,702.45,0.00,12612.78,10521.12,Another month was never paid
+640,R-BFEVPG8X,S-G4A6W2,C-CMA3QJ7,CA,2018,other,1,876.76,876.76,0.00,12593.88,10525.48,The bill is not for a month
+641,R-W8C2F75G,S-G4A6W2,C-35EM477,CA,2019,monthly,1,876.76,673.18,0.00,12964.10,10433.44,Another month was never paid
+642,R-1EWWCN5B,S-KWZV3R,C-WJ71Y7G,CA,2019,other,1,866.93,866.93,0.00,40478.40,40478.40,The bill is not for a month
+643,R-028ADY1V,S-VN55GP,C-8TSW85C,MS,2020,monthly,1,864.00,864.00,0.00,10368.00,10368.00,Another month was never paid
+644,R-4FY64FSD,S-VN55GP,C-8TSW85C,MS,2020,monthly,1,864.00,864.00,0.00,10368.00,10368.00,Another month was never paid
+645,R-A933R7CB,S-VN55GP,C-8TSW85C,MS,2020,monthly,1,864.00,864.00,0.00,10368.00,10368.00,Another month was never paid
+646,R-GREWPF0T,S-VN55GP,C-8TSW85C,MS,2020,monthly,1,864.00,864.00,0.00,10368.00,10368.00,Another month was never paid
+647,R-K0KND8GS,S-VN55GP,C-8TSW85C,MS,2020,monthly,1,864.00,864.00,0.00,10368.00,10368.00,Another month was never paid
+648,R-SJTPHM6P,S-G4A6W2,C-DTAKZ7Q,CA,2017,other,1,859.64,859.64,0.00,48731.52,9366.96,The bill is not for a month
+649,R-HPRYQVQ3,S-MDD617,C-M8KGB2B,TX,2019,other,1,858.32,858.32,0.00,21762.00,9850.64,The bill is not for a month
+650,R-P9JQEPXX,S-MDD617,C-624HBWV,TX,2017,other,1,857.03,857.03,0.00,19658.45,19658.45,The bill is not for a month
+651,R-0ZF85MX2,S-G4A6W2,C-VPKB4Y6,CA,2020,other,1,854.92,854.92,0.00,23250.43,10208.24,The bill is not for a month
+652,R-YSBV8BK3,S-G4A6W2,C-MEYBH1C,CA,2020,other,1,854.92,854.92,0.00,13093.44,11340.70,The bill is not for a month
+653,R-9R9R9ZYY,S-G4A6W2,C-4KVJC5A,CA,2021,other,1,854.90,854.90,0.00,80769.20,59604.96,The bill is not for a month
+654,R-QXJ4N1ZM,S-VW24M7,C-KVHSTVF,GA,2017,monthly,2,852.98,852.98,0.00,5117.85,3838.40,Another month was never paid
+655,R-9PJZTZHA,S-0C3JEG,C-DH919F4,CA,2020,other,4,850.00,850.00,0.00,31605.21,26845.37,The bill is not for a month
+656,R-YGAJ5PE1,S-Y5XAJ1,C-PM31YNZ,FL,2019,monthly,1,850.00,850.00,0.00,10200.00,8946.25,Another month was never paid
+657,R-A9PV0Y47,S-KH7PJS,C-VFWHV16,AZ,2019,monthly,1,847.56,847.56,0.00,10170.73,10170.72,Another month was never paid
+658,R-Z6TZRS8K,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,845.33,845.33,0.00,10143.90,7607.95,Another month was never paid
+659,R-EYN19SR0,S-4F1N5F,C-8Y61AVQ,KS,2018,monthly,1,840.00,840.00,0.00,10080.00,10080.00,Another month was never paid
+660,R-B7P9HPTK,S-KK2PZ0,C-VJB4NKK,OH,2025,monthly,1,835.17,835.17,0.00,10022.02,10022.02,Another month was never paid
+661,R-0J7XP81M,S-GD1FS2,C-EYNYV4T,PA,2018,monthly,2,833.68,805.06,0.00,5173.74,5173.74,"The month is above the agreement, the year is not"
+662,R-2TD0YZPH,S-GD1FS2,C-GTG5XKN,PA,2018,monthly,2,833.68,805.06,0.00,5173.74,5173.74,"The month is above the agreement, the year is not"
+663,R-40232ZGB,S-GD1FS2,C-NB8PCTS,PA,2018,monthly,2,833.68,767.36,0.00,5400.00,5400.00,"The month is above the agreement, the year is not"
+664,R-4X2XQ08M,S-GD1FS2,C-GTG5XKN,PA,2018,monthly,2,833.68,805.06,0.00,5173.74,5173.74,"The month is above the agreement, the year is not"
+665,R-P1SAD087,S-GD1FS2,C-GGGKBVW,PA,2018,monthly,2,833.68,767.36,0.00,5400.00,5400.00,"The month is above the agreement, the year is not"
+666,R-8XW774K9,S-4Q1XR0,C-6ZBB07T,MN,2024,monthly,1,832.50,832.50,0.00,9990.00,9990.00,Another month was never paid
+667,R-4F0XYA6B,S-G4A6W2,C-YN8NWZZ,CA,2022,monthly,1,832.09,648.12,0.00,12192.66,9804.00,Another month was never paid
+668,R-2V6Q71W1,S-ES8YTH,C-NAJC4PK,CA,2022,one-time,1,830.00,830.00,0.00,38904.76,15652.12,The bill is not for a month
+669,R-9Z7R4B7S,S-57YX20,C-Y5Y2NBR,IL,2021,one-time,1,828.00,828.00,0.00,9936.00,9936.00,The bill is not for a month
+670,R-P2V8S8AB,S-MDD617,C-KK2SAX3,TX,2025,other,1,827.70,827.70,0.00,12983.33,9932.40,The bill is not for a month
+671,R-7ZEPWWF5,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,815.79,815.79,0.00,9789.45,7342.10,Another month was never paid
+672,R-95EQM5MK,S-9FPV55,C-AVYPDGH,VA,2022,one-time,2,811.04,811.04,0.00,12236.40,4866.24,The bill is not for a month
+673,R-0HFG8BHP,S-4Q1XR0,C-M6FJMAQ,MN,2024,monthly,1,810.00,796.50,0.00,9882.00,9882.00,"The month is above the agreement, the year is not"
+674,R-86X1X7ZD,S-H49FEW,C-SMYE0SH,NY,2022,monthly,1,810.00,810.00,0.00,9720.00,9720.00,Another month was never paid
+675,R-MJFSDPVR,S-H49FEW,C-SMYE0SH,NY,2022,monthly,1,810.00,810.00,0.00,9720.00,9720.00,Another month was never paid
+676,R-WN2GSZFY,S-SZEEP8,C-K5SQ4M5,PR,2023,monthly,1,810.00,810.00,0.00,9720.00,8910.00,Another month was never paid
+677,R-0QZHVMZS,S-EKH50Y,C-P5T07HB,GA,2022,monthly,1,809.91,809.91,0.00,9718.92,9718.92,Another month was never paid
+678,R-H18QKCSE,S-9FPV55,C-P5NRV6J,NY,2023,monthly,3,809.64,799.17,0.00,3280.39,3280.39,Another month was never paid
+679,R-6GGSFCZ0,S-KWZV3R,C-X51ZGPP,CA,2025,other,1,809.58,809.58,0.00,9683.23,9683.23,The bill is not for a month
+680,R-SB83NA6E,S-G4A6W2,C-6P1F7HG,CA,2019,monthly,1,809.08,745.88,0.00,10467.36,9744.00,Another month was never paid
+681,R-ZMBTX7EC,S-ZZ3GSZ,C-JZQ4T54,CA,2024,monthly,1,804.00,455.46,0.00,13830.43,8870.80,Another month was never paid
+682,R-M8FDFNT6,S-D2T35F,C-QVB9P1S,NY,2024,monthly,1,800.97,331.73,0.00,15242.58,10367.67,"The month is above the agreement, the year is not"
+683,R-63TRQJCT,S-JD7NHM,C-3T1CN07,AZ,2023,monthly,1,800.00,800.00,0.00,9600.00,9600.00,Another month was never paid
+684,R-9H1XM2PR,S-3Q3782,C-2V9QAZA,LA,2017,one-time,1,800.00,800.00,0.00,9600.00,9600.00,The bill is not for a month
+685,R-X8P3GJYE,S-BZHHFN,C-CCSEGA1,NC,2023,monthly,1,800.00,800.00,0.00,9600.00,9600.00,Another month was never paid
+686,R-SGCMKYYE,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,794.11,794.11,0.00,9529.35,7147.00,Another month was never paid
+687,R-EC2BSQ02,S-W90BTV,C-0HD3ZF8,OK,2019,monthly,2,792.39,792.39,0.00,5476.70,5476.68,Another month was never paid
+688,R-AXYK9KEN,S-G4A6W2,C-66S3HCG,CA,2017,other,1,791.58,791.58,0.00,20500.42,9465.08,The bill is not for a month
+689,R-QHYE38SB,S-G4A6W2,C-SCQ73A3,CA,2017,other,1,787.30,787.30,0.00,9494.40,9413.48,The bill is not for a month
+690,R-Q5S50SPX,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,782.56,782.56,0.00,9390.73,7043.05,Another month was never paid
+691,R-5AXHMEND,S-G4A6W2,C-VBPPTME,CA,2017,other,1,781.48,781.48,0.00,9520.13,9343.48,The bill is not for a month
+692,R-6A28ASGW,S-G4A6W2,C-SHKWPWD,CA,2017,other,1,781.21,781.21,0.00,12126.84,9271.06,The bill is not for a month
+693,R-64YM78N9,S-G4A6W2,C-VBPPTME,CA,2019,monthly,1,779.34,769.85,0.00,9466.18,9254.32,Another month was never paid
+694,R-VVDCMJCP,S-VN55GP,C-WZK02WH,TN,2020,monthly,1,773.88,773.87,0.00,9286.70,9286.56,Another month was never paid
+695,R-ZVR74PR0,S-KWZV3R,C-KAANA25,MI,2023,other,1,772.13,772.13,772.13,18446.40,20531.16,More was paid than agreed for the whole year
+696,R-AGVJB5KT,S-YGN1WP,C-XT1CM2P,MN,2021,monthly,1,768.00,768.00,0.00,9216.00,9216.00,Another month was never paid
+697,R-FNG3NATM,S-KDE6Y6,C-8FNC0SF,PA,2021,one-time,1,767.50,767.50,0.00,9210.00,6140.00,The bill is not for a month
+698,R-J217Z70A,S-KE0W4Q,C-YG2B7KT,GA,2021,monthly,1,766.40,766.40,0.00,9196.80,8470.36,Another month was never paid
+699,R-SJC149N1,S-D2T35F,C-1PZ6878,DC,2024,monthly,1,766.33,308.66,0.00,14688.00,13402.83,"The month is above the agreement, the year is not"
+700,R-SH8QN6KN,S-9FPV55,C-6Z63GK8,MA,2022,monthly,6,765.60,672.00,0.00,1718.40,1718.40,Another month was never paid
+701,R-BGTP6GZW,S-52DB5W,C-440HQ36,OK,2022,monthly,1,765.00,765.00,0.00,9180.00,9180.00,Another month was never paid
+702,R-9J4ZFBD6,S-G4A6W2,C-XWRRK90,CA,2021,monthly,1,762.16,544.54,0.00,11757.31,9052.78,Another month was never paid
+703,R-X5D12QVG,S-E9WBSN,C-33Y7ZA9,ID,2024,monthly,1,761.31,761.31,0.00,9135.72,9135.72,Another month was never paid
+704,R-AD1Q5HNW,S-D2PX9V,C-07T66K8,GA,2023,monthly,1,759.82,759.81,0.00,6078.60,6078.58,Another month was never paid
+705,R-JMZW6HFD,S-J33AND,C-00QCP8S,MN,2026,monthly,1,752.00,752.00,0.00,9024.00,3760.00,Another month was never paid
+706,R-5V3S2PCQ,S-9Q3ECN,C-WX182KR,OK,2024,monthly,1,746.54,730.09,0.00,9155.92,8954.51,Another month was never paid
+707,R-7M99ERCW,S-D2T35F,C-SR6J1RF,NY,2024,monthly,1,742.93,582.26,0.00,10843.20,4452.94,Another month was never paid
+708,R-KQZF2Y41,S-933FHR,C-X8YX3W6,OR,2024,monthly,1,742.50,742.50,0.00,8910.00,8910.00,Another month was never paid
+709,R-Y0MPP6F5,S-4Q1XR0,C-VPHY005,MN,2019,monthly,1,741.63,741.63,0.00,8784.00,8784.00,Another month was never paid
+710,R-1WDXC92V,S-GD1FS2,C-NB94SHD,PA,2018,monthly,2,741.06,705.66,0.00,4658.78,4658.78,"The month is above the agreement, the year is not"
+711,R-VRNVVTR1,S-GD1FS2,C-E0P9EZ2,PA,2018,monthly,2,741.06,715.64,0.00,4598.88,4440.78,Another month was never paid
+712,R-XE2M1TNY,S-GD1FS2,C-HQBPKRF,PA,2018,monthly,2,741.06,682.12,0.00,4800.00,4800.00,"The month is above the agreement, the year is not"
+713,R-R7WBDAGF,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,739.64,739.64,0.00,8875.63,6656.74,Another month was never paid
+714,R-KHTN4EAM,S-3ZNBH6,C-9YFYTCF,OH,2021,semi-annually,1,739.20,739.20,0.00,1478.40,1478.40,"The month is above the agreement, the year is not"
+715,R-Z23HM2KS,S-MWJ7RJ,C-H067S2Y,CT,2025,monthly,1,739.20,739.20,0.00,8870.40,8870.40,Another month was never paid
+716,R-EAA1SC6R,S-FDZPP2,C-2SGJABJ,MT,2022,monthly,1,738.60,738.60,0.00,8863.20,8863.20,Another month was never paid
+717,R-MBNEXZW8,S-D2T35F,C-RJV4ATM,MA,2024,monthly,1,738.17,730.70,0.00,8947.74,8947.74,Another month was never paid
+718,R-FSK6Q866,S-PH6HS1,C-0WKR6M5,KS,2022,monthly,2,737.96,201.56,0.00,7646.18,4427.76,Another month was never paid
+719,R-N0K22585,S-G4A6W2,C-CEM2AT8,CA,2017,other,1,735.37,735.37,0.00,9356.11,8792.60,The bill is not for a month
+720,R-N7PX7ACD,S-KWZV3R,C-RJS22H4,IL,2024,monthly,1,728.32,635.76,0.00,9850.56,8767.84,Another month was never paid
+721,R-NR1JJZBS,S-9FPV55,C-5TK1W0F,NJ,2025,one-time,5,726.80,726.80,0.00,9628.70,2068.40,The bill is not for a month
+722,R-YP5G1S03,S-TVKST1,C-3MFKVDV,AZ,2020,monthly,1,725.00,725.00,0.00,8700.00,8700.00,Another month was never paid
+723,R-655GZ17P,S-WPQK0B,C-BNBW0C4,NV,2021,other,1,724.88,724.88,0.00,9552.00,9186.54,The bill is not for a month
+724,R-RYQE83MW,S-4Q1XR0,C-XNKEJWJ,MN,2024,monthly,1,720.00,720.00,0.00,8640.00,8640.00,Another month was never paid
+725,R-YMWCWJH6,S-90N9JT,C-MHDW67D,IL,2025,monthly,1,720.00,720.00,0.00,8640.00,8640.00,Another month was never paid
+726,R-7J9ZP1BT,S-C299G8,C-KQPBNZF,IL,2017,monthly,2,712.49,712.49,0.00,4277.38,4276.97,Another month was never paid
+727,R-ZWFQD9BK,S-33HBBB,C-ZRWPRN0,NJ,2022,one-time,3,708.91,708.91,708.91,116934.29,118216.79,More was paid than agreed for the whole year
+728,R-07YWSBBM,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,704.93,704.93,0.00,8459.17,6344.37,Another month was never paid
+729,R-5PYK6PAP,S-C9BA6K,C-3ZKC7DX,ID,2022,monthly,1,701.12,524.45,0.00,10533.54,5608.96,Another month was never paid
+730,R-DAE64B03,S-K8BB7W,C-DC0EWQW,SD,2020,monthly,1,700.00,700.00,0.00,8400.00,7700.00,Another month was never paid
+731,R-HP9SA718,S-K8BB7W,C-MGQ3YX3,SD,2025,monthly,1,700.00,700.00,0.00,8400.00,8400.00,Another month was never paid
+732,R-TVW1RJXZ,S-K8BB7W,C-MGQ3YX3,SD,2022,one-time,1,700.00,700.00,0.00,8400.00,8400.00,The bill is not for a month
+733,R-8MC499ZT,S-KDE6Y6,C-A623FP9,FL,2021,one-time,1,696.86,696.86,0.00,8362.33,8362.32,The bill is not for a month
+734,R-E6FG2Y4F,S-9FPV55,C-P5NRV6J,NY,2025,monthly,3,695.70,695.70,0.00,3970.75,3506.95,Another month was never paid
+735,R-G8ND40PV,S-4Q1XR0,C-17D0ARR,MN,2024,monthly,1,691.58,691.58,0.00,8480.00,8298.96,Another month was never paid
+736,R-PP4QYCWD,S-G44A0Y,C-9GSPAPP,MT,2026,monthly,1,691.20,691.20,0.00,8294.40,4147.20,Another month was never paid
+737,R-4CRP0FC6,S-PVNDNK,C-AB35410,CA,2017,one-time,1,689.05,689.05,0.00,118310.09,98173.36,The bill is not for a month
+738,R-7SDCN624,S-PVNDNK,C-AB35410,CA,2017,on delivery,1,689.05,689.05,0.00,54400.86,48309.61,The bill is not for a month
+739,R-AJFV4J77,S-PVNDNK,C-AB35410,CA,2017,one-time,1,689.05,689.05,0.00,69309.01,60592.16,The bill is not for a month
+740,R-CY1Y0HJ8,S-PVNDNK,C-AB35410,CA,2017,one-time,1,689.05,689.05,0.00,75832.68,66218.58,The bill is not for a month
+741,R-JCM7CS3H,S-PVNDNK,C-AB35410,CA,2017,one-time,1,689.05,689.05,0.00,88660.16,78169.33,The bill is not for a month
+742,R-JTY96S0C,S-PVNDNK,C-AB35410,CA,2017,on delivery,1,689.05,689.05,0.00,85897.19,73417.86,The bill is not for a month
+743,R-ME7YSE1N,S-PVNDNK,C-AB35410,CA,2017,one-time,1,689.05,689.05,0.00,90008.94,76991.09,The bill is not for a month
+744,R-PGAKTW9N,S-PVNDNK,C-AB35410,CA,2017,one-time,1,689.05,689.05,0.00,124077.01,104227.76,The bill is not for a month
+745,R-Z5SHSK6V,S-57YX20,C-WPM7KMP,PA,2021,one-time,1,687.60,687.60,0.00,8251.20,8251.20,The bill is not for a month
+746,R-N0YC5PD6,S-D2T35F,C-610H9MK,PA,2024,monthly,1,684.38,678.78,0.00,8279.81,8279.81,"The month is above the agreement, the year is not"
+747,R-YTC816SJ,S-G4A6W2,C-98XHD82,CA,2021,other,1,684.22,684.22,0.00,61039.01,48906.51,The bill is not for a month
+748,R-TT5P4EM7,S-WPQK0B,C-C1C0W80,NV,2024,monthly,1,684.00,684.00,0.00,8208.00,8192.25,Another month was never paid
+749,R-37DXN74J,S-MDD617,C-3XR5XP3,MO,2025,other,1,682.82,682.82,0.00,8181.60,7738.63,The bill is not for a month
+750,R-WXEE2JJZ,S-G4A6W2,C-7J8KAWH,CA,2021,other,1,677.87,677.87,0.00,11591.33,8769.78,The bill is not for a month
+751,R-25NBAPWB,S-PVWS11,C-AJNVPB1,ME,2023,monthly,1,677.64,677.64,0.00,8131.70,8131.68,Another month was never paid
+752,R-31WQVHC7,S-WFBZE3,C-NKSM0AJ,IA,2019,monthly,1,676.00,676.00,0.00,8112.00,8112.00,Another month was never paid
+753,R-GD0F67QJ,S-FJ485V,C-99XJR6V,NY,2020,monthly,1,675.00,675.00,0.00,8100.00,8100.00,Another month was never paid
+754,R-QY2BBC6N,S-FJ485V,C-99XJR6V,NY,2022,monthly,1,675.00,450.00,0.00,10800.00,8100.00,Another month was never paid
+755,R-0CY6SBAF,S-G4A6W2,C-2FZS4N9,CA,2017,other,1,673.02,673.02,0.00,8246.45,8056.84,The bill is not for a month
+756,R-3NFDVAJV,S-G4A6W2,C-2FZS4N9,CA,2017,other,1,673.02,673.02,0.00,8246.45,8056.84,The bill is not for a month
+757,R-795M28A9,S-G4A6W2,C-2FZS4N9,CA,2017,other,1,673.02,673.02,0.00,8246.45,8056.84,The bill is not for a month
+758,R-BBD74N1K,S-G4A6W2,C-2FZS4N9,CA,2017,other,1,673.02,673.02,0.00,8246.45,8056.84,The bill is not for a month
+759,R-R50XRKM4,S-G4A6W2,C-2FZS4N9,CA,2017,other,1,673.02,673.02,0.00,8246.45,8056.84,The bill is not for a month
+760,R-YFR2NYF4,S-G4A6W2,C-2FZS4N9,CA,2017,other,1,673.02,673.02,0.00,8246.45,8056.84,The bill is not for a month
+761,R-G1F4KVS0,S-D2T35F,C-0D7P399,NY,2024,monthly,1,669.98,663.16,0.00,8121.60,8121.60,"The month is above the agreement, the year is not"
+762,R-X8QXRVZK,S-MDD617,C-NM05071,TX,2017,other,1,668.56,668.56,0.00,8748.00,8022.72,The bill is not for a month
+763,R-YTHPEFD5,S-ZK47JB,C-6GBCQHV,NH,2024,monthly,1,660.00,480.00,0.00,10080.00,8580.00,"The month is above the agreement, the year is not"
+764,R-X41V9JK6,S-GD1FS2,C-B4NV28K,PA,2018,monthly,2,656.84,638.82,0.00,4049.16,3940.99,Another month was never paid
+765,R-XA64YG9K,S-D2T35F,C-0D7P399,NY,2024,monthly,1,655.58,648.76,0.00,7948.80,7948.80,"The month is above the agreement, the year is not"
+766,R-RTQ1H06E,S-A1BBMF,C-N754PVH,CA,2022,monthly,2,655.04,550.00,0.00,15600.48,9233.13,Another month was never paid
+767,R-09MVR0N4,S-7E7XEV,C-FNP6MWC,OK,2017,monthly,1,652.50,652.50,0.00,72360.00,71707.50,"The month is above the agreement, the year is not"
+768,R-QCSMJAVB,S-G4A6W2,C-P692TP3,CA,2017,other,1,649.84,649.84,0.00,22977.00,9500.30,The bill is not for a month
+769,R-7GGX2YAR,S-3Q3782,C-HZYF5HE,LA,2017,one-time,1,649.50,649.50,0.00,7794.00,7794.00,The bill is not for a month
+770,R-8F9ARB3B,S-G5PM4P,C-C34NRME,TX,2024,monthly,1,647.89,638.90,45.00,647.89,692.89,More was paid than agreed for the whole year
+771,R-YF5A1B3A,S-G4A6W2,C-89XCB07,CA,2021,other,1,647.14,647.14,0.00,57497.80,44604.28,The bill is not for a month
+772,R-1PRA934X,S-G4A6W2,C-P9S60BX,CA,2017,other,1,641.82,641.82,0.00,7867.78,7674.36,The bill is not for a month
+773,R-085BA6SN,S-G4A6W2,C-P9S60BX,CA,2018,other,1,640.14,640.14,0.00,7839.94,7684.20,The bill is not for a month
+774,R-2CAFYJW9,S-KK8DSC,C-4J4XF6N,OH,2021,monthly,1,639.00,639.00,0.00,19142.40,10224.00,Another month was never paid
+775,R-FQMNZT76,S-9FPV55,C-JB0KHFH,PA,2023,monthly,8,638.72,425.22,0.00,4920.58,3855.72,"The month is above the agreement, the year is not"
+776,R-YA1YZ8G8,S-MDD617,C-NND9MKV,TX,2022,other,1,637.56,637.56,0.00,7650.72,7650.72,The bill is not for a month
+777,R-D7AMYJ1R,S-44S6DT,C-C0DXMDB,SC,2025,monthly,1,637.50,637.50,0.00,7650.00,7650.00,Another month was never paid
+778,R-FH1M12ZK,S-AA56C9,C-P51CFKE,MN,2026,monthly,1,636.96,636.96,0.00,7643.52,3184.80,Another month was never paid
+779,R-SDGQ5B68,S-3Q3782,C-PF5ERQS,LA,2017,one-time,1,635.60,635.60,0.00,12600.00,11163.41,The bill is not for a month
+780,R-E2PZGQCG,S-G4A6W2,C-GDDQ63P,CA,2017,other,1,635.40,635.40,0.00,8256.00,7597.16,The bill is not for a month
+781,R-4GQTFESH,S-ZK47JB,C-AKBJT94,TX,2023,monthly,1,633.50,633.50,0.00,7602.00,5068.00,Another month was never paid
+782,R-RYHPCYBZ,S-B1YAEQ,C-Z89JGG3,IL,2018,on delivery,1,631.70,631.70,0.00,6960.33,4433.50,The bill is not for a month
+783,R-NRQ9032M,S-ZHJ4ZF,C-JG1M1GQ,CA,2025,monthly,1,630.00,630.00,0.00,7560.00,7560.00,Another month was never paid
+784,R-Q9XFVX9F,S-4Q1XR0,C-BE4MBGD,MN,2024,monthly,1,630.00,630.00,0.00,7560.00,7560.00,Another month was never paid
+785,R-5VMT0MK2,S-9DEVVG,C-R2JCP0T,MI,2025,monthly,1,629.10,629.10,0.00,7549.20,7549.20,Another month was never paid
+786,R-R1JBY3PG,S-2W4H4S,C-E44FWSH,MN,2017,monthly,1,628.88,628.88,0.00,7546.56,7546.56,Another month was never paid
+787,R-QB91MHP1,S-DX1VAS,C-SX18EMB,TX,2019,monthly,1,627.08,627.08,0.00,7524.97,7524.97,"The month is above the agreement, the year is not"
+788,R-46YB73G9,S-3Q3782,C-NS8H4DT,LA,2017,one-time,1,625.00,625.00,0.00,7500.00,7500.00,The bill is not for a month
+789,R-WDBN93DK,S-4ZSHYY,C-4P17ZQ1,IN,2020,monthly,1,625.00,625.00,0.00,7500.00,7500.00,Another month was never paid
+790,R-8X5VV3P6,S-MDD617,C-1FGG47C,MO,2017,other,1,624.23,624.23,0.00,21259.80,7400.37,The bill is not for a month
+791,R-6CAKDW17,S-ZEF282,C-5957D0J,MN,2019,monthly,6,623.88,167.97,0.00,6718.66,6712.72,"The month is above the agreement, the year is not"
+792,R-43A5BH34,S-4Q1XR0,C-P51CFKE,MN,2024,monthly,1,620.00,620.00,0.00,7440.00,7440.00,Another month was never paid
+793,R-SC4RPRTX,S-4Q1XR0,C-7XJ8XWM,MN,2024,monthly,1,609.56,456.35,0.00,9153.26,7314.72,Another month was never paid
+794,R-CE2GBZXH,S-4Q1XR0,C-AA2PRVN,MN,2024,monthly,1,609.48,609.48,0.00,7540.00,7313.76,Another month was never paid
+795,R-2C7209QR,S-G4A6W2,C-VPRG2CT,CA,2021,other,1,608.80,608.80,0.00,4791.96,3646.00,The bill is not for a month
+796,R-8EE2STXS,S-4Q1XR0,C-3HNCK3R,MN,2024,monthly,1,607.50,544.50,0.00,8046.00,7334.27,Another month was never paid
+797,R-CW9K6ZKY,S-ZMTYAN,C-3VFRZK7,TN,2018,monthly,1,604.00,604.00,0.00,7248.00,7248.00,Another month was never paid
+798,R-G6R73RG6,S-4Q1XR0,C-SBHED4K,MN,2024,monthly,1,601.48,601.48,0.00,7217.70,7217.70,Another month was never paid
+799,R-K9J4KR9K,S-GEY8CP,C-ZCZAVY8,IL,2018,monthly,1,600.00,600.00,0.00,7200.00,7200.00,Another month was never paid
+800,R-YWGSTKJ0,S-K8BB7W,C-MGQ3YX3,SD,2023,one-time,1,600.00,600.00,0.00,7200.00,7200.00,The bill is not for a month
+801,R-GB0VC9XA,S-57YX20,C-BWE3C77,MA,2021,one-time,1,596.00,596.00,0.00,7152.00,7152.00,The bill is not for a month
+802,R-7CK69785,S-D2T35F,C-6QPNSTB,DC,2024,monthly,1,590.54,590.54,0.00,6982.80,6982.80,Another month was never paid
+803,R-9WFDP5N9,S-4Q1XR0,C-TW4ZWMY,MN,2019,monthly,1,588.00,588.00,0.00,7256.00,6468.00,Another month was never paid
+804,R-PAQ86WJH,S-Q3DH29,C-CTAGQMP,HI,2023,monthly,1,580.72,580.72,0.00,6968.69,6968.64,Another month was never paid
+805,R-CXY2GQMR,S-P8KFRB,C-JSMJP4T,AZ,2024,monthly,1,580.20,373.44,0.00,55965.12,50217.42,Another month was never paid
+806,R-1W756D6A,S-4Q1XR0,C-BPVJYTN,MN,2024,monthly,1,580.00,580.00,0.00,6960.00,6960.00,Another month was never paid
+807,R-TCY3RFPT,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,577.58,577.58,0.00,6930.90,5198.20,Another month was never paid
+808,R-3Y88XEB3,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,575.52,575.52,0.00,6906.22,5179.67,Another month was never paid
+809,R-46QACP71,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,573.67,573.67,0.00,6884.08,5163.05,Another month was never paid
+810,R-E4F0X7TN,S-G4A6W2,C-NPP6JR2,CA,2020,other,1,567.46,567.46,0.00,8586.00,6785.54,The bill is not for a month
+811,R-YYVJE4FK,S-PCGBBZ,C-H2C4S3E,KS,2018,monthly,1,564.03,564.03,0.00,6768.38,6768.36,Another month was never paid
+812,R-S5KYJTYR,S-MDD617,C-N9V3XQG,TX,2025,other,1,562.94,562.94,0.00,6720.00,4611.19,The bill is not for a month
+813,R-XTS4RPQ3,S-C299G8,C-F6BKWBP,IL,2021,other,1,561.73,561.73,0.00,6740.78,6740.76,The bill is not for a month
+814,R-1CY8CM20,S-57YX20,C-YAFXYMF,IL,2019,one-time,1,558.88,558.88,0.00,6706.56,6706.56,The bill is not for a month
+815,R-0T5EBTZ0,S-KGZ0YV,C-W9ZBVRQ,IL,2024,monthly,2,558.60,502.60,0.00,3687.60,3687.60,"The month is above the agreement, the year is not"
+816,R-M5M48BMM,S-KWZV3R,C-NKNFN4G,CA,2022,monthly,1,556.40,552.32,0.00,6725.76,6676.80,Another month was never paid
+817,R-6CD2AG6A,S-G4A6W2,C-Z57QAN5,CA,2021,other,1,549.02,549.02,0.00,8202.49,7011.42,The bill is not for a month
+818,R-HJYPQJTA,S-NKMM1Q,C-EYVRS5V,MA,2023,quarterly,1,541.53,541.53,0.00,2166.12,2166.12,"The month is above the agreement, the year is not"
+819,R-3PERBP1R,S-WFBZE3,C-GTR9ZH4,IA,2019,monthly,1,537.60,537.60,0.00,6451.20,6451.20,Another month was never paid
+820,R-ZXM69VSB,S-JD7NHM,C-WSN1PMZ,AZ,2021,one-time,1,536.39,536.39,0.00,13446.00,6490.32,The bill is not for a month
+821,R-4EX7QNXG,S-D2T35F,C-QRBZTTY,NY,2024,monthly,1,535.45,535.45,0.00,6366.10,6366.10,Another month was never paid
+822,R-FYVKRT24,S-G4A6W2,C-4PEPFZ9,CA,2019,monthly,1,533.12,47.56,0.00,12224.41,6374.80,Another month was never paid
+823,R-WJP6GFQ5,S-ZVN3WG,C-N5AX7M9,LA,2019,monthly,1,532.00,532.00,0.00,6384.00,5852.00,Another month was never paid
+824,R-QHYN4T61,S-HNBYPT,C-05GBK66,IA,2020,monthly,1,528.00,528.00,0.00,6336.00,6336.00,Another month was never paid
+825,R-K0AFR10Z,S-MZMEEE,C-AN5W7XP,KY,2017,monthly,1,526.32,447.34,0.00,7263.65,5359.83,"The month is above the agreement, the year is not"
+826,R-SQ4DC3P1,S-G4A6W2,C-Z1RWBG0,CA,2017,other,1,523.56,523.56,0.00,7286.40,6285.45,The bill is not for a month
+827,R-9V6WX5DB,S-MDD617,C-KBGQK3P,OK,2017,other,1,518.08,518.08,0.00,6766.84,6125.89,The bill is not for a month
+828,R-SXBZKZNB,S-MDD617,C-01KXQJD,MO,2017,other,1,512.66,512.66,0.00,6845.90,6154.44,The bill is not for a month
+829,R-3RKFT66J,S-9FPV55,C-X9NFNNW,MA,2021,monthly,7,511.50,64.57,0.00,8700.00,6495.07,"The month is above the agreement, the year is not"
+830,R-JZ629JCE,S-B8P6ZW,C-X6A2M2Q,MS,2019,monthly,1,510.01,330.01,0.00,69120.00,68550.01,"The month is above the agreement, the year is not"
+831,R-PQVHS4A2,S-4Q1XR0,C-2TPVK27,MN,2024,monthly,1,508.50,508.50,0.00,6102.00,6102.00,Another month was never paid
+832,R-E23J59P6,S-MY5ZG4,C-HEYBQFV,MI,2023,monthly,1,507.60,507.60,0.00,6091.20,6091.20,Another month was never paid
+833,R-CZ80F2V0,S-G4A6W2,C-2FZS4N9,CA,2017,other,1,507.53,507.53,0.00,6562.77,6075.76,The bill is not for a month
+834,R-PZEWYZWF,S-P1F773,C-WFWY75C,FL,2018,monthly,1,504.00,504.00,0.00,6048.00,5644.80,Another month was never paid
+835,R-YYW7CFKQ,S-WAR3ZY,C-X25H6PD,NY,2025,monthly,1,500.50,500.50,0.00,6006.00,3603.60,Another month was never paid
+836,R-E0WKRSYD,S-D2T35F,C-9DSXG4E,NY,2024,monthly,1,497.41,484.75,0.00,6120.84,6120.84,"The month is above the agreement, the year is not"
+837,R-SSHKKAR7,S-W90BTV,C-0HD3ZF8,OK,2020,monthly,1,497.00,497.00,0.00,5964.00,5964.00,Another month was never paid
+838,R-65K5QJ79,S-G4A6W2,C-T7SWYM4,CA,2019,monthly,1,490.76,234.06,0.00,14814.72,11734.32,Another month was never paid
+839,R-799FJXFS,S-9FPV55,C-5TK1W0F,NJ,2024,monthly,3,487.60,64.41,0.00,9628.70,8503.07,"The month is above the agreement, the year is not"
+840,R-AJ34M2EQ,S-189CBG,C-M6YN20J,LA,2021,one-time,1,486.38,486.38,0.00,5841.64,4377.42,The bill is not for a month
+841,R-TN1WHS8V,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,484.29,484.27,0.00,5811.45,4358.58,Another month was never paid
+842,R-Q0TP40BM,S-3F3J5V,C-4CDPXDZ,OH,2020,monthly,1,484.00,484.00,0.00,4356.00,4356.00,Another month was never paid
+843,R-ZWBN432X,S-MDD617,C-QGARPAM,TX,2017,other,1,482.05,482.05,0.00,7027.78,5766.69,The bill is not for a month
+844,R-P3CBC0E7,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,481.10,481.10,0.00,5773.20,4329.90,Another month was never paid
+845,R-DX05VJMA,S-9FPV55,C-7VX6CBZ,NY,2025,monthly,2,478.40,478.40,0.00,3619.20,3380.00,Another month was never paid
+846,R-YHTST3E8,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,477.98,477.98,0.00,5735.77,4301.82,Another month was never paid
+847,R-MWKZY8XH,S-97RADV,C-BX26CBK,NJ,2022,monthly,1,468.72,468.72,0.00,56246.40,56246.40,"The month is above the agreement, the year is not"
+848,R-DKGZSV65,S-4Q1XR0,C-XNKEJWJ,MN,2024,monthly,1,468.00,468.00,0.00,5616.00,5616.00,Another month was never paid
+849,R-GDE3GNNC,S-JD7NHM,C-3MFKVDV,AZ,2020,monthly,1,467.50,467.50,0.00,5610.00,5610.00,Another month was never paid
+850,R-HZSEHFXD,S-9FPV55,C-RWGHTYJ,NY,2020,monthly,2,464.94,418.67,0.00,6480.00,3950.69,Another month was never paid
+851,R-DCHPT3PV,S-G4A6W2,C-ZZ1PA19,CA,2021,other,1,463.59,463.59,0.00,16097.40,11644.82,The bill is not for a month
+852,R-A2XGTD3T,S-GD1FS2,C-Z44KG19,PA,2018,monthly,2,463.16,437.92,0.00,2930.40,2930.40,"The month is above the agreement, the year is not"
+853,R-SKX3MFEJ,S-B06MQE,C-F35XGT0,TX,2017,monthly,1,463.05,463.05,0.00,5556.60,5093.55,Another month was never paid
+854,R-2XEPXN0D,S-4Q1XR0,C-VG36A0F,MN,2024,monthly,1,462.50,462.50,0.00,5800.00,5800.00,Another month was never paid
+855,R-E2RSWSA2,S-4Q1XR0,C-T3JNJCX,MN,2024,monthly,1,462.50,462.50,0.00,5550.00,5550.00,Another month was never paid
+856,R-WRQ2D9A1,S-4Q1XR0,C-AA2PRVN,MN,2024,monthly,1,462.50,462.50,0.00,5550.00,5550.00,Another month was never paid
+857,R-2DPKJXF0,S-WHJCNY,C-XE2738P,IN,2019,monthly,1,461.54,461.53,0.00,5538.62,5538.62,"The month is above the agreement, the year is not"
+858,R-W8PDD2H6,S-G4A6W2,C-HDJ84JC,CA,2021,other,1,460.42,460.42,0.00,8426.02,5678.31,The bill is not for a month
+859,R-SP9AQP8A,S-C299G8,C-86KSM9H,IL,2017,monthly,2,460.00,460.00,0.00,2760.00,2760.00,Another month was never paid
+860,R-B4DDT611,S-4Q1XR0,C-S7J7DA7,MN,2024,monthly,1,459.00,459.00,0.00,5508.00,5508.00,Another month was never paid
+861,R-1G18VNJ6,S-W90BTV,C-0HD3ZF8,OK,2018,monthly,1,456.39,211.12,0.00,8419.97,5476.68,Another month was never paid
+862,R-Y75P99CY,S-9FPV55,C-CRB8TC1,MA,2024,monthly,7,451.50,347.50,0.00,2232.00,2167.50,Another month was never paid
+863,R-2VSZV7WQ,S-MDD617,C-V1VS4DZ,KS,2017,other,1,450.23,450.23,0.00,8875.58,5413.14,The bill is not for a month
+864,R-ES1FZ72F,S-57YX20,C-FYW1JXB,TX,2024,monthly,1,450.11,100.30,0.00,9599.04,6239.44,Another month was never paid
+865,R-39F3RMFT,S-VHG8ZF,C-MJ893CK,AK,2025,monthly,1,450.00,450.00,0.00,5850.00,5850.00,"The month is above the agreement, the year is not"
+866,R-4R84R049,S-VHG8ZF,C-0SSB10D,AK,2025,monthly,1,450.00,450.00,0.00,5850.00,5850.00,"The month is above the agreement, the year is not"
+867,R-6GW6M5T8,S-VHG8ZF,C-FAVQ3DD,AK,2025,monthly,1,450.00,450.00,0.00,5850.00,5850.00,"The month is above the agreement, the year is not"
+868,R-FQDMYCVE,S-VHG8ZF,C-PQHBYKZ,AK,2025,monthly,1,450.00,450.00,0.00,5850.00,5850.00,"The month is above the agreement, the year is not"
+869,R-M0RMJEAM,S-VHG8ZF,C-SEYAYSE,AK,2025,monthly,1,450.00,450.00,0.00,5850.00,5850.00,Another month was never paid
+870,R-N3F7202Q,S-VHG8ZF,C-6FKRNAG,AK,2025,monthly,1,450.00,450.00,0.00,5850.00,5850.00,"The month is above the agreement, the year is not"
+871,R-R6ZWAJ5X,S-VHG8ZF,C-37R7E78,AK,2025,monthly,1,450.00,450.00,0.00,5850.00,5850.00,"The month is above the agreement, the year is not"
+872,R-S45JHFHD,S-VHG8ZF,C-QE3J2MR,AK,2025,monthly,1,450.00,450.00,0.00,5850.00,5850.00,"The month is above the agreement, the year is not"
+873,R-SNJWZDV3,S-ZK47JB,C-6GBCQHV,NH,2024,monthly,1,450.00,390.00,0.00,6120.00,5850.00,"The month is above the agreement, the year is not"
+874,R-VHFGH5Y0,S-VHG8ZF,C-5ZY0KV3,AK,2025,monthly,1,450.00,450.00,0.00,5850.00,5850.00,"The month is above the agreement, the year is not"
+875,R-YFP1ED9J,S-VHG8ZF,C-S8Z6XGN,AK,2025,monthly,1,450.00,450.00,0.00,5850.00,5850.00,"The month is above the agreement, the year is not"
+876,R-05ZBEGT5,S-KWZV3R,C-HATZJBX,MS,2017,monthly,1,447.98,447.98,0.00,13173.19,11359.63,Another month was never paid
+877,R-YCH2A2YT,S-4Q1XR0,C-SME7ZNN,MN,2024,monthly,1,437.97,437.97,0.00,5255.64,5255.64,Another month was never paid
+878,R-Z8X8RDNX,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,429.25,429.25,0.00,5151.00,3863.25,Another month was never paid
+879,R-FMJJ0CF0,S-G4A6W2,C-07KVW8R,CA,2021,other,1,426.96,426.96,0.00,30979.15,29440.80,The bill is not for a month
+880,R-ZEFENYVW,S-MWJ7RJ,C-SW7AK4X,CT,2024,one-time,2,422.40,422.40,0.00,2534.40,2534.40,The bill is not for a month
+881,R-CHTAC94A,S-VZQHDT,C-08ZTJX0,PA,2023,monthly,1,420.00,367.50,0.00,5670.00,3675.00,Another month was never paid
+882,R-34E8KX96,S-MDD617,C-SRGZTH7,MO,2017,other,1,416.47,416.47,0.00,6054.14,4922.91,The bill is not for a month
+883,R-XJK7JD5G,S-MWJ7RJ,C-E1NKZW8,CT,2026,monthly,1,416.00,416.00,0.00,4992.00,2080.00,Another month was never paid
+884,R-B0KSQNRW,S-MDD617,C-6N96DN2,MO,2021,other,1,414.00,414.00,0.00,4968.00,4968.00,The bill is not for a month
+885,R-JKX4QRWZ,S-9FPV55,C-MEZT73W,NJ,2025,one-time,7,413.00,413.00,0.00,2171.93,1876.93,The bill is not for a month
+886,R-6W0SRSGP,S-D2T35F,C-P50TY8V,NY,2024,monthly,1,412.90,403.47,0.00,5067.98,5067.98,"The month is above the agreement, the year is not"
+887,R-ETNGF4KE,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,410.13,410.13,0.00,4921.50,3691.15,Another month was never paid
+888,R-3KV8Y59D,S-4Q1XR0,C-9BXT3QB,MN,2024,monthly,1,407.58,397.16,0.00,5016.00,4890.96,Another month was never paid
+889,R-092JRQJA,S-G4A6W2,C-MKZTAP1,CA,2021,other,1,405.80,405.80,0.00,34767.65,27970.95,The bill is not for a month
+890,R-0FAZH0ZG,S-JD7NHM,C-2XPKBCZ,AZ,2020,monthly,1,405.00,106.83,0.00,8438.04,5892.87,Another month was never paid
+891,R-F71NM1VY,S-KGZ0YV,C-2CTT56Z,IL,2023,monthly,1,404.00,404.00,0.00,4800.00,4800.00,Another month was never paid
+892,R-HSGT8YGF,S-E4BX11,C-95EV9RQ,FL,2023,monthly,1,403.63,403.63,0.00,4843.58,4843.56,Another month was never paid
+893,R-HXX64679,S-W912HX,C-C0HEVR3,VA,2018,monthly,1,402.50,402.50,0.00,4830.00,4427.50,Another month was never paid
+894,R-ZYPQ1MAZ,S-VW24M7,C-KVHSTVF,GA,2017,monthly,2,402.32,402.32,0.00,2413.93,1810.44,Another month was never paid
+895,R-1ZFTJQZY,S-ZK47JB,C-T972B2T,CA,2021,monthly,1,400.00,73.33,0.00,5520.00,533.33,Another month was never paid
+896,R-4BNWTGSD,S-G4A6W2,C-2FZS4N9,CA,2017,other,1,399.85,399.85,0.00,5387.73,4786.71,The bill is not for a month
+897,R-RMS1SXD9,S-MDD617,C-Q9CYJDR,MO,2017,other,1,398.84,398.84,0.00,4698.72,4507.03,The bill is not for a month
+898,R-MRJS5KGP,S-SZEEP8,C-TJHTXVK,PR,2022,monthly,1,396.00,346.50,0.00,5346.00,5148.00,"The month is above the agreement, the year is not"
+899,R-7N2H22T3,S-MDD617,C-XY07WJ6,OK,2017,other,1,385.69,385.69,0.00,6844.63,4403.82,The bill is not for a month
+900,R-AYDE78XE,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,385.26,385.26,0.00,4623.15,3467.35,Another month was never paid
+901,R-GYQ4804J,S-MEB6HZ,C-1K2Q0PM,CA,2026,monthly,1,384.00,206.02,0.00,6743.81,1920.00,Another month was never paid
+902,R-PWPTPMH8,S-WBB3BM,C-Z95Q1ST,RI,2017,monthly,1,383.33,383.33,0.00,4599.98,4346.94,Another month was never paid
+903,R-78Y5P1YN,S-90DGYA,C-89EY7J5,IN,2025,monthly,1,379.96,379.96,0.00,4559.52,4559.52,Another month was never paid
+904,R-93E2EXKK,S-G4A6W2,C-RQH6QWW,CA,2021,other,1,376.90,376.90,0.00,5625.60,4731.92,The bill is not for a month
+905,R-N7J9FAYR,S-57YX20,C-GSJKNZG,MD,2018,monthly,1,371.76,371.52,0.00,4464.00,4461.12,Another month was never paid
+906,R-2R1C4DMD,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,371.52,371.52,0.00,4458.22,3343.67,Another month was never paid
+907,R-KWXZ4PHG,S-G4A6W2,C-7DVDDPC,CA,2021,other,1,370.96,370.96,0.00,34812.58,25569.28,The bill is not for a month
+908,R-KFZZVF2T,S-4Q1XR0,C-FTS72ME,MN,2024,monthly,1,367.58,367.58,0.00,4592.00,4410.96,Another month was never paid
+909,R-8TR7BA5A,S-57YX20,C-T7HA00X,PA,2021,one-time,1,364.35,364.35,0.00,4419.14,4313.43,The bill is not for a month
+910,R-HZZ4Y4GT,S-4Q1XR0,C-N0RSCVZ,MN,2024,monthly,1,360.00,360.00,0.00,4320.00,4320.00,Another month was never paid
+911,R-J398F190,S-4Q1XR0,C-Z7GB6JX,MN,2024,monthly,1,360.00,360.00,0.00,4283.64,4283.64,Another month was never paid
+912,R-XJZ6TY9Z,S-4Q1XR0,C-TW4ZWMY,MN,2024,monthly,1,360.00,360.00,0.00,4320.00,4320.00,Another month was never paid
+913,R-MGC6TCT4,S-D2T35F,C-ZX4AZND,VA,2024,monthly,1,358.85,358.85,0.00,4248.58,4248.58,Another month was never paid
+914,R-NCTC7BSM,S-MDD617,C-BEN292S,OK,2017,other,1,355.37,355.37,0.00,6051.20,4264.76,The bill is not for a month
+915,R-M7VFVR7Z,S-G4A6W2,C-2RRTSG8,CA,2021,other,1,354.78,354.78,0.00,29298.89,24454.08,The bill is not for a month
+916,R-1J9CW0MB,S-9FPV55,C-MEZT73W,NJ,2023,monthly,6,354.00,80.00,0.00,2121.55,2003.55,Another month was never paid
+917,R-4E2SRMS3,S-G4A6W2,C-SCQ73A3,CA,2020,other,1,353.94,353.94,0.00,73992.07,68781.11,The bill is not for a month
+918,R-GWR7DTAD,S-D2T35F,C-RNV2WVP,NJ,2024,monthly,1,353.23,240.62,0.00,5590.08,4572.03,"The month is above the agreement, the year is not"
+919,R-1S0FC7BN,S-PC43DN,C-MC4T5QX,KS,2020,monthly,2,352.55,302.41,0.00,5592.03,5592.03,"The month is above the agreement, the year is not"
+920,R-QX2KWFJ8,S-WTG1JC,C-6Z63GK8,MA,2019,monthly,1,352.00,352.00,0.00,4224.00,4224.00,Another month was never paid
+921,R-TAGQ59KH,S-ZZ3GSZ,C-8TYTKW4,CA,2024,monthly,1,347.90,233.79,0.00,5544.13,4174.80,Another month was never paid
+922,R-XQR4AVYF,S-4Q1XR0,C-Y385VH8,MN,2024,monthly,1,347.58,347.58,0.00,4352.00,4170.96,Another month was never paid
+923,R-XSGRTWN3,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,346.09,346.06,0.00,4153.03,3114.76,Another month was never paid
+924,R-01MNFN53,S-38QH8M,C-7Q94915,MT,2024,monthly,1,345.74,326.76,0.00,4376.66,4376.66,"The month is above the agreement, the year is not"
+925,R-6T05MDHA,S-XM7J3K,C-8R1CR68,PA,2018,one-time,1,345.00,345.00,0.00,207930.83,180786.22,The bill is not for a month
+926,R-B3PPRAT8,S-TW7Y7E,C-98MJQ8G,OH,2018,monthly,1,345.00,345.00,0.00,4140.00,3795.00,Another month was never paid
+927,R-GZY70V58,S-D2T35F,C-S63NCSF,MA,2024,monthly,1,342.19,340.38,0.00,4128.00,4128.00,"The month is above the agreement, the year is not"
+928,R-WGATB3KT,S-D2T35F,C-WWKS6YP,NY,2024,monthly,1,340.59,337.79,0.00,4120.66,4120.66,"The month is above the agreement, the year is not"
+929,R-DPVBGC60,S-46P0NB,C-T5SPTH8,NJ,2025,monthly,1,339.18,339.18,0.00,8044.80,6733.66,Another month was never paid
+930,R-5TDA6ZC8,S-C299G8,C-FMW9Y2Q,IL,2017,monthly,2,338.60,338.60,0.00,2036.64,2035.80,Another month was never paid
+931,R-6JT4VY2K,S-AHDTBY,C-752YDYR,KS,2023,monthly,1,338.10,338.10,0.00,4057.20,4057.20,Another month was never paid
+932,R-ZE3VAYEV,S-MDD617,C-NND9MKV,TX,2021,other,1,336.00,336.00,0.00,7560.00,7051.13,The bill is not for a month
+933,R-4G8NATQN,S-D2T35F,C-SRMD64Q,NJ,2024,monthly,1,334.59,324.19,0.00,4139.90,4139.90,"The month is above the agreement, the year is not"
+934,R-STCSF00G,S-D2T35F,C-ACBP595,MA,2024,monthly,1,334.59,334.59,0.00,4013.42,4013.42,"The month is above the agreement, the year is not"
+935,R-ZWPP52XJ,S-G4A6W2,C-TM1EM40,CA,2023,other,1,332.83,332.83,0.00,11464.06,6457.73,The bill is not for a month
+936,R-DRQDFN03,S-4Q1XR0,C-KFRHH7H,MN,2024,monthly,1,332.00,332.00,0.00,3984.00,3984.00,Another month was never paid
+937,R-C4V72TQZ,S-4Q1XR0,C-JZBZ884,MN,2024,monthly,1,331.12,331.12,0.00,4335.52,3973.44,Another month was never paid
+938,R-22JVY1QF,S-2AYEEK,C-4KEZYBE,OH,2024,monthly,1,330.00,330.00,0.00,3960.00,3960.00,Another month was never paid
+939,R-29D06HE7,S-JFSBZ0,C-82HYKAT,NY,2023,quarterly,1,323.64,323.64,0.00,2589.12,2589.12,"The month is above the agreement, the year is not"
+940,R-FJQC6SF1,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,320.45,320.45,0.00,3845.40,3628.23,Another month was never paid
+941,R-VSG096MH,S-Y8ET6X,C-4HH4FXQ,MT,2018,monthly,1,320.00,320.00,0.00,3840.00,3840.00,Another month was never paid
+942,R-QPY5K6DC,S-G4A6W2,C-K9NNF5S,CA,2021,other,1,317.72,317.72,0.00,24042.62,21899.42,The bill is not for a month
+943,R-YNTPH1HY,S-5RQNXT,C-0R4NARW,NJ,2025,monthly,1,316.00,316.00,0.00,3932.00,3932.00,Another month was never paid
+944,R-1KFF642T,S-NEGC80,C-8SREFPX,MT,2017,monthly,1,315.40,309.40,0.00,3856.80,3784.80,Another month was never paid
+945,R-6ZJ7DBBC,S-DHEN10,C-PSZFTFK,NY,2025,monthly,1,315.00,315.00,0.00,3780.00,3780.00,Another month was never paid
+946,R-C0WJT530,S-46P0NB,C-J0HWD1N,NJ,2021,monthly,1,315.00,315.00,0.00,4752.00,4752.00,Another month was never paid
+947,R-JJ60PS41,S-X4QTZA,C-486097X,IN,2026,monthly,1,313.65,313.65,0.00,3763.80,1254.60,Another month was never paid
+948,R-GM2YCTPF,S-4Q1XR0,C-94DR9MM,MN,2024,monthly,1,311.46,311.46,0.00,3737.40,3734.95,Another month was never paid
+949,R-7P6DT9NW,S-TW7Y7E,C-NP01822,OH,2025,monthly,1,310.00,310.00,0.00,3720.00,3720.00,Another month was never paid
+950,R-ND2P948Y,S-4Q1XR0,C-680JMJV,MN,2024,monthly,1,309.00,309.00,0.00,3708.00,3708.00,Another month was never paid
+951,R-9CP9QCDF,S-G4A6W2,C-AF4Y208,CA,2017,other,1,308.43,308.43,0.00,3845.59,3687.88,The bill is not for a month
+952,R-TX84PXEP,S-VEQHXX,C-ADBTS1F,CT,2018,monthly,4,306.02,306.02,0.00,1836.10,1836.10,Another month was never paid
+953,R-3CYJRMD8,S-FJ485V,C-WADY0PD,NY,2020,monthly,1,300.00,300.00,0.00,3600.00,3600.00,Another month was never paid
+954,R-XJXGKA2B,S-FJ485V,C-WADY0PD,NY,2022,monthly,1,300.00,300.00,0.00,3600.00,3600.00,Another month was never paid
+955,R-AGRZA4G8,S-57YX20,C-T40199F,IL,2021,monthly,3,299.94,299.94,0.00,1199.70,1199.70,Another month was never paid
+956,R-Q0YBT2J4,S-C299G8,C-PB8QGBW,IL,2017,monthly,2,291.38,290.60,0.00,1757.64,1756.08,"The month is above the agreement, the year is not"
+957,R-ATQ2M73V,S-46P0NB,C-X6Y2J69,NJ,2024,monthly,1,290.22,290.22,0.00,4028.54,3916.31,Another month was never paid
+958,R-2WEVQZP4,S-MDD617,C-ZC3R7R8,TX,2017,monthly,1,286.02,286.02,0.00,3432.24,2002.14,Another month was never paid
+959,R-MXFECPKE,S-JD7NHM,C-W0PMP96,AZ,2020,monthly,1,286.00,286.00,0.00,3432.00,3432.00,"The month is above the agreement, the year is not"
+960,R-5J69JFMR,S-MDD617,C-A4RSG18,MO,2017,other,1,280.58,280.58,0.00,3922.61,3389.95,The bill is not for a month
+961,R-361HXZJF,S-RGS3G0,C-B3D0JQ8,ID,2021,monthly,2,280.00,182.74,0.00,5040.00,4473.71,"The month is above the agreement, the year is not"
+962,R-HER2FETJ,S-FJ485V,C-S7ZDN0Z,NY,2022,monthly,1,280.00,160.00,0.00,4800.00,3360.00,Another month was never paid
+963,R-TS2P7QXP,S-FJ485V,C-S7ZDN0Z,NY,2021,monthly,1,280.00,260.00,0.00,3600.00,3360.00,Another month was never paid
+964,R-PHESJ5ZK,S-X4QTZA,C-486097X,IN,2025,monthly,1,279.65,279.65,0.00,3355.80,3222.10,Another month was never paid
+965,R-CGAT6BRQ,S-9FPV55,C-VGXNBHC,MA,2020,monthly,5,278.00,278.00,0.00,2680.51,2680.51,Another month was never paid
+966,R-28V2HJ8S,S-9FPV55,C-7HZ4BZ9,PA,2023,monthly,1,275.99,232.18,0.00,3837.60,3587.87,Another month was never paid
+967,R-PAJ1M7WQ,S-G4A6W2,C-HDT9YCV,CA,2021,other,1,275.94,275.94,0.00,26032.94,19738.18,The bill is not for a month
+968,R-MZ2MR21F,S-MDD617,C-9FHPJPJ,OK,2017,other,1,275.24,275.24,0.00,3408.34,3308.42,The bill is not for a month
+969,R-SR01YZ4A,S-9FPV55,C-65V46GJ,PA,2023,monthly,1,274.55,274.55,0.00,3283.20,3283.20,Another month was never paid
+970,R-DQJ5WQA3,S-PH6HS1,C-S3J9KP2,KS,2022,monthly,2,271.98,271.98,0.00,1631.90,1631.88,Another month was never paid
+971,R-PDB8T5ZY,S-PH6HS1,C-EPCN04J,KS,2022,monthly,1,271.96,143.92,0.00,4800.00,3108.65,Another month was never paid
+972,R-FRKNSM7E,S-FJ485V,C-FN3YQ35,NY,2022,monthly,1,270.00,270.00,0.00,3240.00,3240.00,Another month was never paid
+973,R-4BX65NZC,S-90DGYA,C-236AKCK,IN,2025,monthly,1,269.94,269.94,0.00,3239.28,3239.28,Another month was never paid
+974,R-ZXH6PG5W,S-57YX20,C-49V2W3S,NJ,2020,one-time,1,267.01,267.01,0.00,4806.18,4806.18,The bill is not for a month
+975,R-47CHS7RM,S-P8KFRB,C-86FG893,AZ,2022,monthly,1,264.60,264.60,0.00,3175.20,1587.60,Another month was never paid
+976,R-P1F4DPRD,S-PH6HS1,C-2A2V8WW,KS,2022,monthly,2,263.98,263.98,0.00,1583.90,1583.88,Another month was never paid
+977,R-KMJP416G,S-6D49BE,C-D4J17RD,CA,2021,monthly,1,263.76,263.76,0.00,3640.03,3165.12,Another month was never paid
+978,R-QHBAXQSA,S-09BK1S,C-BSYXTZB,IN,2019,monthly,1,261.36,122.72,0.00,4800.00,2922.72,Another month was never paid
+979,R-EPHXFKS5,S-MM57KM,C-7C8BM4W,MN,2024,monthly,1,260.00,260.00,0.00,3120.00,3039.16,Another month was never paid
+980,R-MVR8QV7C,S-G4A6W2,C-865EDJ0,CA,2021,other,1,253.39,253.39,0.00,23650.38,17467.23,The bill is not for a month
+981,R-E1E21S0H,S-MDD617,C-PD0BJQF,OK,2018,other,1,251.63,251.63,0.00,3566.69,3028.85,The bill is not for a month
+982,R-A666P3K3,S-D8ENX5,C-WY7ZZB6,CA,2018,monthly,1,251.06,251.06,0.00,6048.00,2965.50,Another month was never paid
+983,R-2HW5Q91Q,S-GD1FS2,C-RMW66JJ,PA,2018,monthly,2,248.92,234.96,0.00,1577.28,1577.28,"The month is above the agreement, the year is not"
+984,R-BDNVPASV,S-PH6HS1,C-FDHYDMK,KS,2022,monthly,2,247.98,247.98,0.00,1487.90,1487.88,Another month was never paid
+985,R-J2AHADQY,S-9FPV55,C-VGXNBHC,MA,2025,monthly,4,246.40,246.40,0.00,2572.80,2449.60,Another month was never paid
+986,R-4P6Q192Z,S-MDD617,C-QNVPAFW,OK,2017,other,1,245.04,245.04,0.00,4294.01,2936.56,The bill is not for a month
+987,R-P6XDB6PJ,S-X4QTZA,C-CJE1XQT,IN,2025,monthly,1,245.00,245.00,0.00,2940.00,2940.00,Another month was never paid
+988,R-EYKD11ZG,S-MDD617,C-A2HEGZN,OK,2017,other,1,244.09,244.09,0.00,3997.44,3130.79,The bill is not for a month
+989,R-FBMM90DN,S-9FPV55,C-1PZ6878,DC,2022,monthly,1,242.10,242.10,0.00,2905.20,2905.20,Another month was never paid
+990,R-TY1X3RRW,S-ENKVPZ,C-YP5H8KN,NE,2017,one-time,1,240.00,240.00,0.00,3120.00,3120.00,The bill is not for a month
+991,R-XDFHM8S1,S-GD1FS2,C-NZ4Q0QS,NJ,2019,monthly,1,239.99,239.98,0.00,2880.00,2879.88,Another month was never paid
+992,R-81PHD0SW,S-G4A6W2,C-K548Z8G,CA,2021,other,1,236.52,236.52,0.00,21015.36,16302.84,The bill is not for a month
+993,R-HQ1NFP3P,S-G4A6W2,C-732HR77,CA,2021,other,1,236.52,236.52,0.00,19928.16,16302.77,The bill is not for a month
+994,R-2BNQYNAS,S-9FPV55,C-3RB95FN,MA,2023,monthly,1,231.20,149.97,0.00,3749.18,3061.60,"The month is above the agreement, the year is not"
+995,R-X44BR5AF,S-4Q1XR0,C-VRRE8CV,MN,2024,monthly,1,230.00,230.00,0.00,2760.00,2760.00,Another month was never paid
+996,R-HH27HCH2,S-ZZ3GSZ,C-AHHK57R,CA,2018,monthly,1,227.99,217.65,0.00,2859.94,2735.88,Another month was never paid
+997,R-E19KTD7C,S-4Q1XR0,C-94DR9MM,MN,2019,monthly,1,226.46,226.46,0.00,2717.40,2717.40,Another month was never paid
+998,R-63X3ZZQH,S-ENKVPZ,C-AYMMH67,NE,2025,monthly,1,225.00,225.00,0.00,2700.00,2700.00,Another month was never paid
+999,R-QQKHE5CZ,S-ZK47JB,C-7YPP475,WI,2021,monthly,1,224.96,224.96,0.00,2699.57,2699.52,Another month was never paid
+1000,R-DPVA79C0,S-7AHWTQ,C-E7M33SM,MI,2023,monthly,1,224.95,224.95,0.00,2699.46,2699.40,Another month was never paid
+1001,R-4HDK1Q9F,S-MDD617,C-H7ARX10,OK,2017,other,1,223.75,223.75,0.00,2776.43,2685.60,The bill is not for a month
+1002,R-N8NZ8S61,S-9FPV55,C-E1E84ZA,PA,2020,monthly,1,220.00,195.01,0.00,2939.88,2640.00,Another month was never paid
+1003,R-T1KARH7K,S-DHEN10,C-9R8EJRV,NY,2018,monthly,1,218.84,218.84,0.00,2626.09,2626.09,Another month was never paid
+1004,R-NKMNZEHP,S-ZK47JB,C-W0M1BNH,MA,2019,monthly,1,216.00,216.00,0.00,22399.20,20316.60,Another month was never paid
+1005,R-HHTWCYRS,S-G4A6W2,C-MDMN9VH,CA,2021,other,1,212.87,212.87,0.00,19976.38,14672.46,The bill is not for a month
+1006,R-13F4352J,S-RGBJ34,C-PYNXVQY,LA,2023,on delivery,1,212.50,212.50,0.00,25500.00,1912.50,The bill is not for a month
+1007,R-4N1SP14G,S-RGBJ34,C-D784KYE,LA,2022,on delivery,1,212.50,212.50,0.00,5801.25,5790.61,The bill is not for a month
+1008,R-QPZNH3V7,S-MDD617,C-YP050S0,OK,2017,other,1,212.38,212.38,0.00,3013.92,2532.40,The bill is not for a month
+1009,R-GK61TQTA,S-CP0PWD,C-VFM8259,ID,2019,monthly,1,211.40,211.40,0.00,2536.80,2536.80,Another month was never paid
+1010,R-70220NE9,S-MWJ7RJ,C-SW7AK4X,CT,2025,monthly,1,211.20,211.20,0.00,2534.40,2534.40,Another month was never paid
+1011,R-MGZHB90V,S-G4A6W2,C-D0VD8W3,CA,2018,other,1,211.19,211.19,0.00,5745.79,2530.12,The bill is not for a month
+1012,R-JG8053QY,S-C299G8,C-P2ZVGPK,IL,2017,monthly,2,207.00,207.00,0.00,1243.20,1243.20,Another month was never paid
+1013,R-NE88ZR9Q,S-MDD617,C-DX5MRZZ,MO,2017,other,1,204.63,204.63,0.00,6082.20,2293.20,The bill is not for a month
+1014,R-GAFVMJ3B,S-MDD617,C-BH82G0F,OK,2017,other,1,204.54,204.54,0.00,2830.17,2455.36,The bill is not for a month
+1015,R-4DCBMDXM,S-Y8ET6X,C-N3KS3XN,MT,2021,monthly,1,204.00,204.00,0.00,2870.40,1672.20,Another month was never paid
+1016,R-MRAZYRJY,S-AA56C9,C-865Y970,MN,2026,monthly,1,204.00,204.00,0.00,2448.00,816.00,Another month was never paid
+1017,R-8JBKSYA4,S-9FPV55,C-4JBY8RB,MA,2020,monthly,3,202.80,112.88,0.00,1890.24,1423.60,Another month was never paid
+1018,R-2X9NGV79,S-Y8MEQV,C-PBEEH2R,TX,2018,monthly,2,200.00,200.00,0.00,1200.00,1100.00,Another month was never paid
+1019,R-5R4BSM0S,S-ZCR6NA,C-VBS4WFW,TN,2025,monthly,1,199.48,199.48,0.00,1396.33,1196.88,Another month was never paid
+1020,R-Z5VSN1YW,S-9FPV55,C-EANMS0P,RI,2018,monthly,2,197.98,80.97,0.00,2663.86,2588.62,Another month was never paid
+1021,R-AA64FEH4,S-G4A6W2,C-TMJHPXP,CA,2021,other,1,192.24,192.24,0.00,17212.50,13251.84,The bill is not for a month
+1022,R-7WREDCRE,S-2W4H4S,C-75E3WE4,CA,2023,monthly,1,186.72,22.90,0.00,13490.28,13250.93,"The month is above the agreement, the year is not"
+1023,R-4YZPD80D,S-G4A6W2,C-6NFJD3K,CA,2021,other,1,185.00,185.00,0.00,16459.97,12752.39,The bill is not for a month
+1024,R-7F97R6RC,S-G4A6W2,C-J70HPXZ,CA,2021,other,1,185.00,185.00,0.00,16459.87,12752.34,The bill is not for a month
+1025,R-95WT7ZET,S-9FPV55,C-VGXNBHC,MA,2024,monthly,3,184.80,184.80,0.00,3072.00,3010.40,Another month was never paid
+1026,R-1NGDKXDN,S-9FPV55,C-GVT1J9N,NJ,2022,monthly,1,184.00,184.00,0.00,2207.95,2207.95,Another month was never paid
+1027,R-B0PRGT3V,S-46P0NB,C-BHW4WXS,NJ,2021,monthly,1,181.94,112.96,0.00,3011.04,1919.40,Another month was never paid
+1028,R-FVDFJYSR,S-57YX20,C-7927V2H,CO,2018,monthly,1,179.90,139.80,0.00,2640.00,2158.80,Another month was never paid
+1029,R-TEC9JVFX,S-57YX20,C-JM0PNQ7,IN,2018,monthly,1,178.08,175.08,0.00,2172.96,2136.96,Another month was never paid
+1030,R-SNYVC22V,S-MDD617,C-5FABC34,MO,2017,other,1,177.43,177.43,0.00,2331.00,2131.98,The bill is not for a month
+1031,R-GQXK2ZFM,S-38QH8M,C-RXVY6XX,IA,2017,monthly,1,177.08,101.47,0.00,3032.32,2394.03,Another month was never paid
+1032,R-M77ANSTC,S-9FPV55,C-GAWMVV8,MA,2023,monthly,1,176.00,78.40,0.00,3283.20,2288.00,"The month is above the agreement, the year is not"
+1033,R-0S2T1NPS,S-G4A6W2,C-T7SWYM4,CA,2021,other,1,175.68,175.68,0.00,22908.48,13861.73,The bill is not for a month
+1034,R-GMDBE8YM,S-GD1FS2,C-NN6H6Z6,PA,2018,monthly,1,175.55,160.19,0.00,5544.00,5544.00,Another month was never paid
+1035,R-041BQ8JJ,S-2W4H4S,C-9XSZ42F,NJ,2018,monthly,1,175.01,168.94,0.00,2172.96,2100.12,Another month was never paid
+1036,R-T8YM8SBY,S-G0V9QH,C-RVQSQT7,GA,2025,monthly,1,172.80,170.82,0.00,2097.42,2073.60,Another month was never paid
+1037,R-KQM5AP55,S-MDD617,C-NNM3BZ7,OK,2017,other,1,172.33,172.33,0.00,2135.04,2069.18,The bill is not for a month
+1038,R-G4X28CH0,S-9FPV55,C-5T6SS7D,PA,2022,monthly,1,170.10,170.10,0.00,2041.20,1871.10,Another month was never paid
+1039,R-7W5M8JXW,S-217VHA,C-5MA0JV9,PR,2019,monthly,1,170.00,170.00,0.00,9180.00,9180.00,"The month is above the agreement, the year is not"
+1040,R-FHM3YN59,S-PH6HS1,C-FBKQ10W,KS,2022,monthly,2,167.98,167.98,0.00,1007.90,1007.88,Another month was never paid
+1041,R-4A3TZA4Y,S-MDD617,C-H7D9GXH,OK,2018,other,1,166.94,166.94,0.00,2282.04,2008.50,The bill is not for a month
+1042,R-J8SA821C,S-G4A6W2,C-YKW27Z1,CA,2021,other,1,164.82,164.82,0.00,16852.03,11284.47,The bill is not for a month
+1043,R-ZMW95HXX,S-MDD617,C-0S50B1F,OK,2017,other,1,164.05,164.05,0.00,2149.42,1969.25,The bill is not for a month
+1044,R-G3GSR520,S-X4QTZA,C-1XAG30F,IN,2025,monthly,1,163.20,163.20,0.00,1958.40,1958.40,Another month was never paid
+1045,R-WETATX14,S-57YX20,C-18XFDM2,WA,2022,monthly,1,161.35,161.35,0.00,4043.23,4043.23,"The month is above the agreement, the year is not"
+1046,R-9EXH46WN,S-9FPV55,C-QR90Z8Y,NJ,2025,one-time,1,161.10,161.10,0.00,2768.90,2768.90,The bill is not for a month
+1047,R-79CDCAMS,S-57YX20,C-5ASK490,NJ,2018,monthly,1,159.88,159.88,0.00,1918.56,1918.56,Another month was never paid
+1048,R-W37H0RWK,S-MDD617,C-WTNSEMC,OK,2017,other,1,157.66,157.66,0.00,2417.18,1867.40,The bill is not for a month
+1049,R-KJ8GEGE6,S-EKH50Y,C-P5T07HB,GA,2020,monthly,1,153.85,153.85,0.00,1943.46,1911.11,Another month was never paid
+1050,R-AWV713YZ,S-9FPV55,C-87YRFR8,MA,2020,monthly,1,153.59,145.10,0.00,1944.96,1944.96,Another month was never paid
+1051,R-3PFE24WY,S-4Q1XR0,C-8X5C8QZ,MN,2022,monthly,1,150.00,150.00,0.00,1800.00,1800.00,Another month was never paid
+1052,R-KDHZ58NV,S-9PGCPF,C-TAE3WDE,TX,2017,other,1,149.70,149.70,0.00,1796.45,1796.42,The bill is not for a month
+1053,R-75MVG08M,S-MDD617,C-G78PRJ7,TX,2018,other,1,148.11,148.11,0.00,1824.48,1766.17,The bill is not for a month
+1054,R-TBX37YVC,S-P8KFRB,C-86FG893,AZ,2022,monthly,1,147.60,147.60,0.00,1771.20,885.60,Another month was never paid
+1055,R-WZNJWRAQ,S-3Q3782,C-2V9QAZA,LA,2017,one-time,2,146.82,146.82,0.00,2956.51,2734.73,The bill is not for a month
+1056,R-MTWBMY63,S-G4A6W2,C-XM1DB3D,CA,2021,other,1,146.79,146.79,0.00,5148.64,3784.70,The bill is not for a month
+1057,R-AFVPQQJ3,S-9FPV55,C-EANMS0P,RI,2022,monthly,1,146.39,146.39,0.00,2304.72,2195.85,Another month was never paid
+1058,R-HV7S9KBS,S-MDD617,C-11HZTMA,TX,2018,other,1,146.39,146.39,0.00,1841.76,1766.15,The bill is not for a month
+1059,R-JR3T3VAK,S-9FPV55,C-EANMS0P,RI,2020,monthly,1,146.39,70.79,0.00,2663.86,1756.75,Another month was never paid
+1060,R-MWQKDFZK,S-G4A6W2,C-N754PVH,CA,2021,other,1,141.16,141.16,0.00,10752.96,9729.94,The bill is not for a month
+1061,R-6T09511R,S-KF81PP,C-2BC9BBE,KS,2026,monthly,1,140.00,127.40,0.00,1831.20,700.00,Another month was never paid
+1062,R-VF8775EJ,S-RSTAFN,C-G78H9ZR,IA,2023,monthly,1,140.00,140.00,0.00,1680.00,1680.00,Another month was never paid
+1063,R-XHV1VATD,S-ENKVPZ,C-K2CDDNA,NE,2025,monthly,1,140.00,140.00,0.00,1680.00,1680.00,Another month was never paid
+1064,R-517GSSBZ,S-MDD617,C-F0ZG0HR,OK,2017,other,1,139.42,139.42,0.00,2813.72,1668.59,The bill is not for a month
+1065,R-0YAHVBKT,S-G4A6W2,C-732HR77,CA,2021,other,1,138.81,138.81,0.00,11691.22,9564.24,The bill is not for a month
+1066,R-ZY6ZRWC0,S-G4A6W2,C-732HR77,CA,2021,other,1,138.75,138.75,0.00,11691.22,9564.24,The bill is not for a month
+1067,R-55YH1DJ4,S-MDD617,C-G8B68B2,OK,2017,other,1,138.52,138.52,0.00,1670.54,1664.64,The bill is not for a month
+1068,R-AH67MYVR,S-PH6HS1,C-ETFSTHS,KS,2022,monthly,2,135.98,103.98,0.00,1007.90,847.88,Another month was never paid
+1069,R-KMMEDYHS,S-WJCB9E,C-P0892Y2,PA,2018,monthly,1,135.60,30.92,0.00,2883.36,2883.36,"The month is above the agreement, the year is not"
+1070,R-CFNJJFPE,S-MDD617,C-EFK61FJ,OK,2018,other,1,134.54,134.54,0.00,2034.47,1620.61,The bill is not for a month
+1071,R-X2KB5XPN,S-57YX20,C-C40736P,MI,2018,monthly,1,133.92,133.92,0.00,1607.04,1607.04,Another month was never paid
+1072,R-T0NFV66F,S-GD1FS2,C-67GCF89,MD,2018,monthly,1,132.00,132.00,0.00,1584.00,1584.00,Another month was never paid
+1073,R-8GD5MFWF,S-PH6HS1,C-NSZQ9EY,KS,2022,monthly,1,131.99,131.99,0.00,1583.90,1583.90,Another month was never paid
+1074,R-7RTV2N10,S-WPQK0B,C-EBDAKJ5,NV,2020,one-time,1,130.80,130.80,0.00,1569.60,1569.60,The bill is not for a month
+1075,R-R9WPQHM6,S-MDD617,C-PG43SZN,OK,2017,other,1,128.19,128.19,0.00,1672.28,1492.23,The bill is not for a month
+1076,R-GRBA6RMN,S-ZHJ4ZF,C-JG1M1GQ,CA,2025,monthly,1,128.00,128.00,0.00,1536.00,1536.00,Another month was never paid
+1077,R-21ZWQENQ,S-ZK47JB,C-DQJZH5S,NC,2021,monthly,1,127.50,127.50,0.00,3570.00,3230.00,Another month was never paid
+1078,R-5WN6T60R,S-RPM1AD,C-JNNY6EF,GA,2024,monthly,1,126.00,126.00,0.00,1512.00,1512.00,Another month was never paid
+1079,R-WX7JS7Y4,S-G4A6W2,C-T7SWYM4,CA,2021,other,1,125.84,125.84,0.00,11092.51,8608.31,The bill is not for a month
+1080,R-MMYSF5X6,S-G4A6W2,C-0BZCBD2,CA,2021,other,1,123.62,123.62,0.00,11196.19,10553.15,The bill is not for a month
+1081,R-K0M2F6TP,S-G4A6W2,C-D77X280,CA,2021,other,1,123.61,123.61,0.00,10126.08,8517.50,The bill is not for a month
+1082,R-RWSQ5S3E,S-G4A6W2,C-YTKHEGP,CA,2021,other,1,123.61,123.61,0.00,11600.60,8517.50,The bill is not for a month
+1083,R-Y492GSGW,S-G4A6W2,C-YTKHEGP,CA,2021,other,1,123.61,123.61,0.00,11600.60,8517.50,The bill is not for a month
+1084,R-BC5H6RJT,S-9FPV55,C-N4BVXFF,PA,2023,monthly,1,123.33,123.33,0.00,1717.20,981.78,Another month was never paid
+1085,R-PAWJJBQM,S-189CBG,C-SRRYKM3,AR,2017,one-time,1,123.20,123.20,0.00,5229.50,246.40,The bill is not for a month
+1086,R-MGRM104V,S-G4A6W2,C-KJJEHBE,CA,2021,other,1,122.08,122.08,0.00,11496.38,8402.50,The bill is not for a month
+1087,R-719JA205,S-RAX4KB,C-J30XA4A,MD,2024,one-time,1,122.00,122.00,0.00,1674.00,1464.00,The bill is not for a month
+1088,R-Z0X4P00J,S-G4A6W2,C-N754PVH,CA,2021,other,1,120.20,120.20,0.00,13292.26,8570.66,The bill is not for a month
+1089,R-K5A6RF1P,S-ENKVPZ,C-44J0NQ8,NE,2025,monthly,1,120.00,120.00,0.00,1440.00,1440.00,Another month was never paid
+1090,R-PDFQFPY8,S-PC43DN,C-5BBCE1W,KS,2024,monthly,1,120.00,120.00,0.00,1440.00,1440.00,Another month was never paid
+1091,R-EWVZQHKA,S-CK9WFR,C-V7R8TMA,FL,2018,monthly,1,119.00,119.00,0.00,2116.80,1224.92,Another month was never paid
+1092,R-M7MHMJ2K,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,118.29,118.29,0.00,1419.43,1064.56,Another month was never paid
+1093,R-S60MN3FR,S-5RK89T,C-WJQRVTF,KS,2023,monthly,1,118.29,118.29,0.00,1419.52,1419.52,"The month is above the agreement, the year is not"
+1094,R-KYBQRH4R,S-MDD617,C-K4BEEVV,OK,2017,other,1,117.18,117.18,0.00,1432.62,1403.45,The bill is not for a month
+1095,R-9KFYY6B8,S-57YX20,C-H0F44DG,CT,2019,one-time,1,116.91,116.91,0.00,1402.92,1169.10,The bill is not for a month
+1096,R-52ZBQZB0,S-MDD617,C-VQE5X7V,OK,2017,other,1,116.68,116.68,0.00,1547.42,1400.00,The bill is not for a month
+1097,R-CJ6WR9K5,S-QVXX8M,C-KCZN8GJ,WY,2017,monthly,1,115.50,115.50,0.00,1558.20,1535.30,Another month was never paid
+1098,R-VVG8FF75,S-MDD617,C-NW812FD,MO,2017,other,1,115.16,115.16,0.00,2466.82,1136.27,The bill is not for a month
+1099,R-1MBQ1V1H,S-MDD617,C-TRHWKBK,KS,2017,other,1,115.12,115.12,0.00,1941.08,1381.70,The bill is not for a month
+1100,R-1SHFD2ED,S-MDD617,C-BTSZY62,MO,2017,other,1,114.04,114.04,0.00,1519.97,1369.08,The bill is not for a month
+1101,R-PBJGKAV4,S-MDD617,C-367JBB9,OK,2017,other,1,112.88,112.88,0.00,1410.41,1353.60,The bill is not for a month
+1102,R-D87RKHF5,S-5V0A4W,C-0DGESKX,CA,2023,monthly,1,111.56,111.56,0.00,13428.20,13428.18,Another month was never paid
+1103,R-24WM0NYG,S-MDD617,C-C7VMC4X,TX,2017,other,1,111.50,111.50,0.00,5104.51,1338.39,The bill is not for a month
+1104,R-BQSB2D43,S-G4A6W2,C-PZ4EDQP,CA,2021,other,1,111.24,111.24,0.00,8089.42,7668.69,The bill is not for a month
+1105,R-XZDYPJ9Y,S-9FPV55,C-9V2GGDE,MA,2020,monthly,1,111.20,111.20,0.00,4884.77,3859.27,Another month was never paid
+1106,R-B408TC50,S-G4A6W2,C-XFKRSV5,CA,2021,other,1,109.88,109.88,0.00,9000.96,7571.12,The bill is not for a month
+1107,R-J9640WE3,S-G4A6W2,C-1RRTSWY,CA,2021,other,1,109.88,109.88,0.00,8070.14,7571.12,The bill is not for a month
+1108,R-JQJK9TT1,S-G4A6W2,C-C1VGXFV,CA,2021,other,1,109.88,109.88,0.00,9000.96,7571.12,The bill is not for a month
+1109,R-26MH5AXD,S-MDD617,C-5H6NM1G,TX,2017,other,1,109.58,109.58,0.00,1461.72,1315.75,The bill is not for a month
+1110,R-A0JJ9WCZ,S-MDD617,C-D574HKE,OK,2017,other,1,108.13,108.13,0.00,1432.33,1297.02,The bill is not for a month
+1111,R-QDS80M5M,S-ZK47JB,C-H3EQJMT,CA,2023,monthly,1,107.56,107.56,0.00,5761.15,5274.64,Another month was never paid
+1112,R-X0HB1EQ5,S-MDD617,C-6TBDHP8,OK,2017,other,1,106.01,106.01,0.00,1586.78,1317.29,The bill is not for a month
+1113,R-52XNFJ89,S-G4A6W2,C-0CZPTR5,CA,2021,other,1,105.87,105.87,0.00,16253.06,7297.52,The bill is not for a month
+1114,R-57C2EC3T,S-MDD617,C-3PJ723D,OK,2017,other,1,104.57,104.57,0.00,1382.40,1253.68,The bill is not for a month
+1115,R-5REYS61Q,S-PC43DN,C-EX19476,OK,2025,monthly,1,104.00,104.00,0.00,1248.00,832.00,Another month was never paid
+1116,R-QD4WH1V4,S-PC43DN,C-5BBCE1W,KS,2020,monthly,1,103.91,103.91,0.00,1246.90,1246.90,Another month was never paid
+1117,R-7FXGSTY8,S-MDD617,C-E104B9A,OK,2017,other,1,103.21,103.21,0.00,1450.44,1238.07,The bill is not for a month
+1118,R-1WHNPAJN,S-VW24M7,C-KVHSTVF,GA,2017,monthly,1,102.85,102.85,0.00,1234.20,925.65,Another month was never paid
+1119,R-YVMACDZP,S-7PZY6D,C-DSVQTW3,PA,2024,monthly,1,102.36,102.36,0.00,1228.32,1228.32,"The month is above the agreement, the year is not"
+1120,R-SBDH2EBR,S-6RFM9Q,C-RWV0YT1,MT,2017,monthly,1,100.22,20.44,0.00,2160.00,2159.38,Another month was never paid
+1121,R-3AVHM7F1,S-PCGBBZ,C-CV5VHQ1,KS,2018,monthly,1,99.98,99.93,0.00,1199.70,1199.70,Another month was never paid
+1122,R-WBC07XE7,S-MDD617,C-XH1R8QM,TX,2017,other,1,99.44,99.44,0.00,1349.24,1193.44,The bill is not for a month
+1123,R-VWZBESWB,S-QADV52,C-PSW0ZC6,CA,2017,monthly,1,98.98,98.98,0.00,1187.78,1187.76,Another month was never paid
+1124,R-QPTY3DD6,S-KK2PZ0,C-QBNYP75,IN,2021,monthly,1,98.78,98.78,0.00,7737.30,7737.30,Another month was never paid
+1125,R-8ZB1AJJ1,S-X4QTZA,C-486097X,IN,2025,monthly,1,98.18,98.18,0.00,1178.10,1178.10,Another month was never paid
+1126,R-J8JCTPN3,S-G4A6W2,C-200F5EP,CA,2021,other,1,97.82,97.82,0.00,7563.36,5976.59,The bill is not for a month
+1127,R-4RAFVHJ1,S-MDD617,C-MJ283RA,OK,2017,other,1,96.59,96.59,0.00,1253.84,1161.29,The bill is not for a month
+1128,R-EHWDQV0F,S-YG2FY0,C-VFWHV16,AZ,2019,monthly,1,96.28,96.28,0.00,1155.46,1155.46,Another month was never paid
+1129,R-G1R1BGE1,S-G4A6W2,C-YK64N7F,CA,2021,other,1,96.14,96.14,0.00,8553.64,6627.06,The bill is not for a month
+1130,R-0W07B1V6,S-ZCR6NA,C-VBS4WFW,TN,2025,monthly,1,94.48,94.48,0.00,1133.70,1133.70,Another month was never paid
+1131,R-1VY6NREY,S-ZCR6NA,C-VBS4WFW,TN,2025,monthly,1,94.48,94.48,0.00,1133.70,1133.70,Another month was never paid
+1132,R-0RSSMQ2A,S-MDD617,C-Z5AWFS3,OK,2017,other,1,94.05,94.05,0.00,1138.86,1130.36,The bill is not for a month
+1133,R-46R6SZZN,S-MDD617,C-466BCYC,MO,2017,other,1,90.24,90.24,0.00,1861.70,944.37,The bill is not for a month
+1134,R-9ESQNHN2,S-AA56C9,C-A42GAWA,MN,2026,monthly,1,90.00,90.00,0.00,1076.93,360.00,Another month was never paid
+1135,R-T3QZZZZ8,S-G4A6W2,C-GAY3G89,CA,2021,other,1,89.00,89.00,0.00,7291.10,6134.86,The bill is not for a month
+1136,R-XZF9AEMK,S-3Q3782,C-BEJD1C4,LA,2017,one-time,1,86.78,86.78,0.00,1584.00,1132.30,The bill is not for a month
+1137,R-0DY3201V,S-C299G8,C-P2ZVGPK,IL,2025,other,1,86.48,86.48,0.00,1087.06,951.28,The bill is not for a month
+1138,R-MGWN162V,S-MZMEEE,C-WXR9BCP,KY,2021,monthly,1,85.49,80.36,0.00,1087.45,1087.45,"The month is above the agreement, the year is not"
+1139,R-E99MKN4S,S-46P0NB,C-HR8RQ6P,NJ,2021,monthly,1,85.42,58.47,0.00,3740.34,3318.99,Another month was never paid
+1140,R-8DVJGFQ7,S-MDD617,C-BB80R3D,OK,2017,other,1,85.22,85.22,0.00,1160.88,1024.26,The bill is not for a month
+1141,R-9RFKQETZ,S-ENKVPZ,C-WVA68X4,NE,2025,monthly,1,84.00,84.00,0.00,1008.00,1008.00,Another month was never paid
+1142,R-GC7DMNA4,S-MDD617,C-GJ532Y0,OK,2017,other,1,83.73,83.73,0.00,1104.00,1008.40,The bill is not for a month
+1143,R-C5JYW6EK,S-G4A6W2,C-MJAWZMV,CA,2021,other,1,83.61,83.61,0.00,7068.60,6107.47,The bill is not for a month
+1144,R-DJ9K7MWR,S-G4A6W2,C-MJAWZMV,CA,2021,other,1,83.61,83.61,0.00,7068.60,6107.47,The bill is not for a month
+1145,R-G38W1E6Y,S-MDD617,C-BY7R5XS,OK,2017,other,1,82.83,82.83,0.00,1020.67,993.58,The bill is not for a month
+1146,R-K5DRE1EW,S-G4A6W2,C-HDJ84JC,CA,2021,other,1,82.41,82.41,0.00,8426.02,5673.50,The bill is not for a month
+1147,R-Q4X1R5J7,S-G4A6W2,C-9ZCASVN,CA,2021,other,1,81.76,81.76,0.00,5994.53,5899.45,The bill is not for a month
+1148,R-FW8VPNMK,S-MDD617,C-XV5A7FZ,TX,2017,other,1,81.34,81.34,0.00,1210.46,976.47,The bill is not for a month
+1149,R-F7H5HYXC,S-HHWMWW,C-ASNN4JK,IL,2020,monthly,1,80.49,47.16,0.00,1365.84,965.88,Another month was never paid
+1150,R-2GK5WH9N,S-MDD617,C-CAAWC6P,OK,2017,other,1,79.41,79.41,0.00,1014.30,954.22,The bill is not for a month
+1151,R-EZ3VP8YG,S-MDD617,C-S36NNPH,OK,2017,other,1,78.13,78.13,0.00,1128.71,938.11,The bill is not for a month
+1152,R-2GGPEWXD,S-MDD617,C-8ZTVQRW,OK,2017,other,1,77.37,77.37,0.00,966.52,928.32,The bill is not for a month
+1153,R-SAFHQ9XX,S-MDD617,C-C8N0QQ8,OK,2018,other,1,77.06,77.06,0.00,1157.28,932.00,The bill is not for a month
+1154,R-P16BP9K2,S-ENKVPZ,C-XFPQHSP,NE,2025,monthly,1,77.00,77.00,0.00,924.00,924.00,Another month was never paid
+1155,R-3T1AZ2GX,S-MDD617,C-MYB84YH,OK,2017,other,1,76.55,76.55,0.00,1116.32,928.74,The bill is not for a month
+1156,R-SF5HHRR9,S-MDD617,C-E5M24J0,OK,2017,other,1,76.09,76.09,0.00,1963.78,946.56,The bill is not for a month
+1157,R-FXD0GG34,S-G4A6W2,C-DESGSE7,CA,2021,other,1,75.96,75.96,0.00,12633.22,3593.77,The bill is not for a month
+1158,R-33ADS865,S-FJ485V,C-0024FBR,NY,2023,monthly,1,75.00,75.00,0.00,900.00,900.00,Another month was never paid
+1159,R-85XSHJ4R,S-57YX20,C-AE60KC4,MI,2020,one-time,1,74.94,74.94,0.00,1439.28,899.28,The bill is not for a month
+1160,R-QQMJMV76,S-MDD617,C-EFTVATQ,OK,2017,other,1,74.63,74.63,0.00,1910.66,896.41,The bill is not for a month
+1161,R-CKJX9XJS,S-MDD617,C-ZGWXWRY,OK,2017,other,1,74.25,74.25,0.00,2067.94,1573.54,The bill is not for a month
+1162,R-BY11191A,S-G4A6W2,C-DYQ53GZ,CA,2021,other,1,74.16,74.16,0.00,5978.88,5112.47,The bill is not for a month
+1163,R-FGB6RP5F,S-MDD617,C-QS7V94Z,OK,2017,other,1,74.06,74.06,0.00,977.62,889.87,The bill is not for a month
+1164,R-FVXZG02K,S-G4A6W2,C-2WM2DFQ,CA,2021,other,1,73.97,73.97,0.00,5043.84,4731.92,The bill is not for a month
+1165,R-XGX83QXN,S-MDD617,C-BD6JZ93,OK,2017,other,1,73.50,73.50,0.00,923.04,883.08,The bill is not for a month
+1166,R-Q6ZJ8G2E,S-MDD617,C-H7ARX10,OK,2018,other,1,73.14,73.14,0.00,962.59,879.04,The bill is not for a month
+1167,R-GKMWS0FF,S-ZZ3GSZ,C-MMDPZX6,CA,2017,monthly,1,71.99,71.99,0.00,863.89,863.89,Another month was never paid
+1168,R-YYHK55H3,S-0EYZ8H,C-FCWT4MW,CO,2019,monthly,1,71.99,71.99,0.00,863.90,863.90,Another month was never paid
+1169,R-XHYQSG6Z,S-MDD617,C-EVB3PBV,OK,2017,other,1,70.82,70.82,0.00,935.71,850.64,The bill is not for a month
+1170,R-A0GTKY8J,S-MDD617,C-NX58XY1,AR,2017,other,1,70.68,70.68,0.00,853.66,821.22,The bill is not for a month
+1171,R-RQC85F7M,S-MDD617,C-C4B5722,OK,2018,other,1,70.28,70.28,0.00,2324.47,858.62,The bill is not for a month
+1172,R-Y7KKAPTD,S-ENKVPZ,C-N4P9A5Q,NE,2025,monthly,1,70.00,70.00,0.00,840.00,840.00,Another month was never paid
+1173,R-51X2S2R6,S-MDD617,C-G9Z4DZH,OK,2017,other,1,69.87,69.87,0.00,911.09,838.83,The bill is not for a month
+1174,R-HS1JA6E9,S-MDD617,C-YP050S0,OK,2018,other,1,68.46,68.46,0.00,1667.95,828.79,The bill is not for a month
+1175,R-NJKERQ7N,S-CK9WFR,C-ZRQYZEF,SC,2022,monthly,1,68.42,68.42,0.00,821.02,684.19,Another month was never paid
+1176,R-JJKAEPV7,S-G4A6W2,C-N4NMQCS,CA,2021,other,1,67.58,67.58,0.00,13631.23,4657.89,The bill is not for a month
+1177,R-DBDFRXN1,S-MDD617,C-HBN48HZ,OK,2017,other,1,66.83,66.83,0.00,862.70,802.40,The bill is not for a month
+1178,R-CF2JXBEP,S-FNE40V,C-B4H4S53,NM,2018,other,1,65.90,65.90,0.00,10682.46,7945.85,The bill is not for a month
+1179,R-JF8B2799,S-MDD617,C-QNPKTWJ,OK,2017,other,1,65.22,65.22,0.00,847.80,781.51,The bill is not for a month
+1180,R-A365QQPJ,S-MDD617,C-NFGPF7V,TX,2018,other,1,64.13,64.13,0.00,4173.10,2688.85,The bill is not for a month
+1181,R-J82RC00V,S-9FPV55,C-52GS69S,NY,2020,monthly,1,64.00,63.21,0.00,777.50,704.00,Another month was never paid
+1182,R-T5B9YEH9,S-MDD617,C-A40GJSF,OK,2017,other,1,63.86,63.86,0.00,878.28,765.68,The bill is not for a month
+1183,R-H6K5MMFG,S-MDD617,C-4HFYK2F,OK,2018,other,1,62.62,62.62,0.00,2902.70,2113.48,The bill is not for a month
+1184,R-ZKRNQ0KN,S-ENKVPZ,C-XFPQHSP,NE,2025,monthly,1,61.88,61.88,0.00,890.40,890.40,Another month was never paid
+1185,R-DW7P3VH6,S-MDD617,C-5SG043F,TX,2017,other,1,61.33,61.33,0.00,1047.37,858.61,The bill is not for a month
+1186,R-HR9PE9YW,S-JD7NHM,C-CQ1B4R0,AZ,2019,monthly,1,61.20,61.20,0.00,734.40,734.40,Another month was never paid
+1187,R-K6KARSJ1,S-G4A6W2,C-PKET4SC,CA,2021,other,1,60.44,60.44,0.00,17470.66,4166.35,The bill is not for a month
+1188,R-6H90NCW8,S-MDD617,C-2SJ3FF9,OK,2017,other,1,59.99,59.99,0.00,941.28,719.60,The bill is not for a month
+1189,R-PVFS1P4A,S-90DGYA,C-236AKCK,IN,2025,monthly,1,59.97,59.97,0.00,1469.64,1469.64,Another month was never paid
+1190,R-0EF2GHE0,S-9FPV55,C-5TK1W0F,NJ,2021,monthly,1,59.60,59.60,0.00,10804.56,6369.92,Another month was never paid
+1191,R-7YAQZTE9,S-MDD617,C-NK5MAAP,OK,2017,other,1,59.42,59.42,0.00,1190.38,712.56,The bill is not for a month
+1192,R-QGHMAMFD,S-MDD617,C-A6J29DH,OK,2017,other,1,59.35,59.35,0.00,802.08,712.83,The bill is not for a month
+1193,R-4KV9ETSD,S-MDD617,C-G5BPWYK,OK,2017,other,1,57.86,57.86,0.00,743.23,695.42,The bill is not for a month
+1194,R-S6Q1P3SB,S-WH0HVT,C-3YXMS62,MO,2017,other,1,56.80,56.80,0.00,778.68,675.79,The bill is not for a month
+1195,R-9NNDHHS7,S-5RK89T,C-J9V7P1Z,KS,2020,one-time,1,56.40,56.40,0.00,676.80,620.40,The bill is not for a month
+1196,R-4JBT4P0G,S-MDD617,C-8W3V07P,MO,2017,other,1,56.05,56.05,0.00,1767.67,1130.72,The bill is not for a month
+1197,R-2FSPZAWR,S-MDD617,C-TC07BYQ,OK,2017,other,1,55.35,55.35,0.00,680.62,665.95,The bill is not for a month
+1198,R-DPSS1C2Z,S-P9XDED,C-Z7B3BHZ,MS,2021,monthly,1,55.25,55.25,0.00,663.00,663.00,Another month was never paid
+1199,R-AYZS9QX2,S-G4A6W2,C-TVTQC1Q,CA,2021,other,1,54.94,54.94,0.00,4500.48,3785.58,The bill is not for a month
+1200,R-GDYNAS4S,S-MDD617,C-CV2AVP1,AR,2017,other,1,54.69,54.69,0.00,1036.37,644.22,The bill is not for a month
+1201,R-1DNGPCWD,S-WH0HVT,C-4GEE08D,LA,2025,other,1,53.98,53.98,0.00,744.98,719.76,The bill is not for a month
+1202,R-KWG7MJS0,S-CK9WFR,C-DTC58EJ,AL,2021,monthly,1,53.98,35.98,0.00,917.77,683.76,Another month was never paid
+1203,R-MZ44Z3WS,S-CK9WFR,C-DTC58EJ,AL,2022,monthly,1,53.98,53.98,0.00,647.78,647.76,Another month was never paid
+1204,R-9XV0V7XN,S-MDD617,C-WFASERF,OK,2017,other,1,53.50,53.50,0.00,691.74,643.74,The bill is not for a month
+1205,R-PWG4NNQC,S-MDD617,C-SK7ASAC,MO,2017,other,1,53.21,53.21,0.00,2028.24,670.80,The bill is not for a month
+1206,R-9V6J6X0X,S-MDD617,C-E3Q0EQP,TX,2017,other,1,53.02,53.02,0.00,948.78,640.04,The bill is not for a month
+1207,R-P9FX58X1,S-MDD617,C-XGPRS7X,OK,2018,other,1,52.45,52.45,0.00,685.61,632.25,The bill is not for a month
+1208,R-1YECP8CH,S-MDD617,C-63EXQWC,OK,2017,other,1,52.06,52.06,0.00,654.84,626.17,The bill is not for a month
+1209,R-34MB0RGJ,S-9FPV55,C-65PSFK4,VA,2022,monthly,1,52.00,52.00,0.00,623.95,623.95,Another month was never paid
+1210,R-Q95Q98NF,S-36XMA8,C-J42T0V5,AK,2019,monthly,1,52.00,52.00,0.00,624.00,624.00,Another month was never paid
+1211,R-SC6RXN8F,S-57YX20,C-N547GG0,FL,2018,monthly,1,51.96,51.92,0.00,624.00,623.52,Another month was never paid
+1212,R-SVKRT68Z,S-MDD617,C-55YSHAE,OK,2017,other,1,51.96,51.96,0.00,633.52,624.05,The bill is not for a month
+1213,R-QFBMTE6V,S-G4A6W2,C-K8Z5CP7,CA,2021,other,1,51.87,51.87,0.00,10126.08,7661.62,The bill is not for a month
+1214,R-REQYN5F6,S-MDD617,C-ZS4G04V,OK,2017,other,1,48.79,48.79,0.00,833.86,586.00,The bill is not for a month
+1215,R-SRMMKAZ4,S-MDD617,C-RVB3YCM,OK,2017,other,1,48.72,48.72,0.00,713.88,595.80,The bill is not for a month
+1216,R-2W5A51GY,S-75N358,C-WP1CWW5,TX,2017,monthly,1,47.50,47.50,0.00,570.00,570.00,Another month was never paid
+1217,R-DAGXRX87,S-G4A6W2,C-RGPYNW6,CA,2021,other,1,46.92,46.92,0.00,4169.70,3234.63,The bill is not for a month
+1218,R-Y9CP6CKE,S-MDD617,C-55YSHAE,OK,2017,other,1,46.64,46.64,0.00,578.92,560.20,The bill is not for a month
+1219,R-Y9A59NE7,S-MDD617,C-1F8GN08,OK,2017,other,1,46.01,46.01,0.00,565.75,552.79,The bill is not for a month
+1220,R-W6X0ZMQV,S-MDD617,C-JCX6BCN,TX,2017,other,1,45.63,45.63,0.00,1540.27,547.97,The bill is not for a month
+1221,R-DDJJNA2B,S-MDD617,C-G8B68B2,OK,2018,other,1,45.20,45.20,0.00,595.15,545.33,The bill is not for a month
+1222,R-CGDN2JJ7,S-MDD617,C-YJS4B8G,OK,2017,other,1,45.09,45.09,0.00,566.82,540.92,The bill is not for a month
+1223,R-NNSW716Q,S-MDD617,C-55YSHAE,OK,2017,other,1,44.81,44.81,0.00,551.66,538.24,The bill is not for a month
+1224,R-JZP490AT,S-MDD617,C-76ARRKR,MO,2017,other,1,44.38,44.38,0.00,934.02,727.72,The bill is not for a month
+1225,R-S58YVZFZ,S-MDD617,C-HW7P208,MO,2017,other,1,44.23,44.23,0.00,3335.69,481.49,The bill is not for a month
+1226,R-Q9VB3NQK,S-FJ485V,C-2SWN7DR,NY,2025,monthly,1,44.00,44.00,0.00,588.00,572.00,"The month is above the agreement, the year is not"
+1227,R-GMJGQZ2H,S-PC43DN,C-NDNV6B0,KS,2019,monthly,1,42.62,42.62,0.00,511.49,511.49,Another month was never paid
+1228,R-R5BCZRCK,S-MDD617,C-C0KFE3A,OK,2018,other,1,42.19,42.19,0.00,527.14,509.01,The bill is not for a month
+1229,R-83RGWAHJ,S-MDD617,C-EX19476,OK,2018,other,1,40.77,40.77,0.00,846.26,491.57,The bill is not for a month
+1230,R-TQDEVEWM,S-MDD617,C-RR0AVAF,OK,2018,other,1,40.40,40.40,0.00,501.66,443.76,The bill is not for a month
+1231,R-EXYHJP7T,S-MDD617,C-S7D6CMA,OK,2017,other,1,40.17,40.17,0.00,690.62,483.94,The bill is not for a month
+1232,R-9SH1H5RY,S-G4A6W2,C-PQ3BZHF,CA,2021,other,1,38.92,38.92,0.00,7268.18,5368.18,The bill is not for a month
+1233,R-ZPZMF08T,S-MDD617,C-TA3430F,OK,2017,other,1,38.82,38.82,0.00,534.12,466.37,The bill is not for a month
+1234,R-BQQJ5N21,S-MDD617,C-CBXPP8J,OK,2018,other,1,38.57,38.57,0.00,494.78,493.61,The bill is not for a month
+1235,R-R8KV6W5N,S-MDD617,C-K4BEEVV,OK,2018,other,1,38.36,38.36,0.00,477.54,461.95,The bill is not for a month
+1236,R-M8WG8HSG,S-MDD617,C-VQE5X7V,OK,2018,other,1,38.27,38.27,0.00,526.66,459.76,The bill is not for a month
+1237,R-3BQKT1HE,S-ZHJ4ZF,C-JG1M1GQ,CA,2025,monthly,1,37.90,37.90,0.00,454.80,454.80,Another month was never paid
+1238,R-ESJZ2WXS,S-MDD617,C-NK5MAAP,OK,2017,other,1,35.82,35.82,0.00,564.00,430.44,The bill is not for a month
+1239,R-PSYWQJ2E,S-MDD617,C-D574HKE,OK,2018,other,1,35.60,35.60,0.00,477.44,428.17,The bill is not for a month
+1240,R-5KYHW9JS,S-MDD617,C-440HQ36,OK,2017,other,1,34.31,34.31,0.00,452.09,412.24,The bill is not for a month
+1241,R-W8CVDTVX,S-MDD617,C-E104B9A,OK,2018,other,1,34.12,34.12,0.00,514.44,410.22,The bill is not for a month
+1242,R-TC7PGCZK,S-MDD617,C-VJJZ1KC,OK,2017,other,1,33.98,33.98,0.00,440.86,391.28,The bill is not for a month
+1243,R-XKQXW9J1,S-T4JRBT,C-XDMBH2K,NE,2024,monthly,1,33.56,19.16,0.00,575.52,354.00,Another month was never paid
+1244,R-ZSRYF23W,S-T4JRBT,C-V8SQAP5,NE,2022,monthly,1,33.56,11.16,0.00,671.52,402.72,Another month was never paid
+1245,R-QRWQVZ5M,S-Z3576C,C-KKM3YTT,AZ,2017,monthly,1,32.70,28.32,0.00,444.96,416.84,Another month was never paid
+1246,R-Y4J29QW5,S-ZACBJT,C-SR6J1RF,NY,2018,monthly,1,32.42,29.84,8.00,420.00,428.00,More was paid than agreed for the whole year
+1247,R-WGY9MP3H,S-KDE6Y6,C-4GC3MGS,MO,2023,one-time,1,31.99,31.99,0.00,969.50,383.88,The bill is not for a month
+1248,R-8HN2BC99,S-MDD617,C-MJ283RA,OK,2018,other,1,31.32,31.32,0.00,456.12,378.59,The bill is not for a month
+1249,R-KD9JYYPC,S-MDD617,C-TWHF8H0,MO,2017,other,1,30.89,30.89,0.00,936.00,366.07,The bill is not for a month
+1250,R-V2Z94CBK,S-MDD617,C-K36QVYX,OK,2017,other,1,30.89,30.89,0.00,1598.52,372.21,The bill is not for a month
+1251,R-16DFGE4K,S-HDCZJ6,C-E5NDT09,OR,2025,monthly,1,30.78,30.78,0.00,394.49,153.00,Another month was never paid
+1252,R-D8A5MFFK,S-MDD617,C-ZQJVB5C,KS,2017,other,1,30.67,30.67,0.00,635.16,368.47,The bill is not for a month
+1253,R-4YVRB5PT,S-MDD617,C-89GJFPT,OK,2017,other,1,29.58,29.58,0.00,388.68,354.35,The bill is not for a month
+1254,R-H909PAYA,S-MDD617,C-3FS6BS3,OK,2018,other,1,29.06,29.06,0.00,404.45,349.75,The bill is not for a month
+1255,R-H718XQ92,S-T2FZWW,C-K1CQSTE,AZ,2018,quarterly,1,28.93,28.93,0.00,117.38,117.38,"The month is above the agreement, the year is not"
+1256,R-NF7ZHYG8,S-T2FZWW,C-K1CQSTE,AZ,2018,quarterly,1,28.93,28.93,0.00,117.38,117.38,"The month is above the agreement, the year is not"
+1257,R-P6VAHV3F,S-MDD617,C-RVB3YCM,OK,2017,other,1,27.98,27.98,0.00,562.68,336.75,The bill is not for a month
+1258,R-NVA4GZVM,S-217VHA,C-4ZKT435,PR,2017,monthly,1,27.00,18.00,0.00,432.00,359.10,Another month was never paid
+1259,R-101WWB9X,S-MDD617,C-AD79JK2,OK,2017,other,1,26.61,26.61,0.00,988.13,319.35,The bill is not for a month
+1260,R-Y8HZ549W,S-WH0HVT,C-D7GR846,TX,2017,other,1,26.55,26.55,0.00,853.39,552.51,The bill is not for a month
+1261,R-F5Q4A4PP,S-MDD617,C-E9CRH0N,OK,2018,other,1,26.27,26.27,0.00,482.59,317.81,The bill is not for a month
+1262,R-QG5XEHS7,S-MDD617,C-CAAWC6P,OK,2018,other,1,25.87,25.87,0.00,724.50,311.99,The bill is not for a month
+1263,R-AVCQBV3D,S-MDD617,C-7MD2QCT,OK,2017,other,1,25.75,25.75,0.00,2413.15,201.11,The bill is not for a month
+1264,R-ZR09QSH9,S-MDD617,C-3XSPMNM,TX,2018,other,1,25.64,25.64,0.00,403.20,309.61,The bill is not for a month
+1265,R-SQ29WT1B,S-MDD617,C-S36NNPH,OK,2018,other,1,25.51,25.51,0.00,376.24,307.81,The bill is not for a month
+1266,R-KZH05FVV,S-MDD617,C-MYB84YH,OK,2018,other,1,25.15,25.15,0.00,364.42,302.56,The bill is not for a month
+1267,R-NPSP5Z49,S-MDD617,C-0DWEG35,TX,2017,other,1,24.86,24.86,0.00,778.75,300.00,The bill is not for a month
+1268,R-5V1BYFTG,S-MDD617,C-3YXMS62,MO,2017,other,1,24.81,24.81,0.00,302.90,266.01,The bill is not for a month
+1269,R-XPVXKXRB,S-MDD617,C-EFTVATQ,OK,2018,other,1,24.32,24.32,0.00,636.89,293.22,The bill is not for a month
+1270,R-TEB017MV,S-MDD617,C-RVB3YCM,OK,2017,other,1,24.22,24.22,0.00,359.21,290.85,The bill is not for a month
+1271,R-XV5KNFJP,S-ZACBJT,C-CQ8V5JG,NY,2018,monthly,1,24.08,24.08,0.00,1182.96,1182.96,Another month was never paid
+1272,R-NXDTPAVP,S-90AA7T,C-XZ5SP1C,KS,2024,monthly,1,24.00,12.00,0.00,432.00,432.00,Another month was never paid
+1273,R-1QWBMHXW,S-WH0HVT,C-YSPH8EV,AR,2025,other,1,23.99,23.99,0.00,287.90,287.88,The bill is not for a month
+1274,R-RXVHJQQ3,S-MDD617,C-5Y55G7Y,OK,2018,other,1,23.48,23.48,0.00,468.38,300.10,The bill is not for a month
+1275,R-CPRPVEKM,S-0E22DH,C-XV7T06P,MO,2017,monthly,4,23.29,11.92,0.00,446.04,446.04,"The month is above the agreement, the year is not"
+1276,R-SNGHQX3T,S-MDD617,C-EVB3PBV,OK,2018,other,1,23.00,23.00,0.00,311.90,278.05,The bill is not for a month
+1277,R-VDAKZYX0,S-9MS32J,C-X0QYRSC,TN,2019,monthly,1,22.96,21.05,0.00,4369.36,4369.36,"The month is above the agreement, the year is not"
+1278,R-RSW8YG5E,S-MDD617,C-GS5JXF6,KS,2017,other,1,21.31,21.31,0.00,587.14,247.43,The bill is not for a month
+1279,R-AV4W227A,S-MDD617,C-4Q2A0CX,OK,2018,other,1,21.10,21.10,0.00,497.45,273.35,The bill is not for a month
+1280,R-60VTKJ01,S-MDD617,C-BTSZY62,MO,2017,other,1,20.23,20.23,0.00,544.61,238.62,The bill is not for a month
+1281,R-Z87C68DZ,S-WH0HVT,C-RRQWKCA,IN,2017,other,1,20.23,20.23,0.00,512.32,272.07,The bill is not for a month
+1282,R-8SGZ3G9Q,S-CK9WFR,C-MSCK81R,OR,2021,monthly,1,20.00,20.00,0.00,240.06,240.00,Another month was never paid
+1283,R-YAT759GJ,S-F1NSM9,C-30ZXVS7,OK,2017,monthly,1,19.95,19.95,0.00,239.40,239.40,Another month was never paid
+1284,R-A3YYK32H,S-MDD617,C-A6J29DH,OK,2018,other,1,19.39,19.39,0.00,267.36,233.42,The bill is not for a month
+1285,R-EGJKFJS7,S-MDD617,C-NHWZKJ2,KS,2017,other,1,19.19,19.19,0.00,4271.62,3725.34,The bill is not for a month
+1286,R-GKFC9FTM,S-MDD617,C-KDBVSYN,OK,2017,other,1,18.86,18.86,0.00,334.44,226.43,The bill is not for a month
+1287,R-1SR44SP6,S-MDD617,C-51BQ902,AR,2017,other,1,18.81,18.81,0.00,399.46,200.95,The bill is not for a month
+1288,R-9EQ7VZE1,S-GNAJCV,C-ZDSD63Q,MT,2017,monthly,1,18.52,14.99,0.00,264.60,222.12,Another month was never paid
+1289,R-AKGKYQGA,S-MDD617,C-YSDAQHP,OK,2018,other,1,17.09,17.09,0.00,220.75,206.05,The bill is not for a month
+1290,R-05HG9FN9,S-MDD617,C-63EXQWC,OK,2018,other,1,16.88,16.88,0.00,232.80,204.37,The bill is not for a month
+1291,R-TAH6GR7M,S-G6BFPK,C-CN20ZHY,FL,2019,monthly,1,16.32,16.32,0.00,502.85,497.84,"The month is above the agreement, the year is not"
+1292,R-47F4PVK8,S-MDD617,C-RVB3YCM,OK,2018,other,1,15.90,15.90,0.00,237.96,192.00,The bill is not for a month
+1293,R-VF2T8714,S-MDD617,C-CV2AVP1,AR,2017,other,1,15.71,15.71,0.00,729.76,239.40,The bill is not for a month
+1294,R-H3AXBES4,S-MDD617,C-8Y61AVQ,KS,2017,other,1,14.79,14.79,0.00,280.80,171.12,The bill is not for a month
+1295,R-NA570CF0,S-MDD617,C-YJS4B8G,OK,2018,other,1,14.68,14.68,0.00,207.54,177.30,The bill is not for a month
+1296,R-7N2WVH6F,S-MDD617,C-MRGTH36,TX,2018,other,1,14.41,14.41,0.00,236.58,173.12,The bill is not for a month
+1297,R-RDBEWPBQ,S-MDD617,C-SG4VM0G,OK,2017,other,1,13.39,13.39,0.00,366.48,160.88,The bill is not for a month
+1298,R-AR0JNDT3,S-MDD617,C-SV9MQRX,TX,2017,other,1,13.36,13.36,0.00,224.69,160.42,The bill is not for a month
+1299,R-XTH88MY8,S-WH0HVT,C-FB383KD,CA,2017,other,1,12.94,12.94,0.00,184.75,155.60,The bill is not for a month
+1300,R-GT01MZ1W,S-MDD617,C-RVB3YCM,OK,2017,other,1,12.73,12.73,0.00,253.04,153.03,The bill is not for a month
+1301,R-JFBJY6A0,S-MDD617,C-RVB3YCM,OK,2017,other,1,12.69,12.69,0.00,266.11,152.63,The bill is not for a month
+1302,R-BV5CVEJB,S-MDD617,C-RVB3YCM,OK,2017,other,1,12.21,12.21,0.00,257.36,146.69,The bill is not for a month
+1303,R-6HX2C5MN,S-MDD617,C-RVB3YCM,OK,2017,other,1,12.19,12.19,0.00,260.17,146.53,The bill is not for a month
+1304,R-08M8XD8B,S-MDD617,C-RVB3YCM,OK,2017,other,1,12.03,12.03,0.00,191.45,144.59,The bill is not for a month
+1305,R-7WG4J8M3,S-MDD617,C-RVB3YCM,OK,2017,other,1,12.01,12.01,0.00,256.21,144.53,The bill is not for a month
+1306,R-YXDBMYC9,S-NB068B,C-7HKV38R,MI,2017,monthly,1,11.94,11.94,0.00,200.35,168.67,Another month was never paid
+1307,R-H32KRXCA,S-WH0HVT,C-988968Z,IN,2017,other,1,11.64,11.64,0.00,298.92,139.62,The bill is not for a month
+1308,R-6MS9HG4R,S-MDD617,C-3YXMS62,MO,2017,other,1,11.06,11.06,0.00,325.98,131.51,The bill is not for a month
+1309,R-YKHNXZ6P,S-MDD617,C-RVB3YCM,OK,2017,other,1,10.05,10.05,0.00,271.76,120.63,The bill is not for a month
+1310,R-8X61T6RV,S-CK9WFR,C-MSCK81R,OR,2020,monthly,1,10.00,10.00,0.00,120.03,120.00,Another month was never paid
+1311,R-6K7J92WN,S-WH0HVT,C-7JRYFVP,CA,2017,other,1,9.87,9.87,0.00,134.78,118.47,The bill is not for a month
+1312,R-ZGRZ88VV,S-WH0HVT,C-A6A0AXQ,CA,2017,other,1,9.45,9.45,0.00,203.90,116.96,The bill is not for a month
+1313,R-YRGV27J0,S-MDD617,C-51BQ902,AR,2017,other,1,9.33,9.33,0.00,283.68,114.26,The bill is not for a month
+1314,R-Q3GQC267,S-MDD617,C-830F0JC,OK,2018,other,1,9.29,9.29,0.00,139.79,112.18,The bill is not for a month
+1315,R-0HRA1JSF,S-MDD617,C-AP7F5FB,TX,2017,other,1,8.84,8.84,0.00,432.00,99.74,The bill is not for a month
+1316,R-ZW93Q873,S-MDD617,C-69SRVND,KS,2017,other,1,8.18,8.18,0.00,444.02,117.64,The bill is not for a month
+1317,R-M9R46BP5,S-MDD617,C-NQEF7KP,TX,2017,other,1,8.10,8.10,0.00,345.24,97.28,The bill is not for a month
+1318,R-HT0MPCDP,S-MDD617,C-5D60BW5,KS,2017,other,1,8.00,8.00,0.00,134.74,56.44,The bill is not for a month
+1319,R-RMJYFS77,S-MDD617,C-RVB3YCM,OK,2018,other,1,7.91,7.91,0.00,119.74,95.32,The bill is not for a month
+1320,R-R9ARAFHX,S-WH0HVT,C-KMDCZME,TX,2017,other,2,7.90,7.90,0.00,53.28,47.40,The bill is not for a month
+1321,R-Q3S9SES3,S-ZACBJT,C-W0WJP5D,NY,2018,monthly,1,6.93,5.94,0.00,94.98,90.05,Another month was never paid
+1322,R-X9395KRA,S-MDD617,C-RVB3YCM,OK,2018,other,1,6.88,6.88,0.00,83.21,83.21,The bill is not for a month
+1323,R-64YY37AQ,S-MDD617,C-RVB3YCM,OK,2018,other,1,6.79,6.79,0.00,118.10,82.17,The bill is not for a month
+1324,R-P4QEB0DY,S-WH0HVT,C-9NKZ5J2,CO,2017,other,1,5.78,5.78,0.00,328.39,69.36,The bill is not for a month
+1325,R-MQGAGYY5,S-WH0HVT,C-2E15P8Y,NC,2017,other,1,5.72,5.72,0.00,825.23,73.73,The bill is not for a month
+1326,R-GRJX8YYV,S-MDD617,C-EY4H29H,OK,2017,monthly,1,5.66,5.66,0.00,1222.38,1123.51,Another month was never paid
+1327,R-B67VTDQ1,S-MDD617,C-8JS8V9E,MO,2017,other,1,4.87,4.87,0.00,204.00,58.08,The bill is not for a month
+1328,R-JY0P4WBH,S-MDD617,C-KJT65YK,TX,2017,other,1,4.75,4.75,0.00,630.00,84.87,The bill is not for a month
+1329,R-AD9E1CYB,S-MDD617,C-VJJZ1KC,OK,2018,other,1,4.52,4.52,0.00,146.95,71.37,The bill is not for a month
+1330,R-EBCX2Z0Y,S-9V87BX,C-DXWGZZB,MN,2017,monthly,1,4.35,4.35,0.00,51.88,51.88,Another month was never paid
+1331,R-10H6YFSM,S-WH0HVT,C-WKN5TCJ,MN,2017,other,1,4.30,4.30,0.00,100.68,51.76,The bill is not for a month
+1332,R-F9D2WAYS,S-MDD617,C-JD167GA,TX,2017,other,1,4.29,4.29,0.00,637.16,51.42,The bill is not for a month
+1333,R-90D39XC7,S-MDD617,C-502Q8TN,KS,2017,other,1,4.20,4.20,0.00,612.00,145.73,The bill is not for a month
+1334,R-7R07TDNT,S-MDD617,C-RVB3YCM,OK,2018,other,1,4.13,4.13,0.00,85.79,49.79,The bill is not for a month
+1335,R-GD2641PK,S-MDD617,C-RVB3YCM,OK,2018,other,1,4.11,4.11,0.00,85.79,49.61,The bill is not for a month
+1336,R-AJ3DT1A0,S-MDD617,C-RVB3YCM,OK,2018,other,1,3.99,3.99,0.00,85.79,48.07,The bill is not for a month
+1337,R-RVVB86NA,S-MDD617,C-RVB3YCM,OK,2018,other,1,3.96,3.96,0.00,85.79,47.74,The bill is not for a month
+1338,R-8ZBXT4B9,S-MDD617,C-RVB3YCM,OK,2018,other,1,3.91,3.91,0.00,85.40,47.11,The bill is not for a month
+1339,R-XS5GA7HM,S-MDD617,C-RVB3YCM,OK,2018,other,1,3.91,3.91,0.00,85.79,49.18,The bill is not for a month
+1340,R-MMXF33K9,S-MDD617,C-RVB3YCM,OK,2018,other,1,3.90,3.90,0.00,85.79,46.87,The bill is not for a month
+1341,R-HN7XCTZK,S-MDD617,C-RVB3YCM,OK,2018,other,1,3.66,3.66,0.00,85.79,46.08,The bill is not for a month
+1342,R-MQT4DRGT,S-MDD617,C-RVB3YCM,OK,2018,other,1,3.62,3.62,0.00,73.69,43.56,The bill is not for a month
+1343,R-S3HVM9Z8,S-MDD617,C-RVB3YCM,OK,2018,other,1,3.51,3.51,0.00,81.59,42.35,The bill is not for a month
+1344,R-PC7348KT,S-MDD617,C-RVB3YCM,OK,2018,other,1,3.24,3.24,0.00,85.79,39.41,The bill is not for a month
+1345,R-YJ2VP9SY,S-MDD617,C-AP7F5FB,TX,2018,other,1,3.05,3.05,0.00,54.00,36.67,The bill is not for a month
+1346,R-763GEDW3,S-MDD617,C-0YEENZZ,MO,2017,other,1,2.86,2.86,0.00,432.00,70.95,The bill is not for a month
+1347,R-GN5YA17R,S-MDD617,C-RVB3YCM,OK,2018,other,1,2.85,2.85,0.00,57.42,34.51,The bill is not for a month
+1348,R-490PK61E,S-MDD617,C-XKYK713,KS,2017,other,1,2.34,2.34,0.00,132.36,29.04,The bill is not for a month
+1349,R-AR2M7SG8,S-WH0HVT,C-TQB797H,CA,2017,other,1,2.18,2.18,0.00,46.58,26.16,The bill is not for a month
+1350,R-Q6P5CKF6,S-MDD617,C-XZ5SP1C,KS,2017,other,1,1.48,1.48,0.00,140.06,17.63,The bill is not for a month
+1351,R-KDSNW44T,S-MDD617,C-ACF8Y49,KS,2017,other,1,1.37,1.37,0.00,64.57,15.25,The bill is not for a month
+1352,R-4MG2VJCP,S-MDD617,C-J3T7GM5,KS,2017,other,1,1.10,1.10,0.00,60.00,41.90,The bill is not for a month
+1353,R-V1GZG64J,S-KWZV3R,C-T7SWYM4,CA,2017,other,1,0.96,0.96,0.00,105.65,85.09,The bill is not for a month
+1354,R-JBMEPY6A,S-VN55GP,C-WT5QH4S,TN,2018,other,1,0.69,0.69,0.00,1080.00,1080.00,The bill is not for a month
+1355,R-2T89J5H8,S-C299G8,C-50CH62G,IL,2018,other,1,0.34,0.34,0.00,689.04,689.03,The bill is not for a month
+1356,R-GGJH4RMQ,S-MDD617,C-DEKJVYQ,AR,2017,other,1,0.08,0.08,0.00,540.14,112.67,The bill is not for a month
+1357,R-MCFQYP1F,S-HEQ6JE,C-9M530QC,OH,2018,other,1,0.05,0.05,0.00,1159.39,964.21,The bill is not for a month
+1358,R-828JZJ95,S-WH0HVT,C-4C10GHK,MI,2017,other,1,0.02,0.02,0.00,404.82,404.82,The bill is not for a month
+1359,R-869FSJXG,S-NQWGAV,C-GH2SGVB,WI,2018,other,1,0.02,0.02,0.00,1851.00,1851.00,The bill is not for a month
+1360,R-CDEW4JKQ,S-HCA6QQ,C-RRQWKCA,IN,2017,other,1,0.01,0.01,0.00,293.12,293.12,The bill is not for a month

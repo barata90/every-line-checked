@@ -12,6 +12,7 @@ ref table Tests
 ref table Lines
 ref table Found
 ref table Requests
+ref table Exposure
 ref table Months
 ref table Days
 ref table Coverage

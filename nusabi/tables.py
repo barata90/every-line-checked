@@ -8,8 +8,9 @@ from audit import codes
 from audit.invoices import MONTHLY, connect, head
 from audit.paths import DATA, SQL
 from audit.purchases import TESTS
+from audit.score import LEVELS, PATTERNS
 
-OUTCOMES = {1: "Refused or reduced by the reviewer", 2: "Explained by a record", 3: "Cannot be checked", 4: "Question to ask", 5: "Paid as asked"}
+OUTCOMES = {1: "Refused or reduced by the reviewer", 2: "Explained by a record", 3: "Cannot be checked", 4: "Question to ask", 5: "Nothing to ask"}
 STATUS = {"stopped": (1, "Stopped by the reviewer"), "explained": (2, "Explained by a record"), "returned": (5, "The money came back"), "cannot be checked": (3, "Cannot be checked"), "open": (4, "Question to ask")}
 NAMES = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado", "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia", "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho", "IL": "Illinois",
@@ -99,6 +100,13 @@ class Tables:
             rows.append((r["rank"], r["request"], r["supplier"], r["state"] or "--", str(r["year"]), r["service"] or "Not given", "The supplier" if r["sender"] == "S" else "The customer", r["open_lines"], round(r["open_money"], 2), pd.Timestamp(r["last_received"]).date(), "Letter ready, not sent"))
         return pd.DataFrame(rows, columns=["Rank", "Request", "Supplier code", "State", "Funding year", "Service", "Who sent the invoice", "Repeated lines", "Question amount", "Last invoice", "Step reached"])
 
+    def exposure(self):
+        """The same open lines, counted under three assumptions. The three amounts must never be added up."""
+        parts = [f"select year::varchar as y, coalesce(state, '--') as state, pattern, {i} as k, '{a}' as assumption, count(*)::bigint as n, round(sum({c}), 2)::double as v from open_requests group by all" for i, (c, a, _) in enumerate(LEVELS, 1)]
+        d = self.q(" union all ".join(parts) + " order by all")
+        d.insert(3, "Kind order", d["pattern"].map({p: i for i, p in enumerate(PATTERNS, 1)}))
+        return d.rename(columns={"y": "Funding year", "state": "State", "pattern": "Kind of question", "k": "Assumption order", "assumption": "Assumption", "n": "Request count", "v": "Loss amount"})
+
     def months(self):
         rows = [(r["request"], pd.Timestamp(m["month"]).date(), round(m["paid"] - m["again"], 2), round(m["again"], 2), round(r["per_month"] or 0, 2)) for r in self.review["list"] for m in r["months"]]
         return pd.DataFrame(rows, columns=["Request", "Month", "Paid once", "Paid again", "Agreed amount"])
@@ -169,7 +177,7 @@ class Tables:
 
 if __name__ == "__main__":
     t = Tables()
-    for name in ("years", "states", "tests", "lines", "found", "requests", "months", "days", "coverage", "audits", "purchases", "areas", "paths", "ranking", "actions"):
+    for name in ("years", "states", "tests", "lines", "found", "requests", "exposure", "months", "days", "coverage", "audits", "purchases", "areas", "paths", "ranking", "actions"):
         d = getattr(t, name)()
         print("\n", name, d.shape)
         print(d.head(12 if name in ("paths", "years") else 4).to_string()[:2600])

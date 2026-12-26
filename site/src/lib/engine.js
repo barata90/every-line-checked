@@ -63,8 +63,8 @@ export async function year(y, tell = () => {}) {
   if (loaded !== y) {
     loaded = null;
     const [a, b] = [`lines-${y}.parquet`, `agreements-${y}.parquet`];
-    const first = await download(`/evidence/${a}`, (s) => tell(s * 0.8, `Loading the invoice lines of ${y}`));
-    const second = await download(`/evidence/${b}`, (s) => tell(0.8 + s * 0.2, `Loading the agreements of ${y}`));
+    const first = await download(`/lines/${a}`, (s) => tell(s * 0.8, `Loading the invoice lines of ${y}`));
+    const second = await download(`/lines/${b}`, (s) => tell(0.8 + s * 0.2, `Loading the agreements of ${y}`));
     await db.registerFileBuffer(a, first);
     await db.registerFileBuffer(b, second);
     tell(1, 'Preparing the tables');

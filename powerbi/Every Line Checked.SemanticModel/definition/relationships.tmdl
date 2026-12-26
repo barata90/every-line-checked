@@ -31,13 +31,21 @@ relationship 08ad9b15-e7d7-5cb7-9ac8-e4fa2c35abbe
 	toColumn: Requests.Request
 
 relationship 6ac66fc9-51fd-5344-8d44-7161fb3db60e
-	fromColumn: Coverage.'Funding year'
+	fromColumn: Exposure.'Funding year'
 	toColumn: Years.'Funding year'
 
 relationship 404b0015-fc98-5214-9fc6-8cb625472793
+	fromColumn: Exposure.State
+	toColumn: States.State
+
+relationship 7c6c2bfe-a59b-5b30-adbd-7809986e9555
+	fromColumn: Coverage.'Funding year'
+	toColumn: Years.'Funding year'
+
+relationship a8bf648a-342f-5d0d-b769-ec16d1b7a138
 	fromColumn: Coverage.Test
 	toColumn: Tests.Test
 
-relationship 7c6c2bfe-a59b-5b30-adbd-7809986e9555
+relationship 00e3e466-6403-51c3-bb0d-5d20ebc7102d
 	fromColumn: Purchases.Test
 	toColumn: Tests.Test

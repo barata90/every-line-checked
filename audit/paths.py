@@ -9,4 +9,4 @@ WAREHOUSE = CACHE / "warehouse.duckdb"
 SQL = ROOT / "sql"
 DATA = ROOT / "data"  # small published results
 SITE = ROOT / "site" / "public"
-EVIDENCE = SITE / "evidence"  # the coded lines that the browser reads
+EVIDENCE = SITE / "lines"  # the coded lines that the browser reads

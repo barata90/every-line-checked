@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaBI: my own version of Power BI</title>
+<meta name="description" content="A business intelligence tool that I built myself, with three new visuals for audit work, and the same report as a Power BI project.">
+<link rel="canonical" href="https://every-line-checked.vercel.app/nusabi">
+<meta property="og:title" content="NusaBI: my own version of Power BI"><meta property="og:description" content="A business intelligence tool that I built myself, with three new visuals for audit work, and the same report as a Power BI project."><meta property="og:image" content="https://every-line-checked.vercel.app/img/card.jpg"><meta property="og:url" content="https://every-line-checked.vercel.app/nusabi"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap"><a class="brand" href="/">Every Line Checked</a><nav aria-label="Main pages"><ul><li><a href="/">Start</a></li><li><a href="/report">Dashboard</a></li><li><a href="/tests">Tests</a></li><li><a href="/review">Review desk</a></li><li><a href="/ai">AI</a></li><li><a href="/your-file">Your own file</a></li><li><a href="/skills">Skills</a></li></ul></nav></div></header>
+<main id="main">
+
+<section class="pagehead"><div class="wrap"><h1>I built my own version of Power BI</h1>
+<p class="lead">It is called NusaBI. Tables, relationships, formulas, filters, 27 kinds of visuals and the editor around them: I designed and built it myself. The dashboard of this project runs on it.</p>
+<div class="row" style="margin-top:28px"><a class="button main" href="/report">Open the dashboard</a><a class="button" href="/report/?edit">Open it in the editor</a></div>
+<figure style="margin-top:44px"><a href="/report/?edit"><img class="shot" src="/img/nusabi-editor.webp" width="1800" height="1125" alt="The editor of NusaBI with the dots visual selected: its fields and settings in the middle, the tables and formulas on the right"></a><figcaption>The editor. Tables and formulas on the right, the kinds of visuals next to them, pages at the bottom. You may change everything here. Your changes stay on your device.</figcaption></figure></div></section>
+
+<section><div class="wrap">
+<div class="head wide"><h2>Three visuals that I needed and could not find</h2></div>
+<div class="threes">
+<figure><img class="shot" src="/img/nusabi-dots.webp" width="1800" height="608" loading=lazy alt="Rows of dots in five colours. One pink dot stands for the lines to ask about"><figcaption><h3>Dots that never hide a small group</h3><p>In a bar chart, 2,796 of 3.3 million lines cannot be seen. Here every group gets at least one dot, and the numbers stand next to the names.</p></figcaption></figure>
+<figure><img class="shot" src="/img/purchases.webp" width="1800" height="706" loading=lazy alt="Five steps from order to payment, with the number of lines on every path. Two paths are pink"><figcaption><h3>A map of a process</h3><p>It shows the steps of a purchase and how many lines took each path. The paths that need a question are pink. One click filters the whole page.</p></figcaption></figure>
+<figure><img class="shot" src="/img/nusabi-reading.webp" width="924" height="275" loading=lazy alt="A text block that names the state with the largest share and the next two"><figcaption><h3>A text that rewrites itself</h3><p>Choose a state, a year or a test, and the sentences change with the numbers. Fixed rules write them, so they are always the same for the same numbers.</p></figcaption></figure>
+</div>
+<p class="note" style="margin-top:26px">All three are in <a href="https://github.com/barata90/every-line-checked/blob/main/nusabi/new-visuals.patch">one readable file</a>, with their tests.</p></div></section>
+
+<section><div class="wrap split">
+<div class="head"><h2>The same report as a Power BI project</h2></div>
+<div><p>One Python file describes the report: 17 tables, 41 formulas, 7 pages and 60 visuals. From it come the NusaBI report and a <a href="https://github.com/barata90/every-line-checked/blob/main/powerbi">Power BI project</a>. The formulas are the same in both, letter by letter, and a test fails if they drift apart.</p>
+<pre style="margin-top:20px">Share stopped, repeats that no record explains =
+DIVIDE(
+    CALCULATE([Lines stopped], Found[A record explains it] = "No"),
+    CALCULATE([Lines found], Found[A record explains it] = "No")
+)</pre>
+<p style="margin-top:20px">So a team can keep Power BI as its own tool, while everybody else reads the same report in a browser, without an account.</p>
+<p class="note" style="margin-top:14px">The Power BI project follows the published file rules of Microsoft, and an automatic check compares it with them. It has not been opened in Power BI Desktop yet, because that needs Windows.</p></div></div></section>
+
+<section><div class="wrap split">
+<div class="head"><h2>When would I use which?</h2><p>Power BI for a company that already works with Microsoft 365. NusaBI when a report has to open anywhere, when no data may leave the device, or when the right chart does not exist yet.</p></div>
+<div><div class="scroll"><table class="bars folds"><thead><tr><th scope=col></th><th scope=col>Power BI</th><th scope=col>NusaBI</th></tr></thead><tbody><tr><td><b>Where you build</b></td><td>A Windows program, partly also the browser</td><td>Any browser. Nothing to install</td></tr><tr><td><b>Where the data goes</b></td><td>To the Power BI service, when you publish</td><td>Nowhere. Everything is worked out on the device of the reader</td></tr><tr><td><b>Tables and relationships</b></td><td>Yes</td><td>Yes</td></tr><tr><td><b>Formulas</b></td><td>DAX</td><td>The same formulas, from a part of DAX with more than 50 functions</td></tr><tr><td><b>A click on one chart filters the others</b></td><td>Yes</td><td>Yes</td></tr><tr><td><b>Text that explains the numbers</b></td><td>Smart narrative</td><td>Fixed rules that anybody can read, so the text cannot invent anything</td></tr><tr><td><b>Kinds of visuals</b></td><td>Dozens, and a store with more</td><td>27, and three of them were made for this project</td></tr><tr><td><b>To share a report</b></td><td>A paid licence for most teams</td><td>A folder on any web server</td></tr><tr><td><b>Rights for each row, planned refresh, support</b></td><td>Yes</td><td>No. For that, use Power BI</td></tr></tbody></table></div>
+<p class="note" style="margin-top:16px">NusaBI is an independent project. Power BI is a trademark of Microsoft, which has nothing to do with it.</p></div></div></section>
+
+</main>
+<footer><div class="wrap foot">
+<div><p class="by">Built by Amrin Barata, statistician and master's student in artificial intelligence.</p><p><a href="https://github.com/barata90/every-line-checked">All code on GitHub</a></p></div>
+<nav aria-label="More pages"><ul><li><a href="/plan">Plan</a></li><li><a href="/training">Training</a></li><li><a href="/evidence">Evidence</a></li><li><a href="/nusabi" aria-current=page>NusaBI</a></li><li><a href="/downloads">Downloads</a></li></ul></nav>
+<div class="small"><p>Data: <a href="https://opendata.usac.org/d/jpiu-tj8h">USAC Open Data</a> (public domain) and <a href="https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1">BPI Challenge 2019</a> by B. van Dongen (CC BY 4.0). This is an independent study. Nobody at the fund, the regulator or the companies has reviewed it. A question on these pages is not a finding and not an accusation.</p></div>
+</div></footer>
+</body>
+</html>

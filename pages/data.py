@@ -3,6 +3,7 @@
     python -m pages.data
 """
 
+import hashlib
 import json
 
 from audit.invoices import MONTHLY, TRIED, connect, head, one
@@ -84,6 +85,16 @@ def review_desk(review):
     save("review", out)
 
 
+def hashes():
+    """A fingerprint for each file that the site publishes as evidence."""
+    out = {}
+    for f in sorted([*EVIDENCE.glob("*"), *(SITE / "bi").glob("*"), *(SITE / "sample").glob("*"), *(SITE / "files").glob("*"), SITE / "report" / "data" / "audit.nusabi.json", DATA / "results.json"]):
+        name = f.relative_to(SITE).as_posix() if SITE in f.parents else f"data/{f.name}"
+        with open(f, "rb") as h:
+            out[name] = {"bytes": f.stat().st_size, "sha256": hashlib.file_digest(h, "sha256").hexdigest()}
+    save("hashes", out)
+
+
 def your_file():
     from audit import your_file as y
 
@@ -138,6 +149,7 @@ def main():
     ai_pages()
     your_file()
     save("evidence", json.loads((EVIDENCE / "files.json").read_text()))
+    hashes()
     for f in sorted(OUT.glob("*.json")):
         print(f.name, f.stat().st_size)
 

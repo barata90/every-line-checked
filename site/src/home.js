@@ -11,7 +11,7 @@ async function wall() {
   const buttons = $$('[data-do]');
   let packed, dates, open;
   try {
-    const [file, d, o] = await Promise.all([fetch('/evidence/dots.bin'), json('/evidence/days.json'), json('/evidence/open.json')]);
+    const [file, d, o] = await Promise.all([fetch('/lines/dots.bin'), json('/lines/days.json'), json('/lines/open.json')]);
     packed = new Uint8Array(await new Response(file.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
     [dates, open] = [d, o];
   } catch {
@@ -29,14 +29,10 @@ async function wall() {
       L = m.layout;
       canvas.style.aspectRatio = `${L.width} / ${L.height}`;
       $('.wait', box)?.remove();
-      let last = -99;
+      const top = (first) => Math.floor(first / L.per / L.b) / scale();
+      // A year gets a label only if its band is tall enough. So the few lines before 2017 do not name the big band below them.
       $('.years', box).innerHTML = m.years
-        .map(([year, first]) => {
-          const y = Math.floor(first / L.per / L.b) / scale();
-          if (y - last < 21) return '';
-          last = y;
-          return `<span style="top:${y.toFixed(1)}px">${year}</span>`;
-        })
+        .map(([year, first], i) => (top(m.years[i + 1]?.[1] ?? total) - top(first) < 21 ? '' : `<span style="top:${top(first).toFixed(1)}px">${year}</span>`))
         .join('');
       if (state === 'raw') first();
     } else if (m.kind === 'sample') {

@@ -24,7 +24,7 @@ def main():
 <div><p>The test finds lines that look alike. It cannot call anybody, read a contract or know why two bills look the same. So it stops at a question, and a person takes over here.</p>
 <p>The letters are first drafts of a small language model. Code compares every number and every code in a draft with the records, and stops a draft that accuses or guesses. Then you read it, change it, or throw it away. Nothing is sent from this page.</p>
 <p>Each decision keeps its time and its note, so somebody else can follow it later. The download holds all of them. The facts on this page are written by {code('audit/review.py', 'a fixed rule')}, not by a model.</p>
-<p class="note">{n(twice['by_status']['open']['requests'] - 50)} smaller requests with {usd(twice['by_status']['open']['money'] - twice['top50']['money'])} are not on this page. They are in <a href="/downloads">the full list</a>.</p></div>
+<p class="note">{n(twice['by_status']['open']['requests'] - 50)} smaller requests with {usd(twice['by_status']['open']['money'] - twice['top50']['money'])} are not on this page. They are in <a href="/files/open-requests.csv">the full list</a>.</p></div>
 </div></section>
 """
     page("review", "Review desk: fifty funding requests, one decision each", "The fifty largest open questions with facts, months and a first draft of each letter. A person decides, and every decision is kept with its note.", body, "/review", ["review"])

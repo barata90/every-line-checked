@@ -28,7 +28,7 @@ TYPES = {"integer": "int64", "decimal": "double", "text": "string", "boolean": "
 PALETTE = ["#086B47", "#4A8FD0", "#BF8210", "#DE2A78", "#A9D3B9", "#6D5BB0", "#7B8A1F", "#5C6B64"]  # the same order as in NusaBI
 INK, GREY = "#0D3324", "#5F766B"
 STATES = {
-    "Stopped by the reviewer": 0, "Refused or reduced by the reviewer": 0, "Explained by a record": 1, "Cannot be checked": 2, "Question to ask": 3, "The money came back": 4, "Paid as asked": 4,
+    "Stopped by the reviewer": 0, "Refused or reduced by the reviewer": 0, "Explained by a record": 1, "Cannot be checked": 2, "Question to ask": 3, "The money came back": 4, "Nothing to ask": 4,
 }  # fmt: skip
 
 

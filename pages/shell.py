@@ -46,6 +46,14 @@ def table(head, rows, *, cls="", caption="", right=()):
     return f'<div class="scroll"><table class="bars {cls}">{title}<thead><tr>{top}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
+def pic(name, alt, lazy=True):
+    """A picture with its real size, so that the page does not jump while it loads."""
+    from PIL import Image
+
+    w, h = Image.open(SITE / "img" / name).size
+    return f'<img class="shot" src="/img/{name}" width="{w}" height="{h}"{" loading=lazy" if lazy else ""} alt="{esc(alt)}">'
+
+
 def page(file, title, description, body, current="", scripts=()):
     link = lambda name, href: f'<li><a href="{href}"{" aria-current=page" if href == current else ""}>{name}</a></li>'  # noqa: E731
     url = URL + ("" if file == "index" else f"/{file}")
@@ -58,7 +66,7 @@ def page(file, title, description, body, current="", scripts=()):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{url}">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:image" content="{URL}/img/card.png"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:image" content="{URL}/img/card.jpg"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">{modules}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence: every number can be counted again</title>
+<meta name="description" content="Complete files, two systems compared, the measured quality of each test, a file check in your browser, data limits, the monthly run, and seven commands to repeat everything.">
+<link rel="canonical" href="https://every-line-checked.vercel.app/evidence">
+<meta property="og:title" content="Evidence: every number can be counted again"><meta property="og:description" content="Complete files, two systems compared, the measured quality of each test, a file check in your browser, data limits, the monthly run, and seven commands to repeat everything."><meta property="og:image" content="https://every-line-checked.vercel.app/img/card.jpg"><meta property="og:url" content="https://every-line-checked.vercel.app/evidence"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css"><script type="module" src="/js/evidence.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap"><a class="brand" href="/">Every Line Checked</a><nav aria-label="Main pages"><ul><li><a href="/">Start</a></li><li><a href="/report">Dashboard</a></li><li><a href="/tests">Tests</a></li><li><a href="/review">Review desk</a></li><li><a href="/ai">AI</a></li><li><a href="/your-file">Your own file</a></li><li><a href="/skills">Skills</a></li></ul></nav></div></header>
+<main id="main">
+
+<section class="pagehead"><div class="wrap"><h1>Every number can be counted again</h1>
+<p class="lead">An audit result is only as good as the way back to its source. This page shows that way: complete files, tests with a known quality, and everything that the data cannot say.</p></div></section>
+
+<section class="tight"><div class="wrap split">
+<div class="head"><h2>Is the file complete?</h2><p>The publisher counts the lines and adds up the money. The same is done with the files on disk, and both are compared before anything is tested.</p></div>
+<div><div class="scroll"><table class="bars "><thead><tr><th scope=col>File</th><th scope=col class="r">Lines at the publisher</th><th scope=col class="r">Lines here</th><th scope=col class="r">Sum at the publisher</th><th scope=col>Sum here</th></tr></thead><tbody><tr><td><a href="https://opendata.usac.org/d/jpiu-tj8h">Invoice lines</a></td><td class="r">3,258,830</td><td class="r">3,258,830</td><td class="r">US$23,187,759,625.48</td><td><span class="tag stop">equal</span></td></tr><tr><td><a href="https://opendata.usac.org/d/qdmp-ygft">Agreements</a></td><td class="r">656,641</td><td class="r">656,641</td><td class="r">US$19,895,271,111.85</td><td><span class="tag stop">equal</span></td></tr><tr><td><a href="https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1">Purchase records</a></td><td class="r">one file</td><td class="r">one file</td><td class="r">fingerprint of the publisher</td><td><span class="tag stop">equal</span></td></tr></tbody></table></div>
+<p class="note" style="margin-top:16px">Compared on 26 December 2026. It is not a formality: another file of the same publisher ended after 561,406 of 1,056,433 lines, without any error message.</p></div></div></section>
+
+<section><div class="wrap split">
+<div class="head"><h2>From the source to this page</h2></div>
+<ol class="list six"><li><div><h3>1. The publisher is asked first</h3><p>How many lines do you have, and what is the sum? Only then does the download start. <a href="https://github.com/barata90/every-line-checked/blob/main/audit/fetch.py">audit/fetch.py</a></p></div></li><li><div><h3>2. The files are compared</h3><p>Count and sum are worked out again from the files on disk. If one cent is missing, nothing is tested. <a href="https://github.com/barata90/every-line-checked/blob/main/audit/control.py">audit/control.py</a></p></div></li><li><div><h3>3. The tests run</h3><p>Seven tests on invoices and eight on purchases, each in one SQL file with its question, rule and limits. <a href="https://github.com/barata90/every-line-checked/blob/main/sql">sql</a></p></div></li><li><div><h3>4. The results are written once</h3><p>Every page, dashboard, letter and file takes its numbers from the same small file. <a href="https://github.com/barata90/every-line-checked/blob/main/data/results.json">data/results.json</a></p></div></li><li><div><h3>5. Everything is compared again</h3><p>Automatic checks open the finished pages, the workbook, the slides and both dashboards, and compare them with that file. <a href="https://github.com/barata90/every-line-checked/blob/main/tests">tests</a></p></div></li></ol></div></section>
+
+<section><div class="wrap split">
+<div class="head"><h2>Do two systems agree?</h2></div>
+<div><div class="says"><p class="main-point">98.8% of the requests agree to the cent.</p>
+<p>The invoices and the approvals live in two systems. For 527,895 requests both hold the same amount paid, US$18.8 billion together.</p>
+<p>For 6,256 requests they differ, by US$74.5 million. In 6,251 of these the invoices say more. The approvals already count money that came back, and the invoices do not. That is why a repeated payment is never judged from one system alone.</p></div></div></div></section>
+
+<section><div class="wrap split">
+<div class="head"><h2>How good is each test?</h2><p>The official reviewer decided on every line and wrote down a reason. So the tests can be measured.</p></div>
+<div><div class="scroll"><table class="bars "><thead><tr><th scope=col>Test</th><th scope=col class="r">Lines found</th><th scope=col class="r">Of these, refused or reduced by the reviewer</th><th scope=col class="r">Of the reviewer's own cases, found by the test</th><th scope=col>Decision</th></tr></thead><tbody><tr><td><a href="/tests#paid_twice">Paid twice</a></td><td class="r">59,118</td><td class="r">79%</td><td class="r">90%</td><td><span class="tag stop">in use</span></td></tr><tr><td><a href="/tests#too_late">Too late</a></td><td class="r">25,658</td><td class="r">56%</td><td class="r">84%</td><td><span class="tag stop">in use</span></td></tr><tr><td><a href="/tests#cost_times_discount">Wrong sum</a></td><td class="r">8,059</td><td class="r">73%</td><td class="r">51%</td><td><span class="tag stop">in use</span></td></tr><tr><td><a href="/tests#future_date">Date in the future</a></td><td class="r">6,238</td><td class="r">100%</td><td class="r">44%</td><td><span class="tag stop">in use</span></td></tr><tr><td><a href="/tests#outside_year">Outside the funding year</a></td><td class="r">75,083</td><td class="r">43%</td><td class="r">93%</td><td><span class="tag ask">not approved</span></td></tr><tr><td><a href="/tests#other_supplier">Another supplier</a></td><td class="r">37,220</td><td class="r">22%</td><td class="r">52%</td><td><span class="tag ask">not approved</span></td></tr></tbody></table></div>
+<p class="note" style="margin-top:16px">The two tests at the end point at too many good lines. They were tried, and they are not used.</p></div></div></section>
+
+<section><div class="wrap split">
+<div class="head"><h2>Check a file yourself</h2><p>Each file has a fingerprint, a number that changes if a single character changes. Your browser works it out again, counts the lines, adds up the money, and compares all three with the published list.</p></div>
+<div><div class="row"><label for="ev-year">Funding year</label><select id="ev-year"><option value="before-2017">before 2017, 5.2 MB</option><option value="2017">2017, 4.8 MB</option><option value="2018">2018, 3.5 MB</option><option value="2019">2019, 3.2 MB</option><option value="2020">2020, 3.5 MB</option><option value="2021">2021, 3.1 MB</option><option value="2022">2022, 3.1 MB</option><option value="2023">2023, 3.0 MB</option><option value="2024">2024, 3.0 MB</option><option value="2025" selected>2025, 2.9 MB</option><option value="2026">2026, 1.1 MB</option></select><button type="button" class="main" id="ev-run">Check this file</button></div>
+<div id="ev-out" style="margin-top:22px" aria-live="polite"></div></div></div></section>
+
+<section><div class="wrap split">
+<div class="head"><h2>What the data cannot say, and who has to know</h2></div>
+<div><div class="scroll"><table class="bars folds"><thead><tr><th scope=col>What is wrong</th><th scope=col>What it means</th><th scope=col>Who hears about it</th></tr></thead><tbody><tr><td><b>One customer with one supplier holds more than half of the open money</b></td><td>US$11.0 million on 665 lines</td><td>Head of audit, on the same day</td></tr><tr><td><b>The approval file shows only the state of today</b></td><td>539 requests were paid and have no approval any more. The file does not say when or why.</td><td>Programme office</td></tr><tr><td><b>Agreements before 2016 are not on file</b></td><td>1,341 repeated lines with US$11.3 million cannot be checked</td><td>Owner of the approval system</td></tr><tr><td><b>Many lines have no discount rate</b></td><td>913,035 lines cannot be tested for wrong sums</td><td>Owner of the invoice system</td></tr><tr><td><b>Some dates are impossible</b></td><td>354 invoice lines name a month in a year such as 16 or 7019</td><td>Owner of the invoice system</td></tr><tr><td><b>Only public records were used</b></td><td>No invoice, contract or letter was read, and nobody was asked. So nothing here is a finding.</td><td>Every reader of this site</td></tr><tr><td><b>The purchase amounts are not real euros</b></td><td>The publisher multiplied all of them by one secret number. Only the proportions are right.</td><td>Every reader of this site</td></tr></tbody></table></div></div></div></section>
+
+<section id="monthly"><div class="wrap split">
+<div class="head"><h2>The monthly run</h2><span class="stamp wait-for">Built, waits for a yes</span></div>
+<div><p>One job fetches the newest files, compares them with the publisher, runs the 5 approved tests and compares the result with the last approved one. Then it writes a short report for a person: new questions, questions that disappeared, and the weak points of the month.</p>
+<p>It changes nothing by itself. It sends no letter, and it does not touch this site. If the files are not complete, it stops and says so.</p>
+<div class="scroll"><table class="bars "><thead><tr><th scope=col>What is watched</th><th scope=col>A person is called if</th></tr></thead><tbody><tr><td>Lines that repeat a paid line</td><td>there is any new one without an explanation</td></tr><tr><td>Share of repeats that the reviewer stops</td><td>it falls below 85% in a month</td></tr><tr><td>Payments above cost × discount</td><td>there is any new one</td></tr><tr><td>Lines without the fields that a test needs</td><td>their share grows by more than 2 points</td></tr><tr><td>Number of lines of the month</td><td>it is less than half or more than twice the usual number</td></tr></tbody></table></div>
+<p style="margin-top:20px"><a href="https://github.com/barata90/every-line-checked/blob/main/.github/workflows/monthly.yml">The job</a> and <a href="https://github.com/barata90/every-line-checked/blob/main/audit/monthly.py">the comparison</a> are in the repository. The switch for the schedule is off until the head of audit has agreed to the rules and the limits.</p></div></div></section>
+
+<section><div class="wrap split">
+<div class="head"><h2>What is kept, where, and who can see it</h2></div>
+<div><div class="scroll"><table class="bars folds"><thead><tr><th scope=col>What</th><th scope=col>Where</th><th scope=col>How long</th><th scope=col>Who</th></tr></thead><tbody><tr><td><b>Raw files</b></td><td>On the computer that runs the tests, never on this site</td><td>Until the next run has been compared</td><td>The analyst</td></tr><tr><td><b>Coded lines</b></td><td>This site, with running numbers instead of names</td><td>As long as the site exists</td><td>Everybody</td></tr><tr><td><b>The list that turns a code back into a name</b></td><td>Not published. It is made again when it is needed</td><td>Never stored</td><td>The analyst, for a named reason</td></tr><tr><td><b>Tests, results and their history</b></td><td><a href="https://github.com/barata90/every-line-checked/commits/main">GitHub</a></td><td>For good, with every change</td><td>Everybody who may see the repository</td></tr><tr><td><b>Decisions on the review desk</b></td><td>The device of the person who decides</td><td>Until that person deletes them</td><td>That person</td></tr></tbody></table></div>
+<p class="note" style="margin-top:16px">These are the rules for public data. Internal data needs more: a protected server, access by name, a log of every access, and a date on which it is deleted.</p></div></div></section>
+
+<section><div class="wrap split">
+<div class="head"><h2>Do it all again</h2><p>Seven commands, about forty minutes, 5 GB of free space.</p></div>
+<div><pre tabindex="0"><code>git clone https://github.com/barata90/every-line-checked
+cd every-line-checked &amp;&amp; pip install -e .
+python -m audit.fetch        # the public files
+python -m audit.control      # complete to the cent?
+python -m audit.invoices     # seven tests on every invoice line
+python -m audit.purchases    # eight tests on every purchase line
+python -m audit.results      # all published numbers</code></pre></div></div></section>
+
+</main>
+<footer><div class="wrap foot">
+<div><p class="by">Built by Amrin Barata, statistician and master's student in artificial intelligence.</p><p><a href="https://github.com/barata90/every-line-checked">All code on GitHub</a></p></div>
+<nav aria-label="More pages"><ul><li><a href="/plan">Plan</a></li><li><a href="/training">Training</a></li><li><a href="/evidence" aria-current=page>Evidence</a></li><li><a href="/nusabi">NusaBI</a></li><li><a href="/downloads">Downloads</a></li></ul></nav>
+<div class="small"><p>Data: <a href="https://opendata.usac.org/d/jpiu-tj8h">USAC Open Data</a> (public domain) and <a href="https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1">BPI Challenge 2019</a> by B. van Dongen (CC BY 4.0). This is an independent study. Nobody at the fund, the regulator or the companies has reviewed it. A question on these pages is not a finding and not an accusation.</p></div>
+</div></footer>
+</body>
+</html>

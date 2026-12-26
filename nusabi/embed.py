@@ -33,6 +33,7 @@ body, .reader { font-family: Atkinson, system-ui, sans-serif; }
 .reader .reading { background: #eef7f1; border-radius: 4px; padding: 14px 18px 14px; margin: 0 8px 0 0; height: auto; }
 .reader .reading-head { font-size: 21px; font-weight: 700; letter-spacing: -0.012em; }
 .reader .reading-why { font-size: 16px; line-height: 1.5; }
+[data-testid='open-assistant'] { display: none; } /* the assistant needs a server, and this copy has none */
 @media (max-width: 760px) { .reader-bar h1::after { display: block; margin: 4px 0 0; } .reader [data-testid='visual-card'] .\\\\@container > :first-child { font-size: 29px; } }
 """
 # NusaBI can talk to several AI services through a server. This copy has no server, so their names are replaced by neutral ones.
