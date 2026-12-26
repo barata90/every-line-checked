@@ -1,0 +1,374 @@
+report,programme,book,first_page,last_page,findings,support,effect,recovery,disagrees,use
+SC2022BE001,Supply Chain,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/bod/2023/2023.07.25-BOD-Supply-Chain-Audit-Briefing-Book-Open-Session.pdf,3,14,0,733702.0,0.0,0.0,,test
+SC2023BE004,Supply Chain,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/bod/2025/2025-01-28-BOD-Supply-Chain-Audit-Report-Briefing-Book-Public.pdf,19,35,1,833868.0,5514.0,5514.0,no,test
+LI2016BE042,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2018/2018-04-HCLI-Audit-Briefing-Book.pdf,33,46,2,3684978.0,194.0,194.0,yes,test
+LI2016BE044,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2018/2018-04-HCLI-Audit-Briefing-Book.pdf,47,61,3,2682084.0,6522.0,6522.0,yes,test
+LI2017BE029,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2018/2018-04-HCLI-Audit-Briefing-Book.pdf,62,71,1,1258.0,102.0,102.0,yes,tune
+LI2017BE031,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2018/2018-04-HCLI-Audit-Briefing-Book.pdf,72,82,1,1690.0,0.0,0.0,yes,test
+LI2017BE032,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2019/2019-04-HCLI-Audit-Briefing-Book.pdf,3,21,8,12830.0,5398.0,4542.0,,test
+LI2017BE038,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2019/2019-04-HCLI-Audit-Briefing-Book.pdf,22,30,1,2054830.0,0.0,0.0,no,test
+LI2017BE039,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2019/2019-04-HCLI-Audit-Briefing-Book.pdf,31,40,1,1439485.0,10582.0,10582.0,no,test
+HC2016BE010,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-01-HCLI-Audit-Briefing-Book.pdf,3,16,2,4361088.0,19434.0,19998.0,,test
+HC2017LR016,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-07-HCLI-Audit-Briefing-Book.pdf,3,17,2,584077.0,4905.0,4905.0,yes,test
+HC2017LR017,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-07-HCLI-Audit-Briefing-Book.pdf,18,34,2,522434.0,2418.0,2418.0,yes,test
+HC2017LR021,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-07-HCLI-Audit-Briefing-Book.pdf,35,44,1,434402.0,0.0,0.0,no,test
+HC2017LR024,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-07-HCLI-Audit-Briefing-Book.pdf,45,67,4,331807.0,2303.0,2303.0,no,test
+HC2017LR025,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-07-HCLI-Audit-Briefing-Book.pdf,68,85,3,327622.0,-4062.0,0.0,yes,test
+HC2017LR028,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-07-HCLI-Audit-Briefing-Book.pdf,86,106,4,128419.0,21847.0,21847.0,yes,test
+HC2017LR022,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-10-HCLI-Audit-Briefing-Book.pdf,4,28,5,386098.0,75560.0,75560.0,yes,test
+HC2017LR014,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-10-HCLI-Audit-Briefing-Book.pdf,44,74,6,2172023.0,82704.0,82704.0,no,test
+HC2019BE019,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-10-HCLI-Audit-Briefing-Book.pdf,75,93,4,1119249.0,39653.0,39653.0,no,test
+HC2017LR023,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-10-HCLI-Audit-Briefing-Book.pdf,94,124,3,345050.0,13551.0,13551.0,yes,test
+HC2017LR029,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-10-HCLI-Audit-Briefing-Book.pdf,125,145,8,98068.0,50657.0,50657.0,no,test
+HC2017LR010,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2020/2020-10-HCLI-Audit-Briefing-Book.pdf,146,176,10,6296548.0,-1637121.0,0.0,,test
+HC2019BE021,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/202-01-HCLI-Audit-Reports-Briefing-Book.pdf,15,37,6,7630442.0,34872.0,34872.0,no,tune
+HC2017LR002,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/202-01-HCLI-Audit-Reports-Briefing-Book.pdf,38,74,7,15818186.0,108959.0,108959.0,yes,test
+HC2019BE018,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/202-01-HCLI-Audit-Reports-Briefing-Book.pdf,75,98,5,2839818.0,-97380.0,0.0,yes,test
+LI2018SR002,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/202-01-HCLI-Audit-Reports-Briefing-Book.pdf,99,114,1,12520263.0,15041.0,15041.0,yes,test
+HC2019BE024,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021-04-HCLI-Audit-Reports-Briefing-Book.pdf,43,57,2,9045423.0,-84470.0,0.0,no,test
+HC2019BE017,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021-04-HCLI-Audit-Reports-Briefing-Book.pdf,58,75,3,12303156.0,14860.0,14860.0,no,test
+HC2019BE023,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021-04-HCLI-Audit-Reports-Briefing-Book.pdf,95,115,3,758222.0,2722.0,2722.0,no,test
+HC2019BE022,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021-04-HCLI-Audit-Reports-Briefing-Book.pdf,116,131,2,5406225.0,-36.0,0.0,no,test
+HC2017LR013,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021-04-HCLI-Audit-Reports-Briefing-Book.pdf,132,160,9,4134177.0,-48573.0,0.0,yes,test
+HC2017LR015,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021-04-HCLI-Audit-Reports-Briefing-Book.pdf,161,186,7,721526.0,-6888.0,0.0,no,test
+HC2019BE026,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021-04-HCLI-Audit-Reports-Briefing-Book.pdf,187,207,3,2146198.0,115504.0,115504.0,no,test
+HC2017LR012,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021-04-HCLI-Audit-Reports-Briefing-Book.pdf,233,263,10,4891989.0,-18309.0,0.0,yes,test
+HC2019BE025,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021-07-HCLI-Audit-Reports-Briefing-Book.pdf,4,22,4,605370.0,8258.0,8258.0,no,test
+HC2019BE020,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021-07-HCLI-Audit-Reports-Briefing-Book.pdf,23,47,4,4781885.0,134405.0,134405.0,yes,test
+LI2019SR003,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021-07-HCLI-Audit-Reports-Briefing-Book.pdf,78,93,2,49916021.0,5063.0,4499.0,yes,test
+LI2019SR005,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021-07-HCLI-Audit-Reports-Briefing-Book.pdf,94,110,2,59247854.0,44315.0,44315.0,yes,test
+HC2017LR004,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2021/2021.10.25-HCLI-Audit-Reports-Briefing-Book.pdf,4,69,12,11076950.0,-879832.0,0.0,yes,test
+LI2019SR006,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.01.24-HCLI-Audit-Briefing-Book.pdf,59,75,3,7551051.0,12774.0,0.0,yes,tune
+LI2018SR003,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.01.24-HCLI-Audit-Briefing-Book.pdf,76,92,3,6085609.0,38573.0,4599.0,yes,test
+LI2019LR001,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.01.24-HCLI-Audit-Briefing-Book.pdf,93,110,2,31883.0,9531.0,9407.0,no,test
+LI2019LR003,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.01.24-HCLI-Audit-Briefing-Book.pdf,111,121,1,58028.0,1081.0,1081.0,no,test
+LI2019LR005,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.01.24-HCLI-Audit-Briefing-Book.pdf,122,135,2,38871.0,5707.0,3931.0,yes,test
+LI2019LR004,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.01.24-HCLI-Audit-Briefing-Book.pdf,136,155,2,59673.0,787.0,694.0,no,tune
+LI2019LR002,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.01.24-HCLI-Audit-Briefing-Book.pdf,156,180,5,39306.0,3701.0,2979.0,yes,test
+HC2017LR008,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.04.25-HCLI-Audit-Briefing-Book.pdf,3,39,7,7361379.0,-75557.0,0.0,yes,test
+HC2021LR001,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.04.25-HCLI-Audit-Briefing-Book.pdf,40,46,0,356028.0,0.0,0.0,no,test
+LI2018SR007,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.04.25-HCLI-Audit-Briefing-Book.pdf,47,63,1,21476875.0,65.0,65.0,yes,test
+HC2021LR006,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.07.25-HCLI-Audit-Briefing-Book.pdf,23,32,1,3274272.0,1957.0,1957.0,no,test
+LI2021LR001,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.07.25-HCLI-Audit-Briefing-Book.pdf,66,85,2,58660.0,6517.0,5992.0,yes,tune
+HC2017LR003,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2022/2022.10.24-HCLI-Audit-Briefing-Book.pdf,52,95,8,11936521.0,-585617.0,0.0,yes,test
+LI2021LR007,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2023/2023.01.30-HCLI-Audit-Briefing-Book.pdf,83,99,2,726375.0,9967.0,9967.0,no,test
+HC2021LR005,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2023/2023.04.20-HCLI-Audit-Briefing-Book.pdf,20,29,1,1776282.0,27686.0,27686.0,no,tune
+HC2022LR001,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2023/2023.07.24-HCLI-Audit-Briefing-Book-Open-Session.pdf,3,9,0,776229.0,0.0,0.0,,test
+HC2022LR003,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2023/2023.07.24-HCLI-Audit-Briefing-Book-Open-Session.pdf,10,22,2,5141034.0,-19308.0,0.0,no,test
+LI2021LR004,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2023/2023.07.24-HCLI-Audit-Briefing-Book-Open-Session.pdf,168,185,3,19549.0,3330.0,3247.0,no,tune
+LI2021SR017,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2023/2023.07.24-HCLI-Audit-Briefing-Book-Open-Session.pdf,186,200,1,31046654.0,0.0,0.0,no,test
+LI2021LR008,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2023/2023.07.24-HCLI-Audit-Briefing-Book-Open-Session.pdf,201,210,1,616212.0,2950.0,2950.0,no,tune
+LI2021LR003,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2023/2023.07.24-HCLI-Audit-Briefing-Book-Open-Session.pdf,211,221,1,705001.0,6267.0,6267.0,yes,test
+HC2022LR009,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,28,41,1,9840564.0,69968.0,69968.0,yes,test
+HC2022LR031,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,42,51,1,4441131.0,0.0,0.0,no,test
+HC2023LR029,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,52,63,2,794088.0,-7759.0,0.0,no,test
+HC2019LR002,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,64,74,1,6865850.0,0.0,0.0,yes,test
+HC2019LR003,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,75,85,1,11091660.0,0.0,0.0,yes,test
+HC2022LR024,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,105,125,4,12130212.0,-115027.0,0.0,partly,test
+HC2022LR030,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,126,145,2,8334907.0,26399.0,26399.0,no,test
+HC2022LR036,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,146,157,1,4719926.0,0.0,0.0,yes,test
+HC2022LR010,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,158,171,1,3577655.0,35421.0,35421.0,partly,tune
+HC2022LR029,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,172,199,5,9602620.0,184294.0,184294.0,partly,test
+HC2022LR005,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,219,236,2,3939862.0,9884.0,9884.0,partly,test
+HC2022LR011,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,237,247,1,23040815.0,72519.0,72519.0,no,test
+HC2022LR027,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,248,272,5,12194202.0,-703990.0,0.0,partly,test
+HC2022LR016,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,273,297,3,4389971.0,-914157.0,0.0,partly,test
+HC2022LR017,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,298,336,8,3266084.0,168747.0,168747.0,no,test
+LI2022LR004,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,350,357,0,267300.0,0.0,0.0,,test
+LI2021LR002,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,358,371,1,787460.0,2322.0,2322.0,no,test
+LI2022LR003,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,372,381,1,326488.0,2118.0,2118.0,partly,test
+LI2022LR006,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,382,394,2,302556.0,3435.0,3435.0,no,tune
+LI2022LR007,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,395,409,2,89292.0,6165.0,6165.0,yes,test
+LI2022LR008,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024.01.29-HCLI-Audit-Briefing-Book_Public.pdf,410,422,2,46221.0,2269.0,2269.0,no,test
+LI2021LR010,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024-04-29-HCLI-Audit-Reports-Briefing-Book-Public.pdf,3,14,1,4967370.0,3589.0,3589.0,partly,tune
+LI2021LR009,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024-04-29-HCLI-Audit-Reports-Briefing-Book-Public.pdf,15,30,2,12232474.0,72041.0,72041.0,partly,test
+HC2022LR026,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024-04-29-HCLI-Audit-Reports-Briefing-Book-Public.pdf,31,49,1,16321720.0,336340.0,336340.0,yes,test
+HC2022LR007,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024-04-29-HCLI-Audit-Reports-Briefing-Book-Public.pdf,50,70,3,852736.0,-1858.0,0.0,no,test
+HC2023LR001,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024-04-29-HCLI-Audit-Reports-Briefing-Book-Public.pdf,71,82,2,1346988.0,-81379.0,0.0,no,test
+HC2023LR028,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024-10-28-HCLI-Audit-Briefing-Book-Public.pdf,3,25,3,3402258.0,-27048.0,0.0,no,test
+HC2024LR001,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024-10-28-HCLI-Audit-Briefing-Book-Public.pdf,26,36,2,711378.0,16587.0,16587.0,no,tune
+HC2023LR010,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024-10-28-HCLI-Audit-Briefing-Book-Public.pdf,37,44,0,821730.0,0.0,0.0,,test
+HC2022LR023,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024-10-28-HCLI-Audit-Briefing-Book-Public.pdf,45,119,13,1183508.0,224706.0,224706.0,partly,test
+LI2022LR011,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024-10-28-HCLI-Audit-Briefing-Book-Public.pdf,120,127,0,371369.0,0.0,0.0,,test
+LI2021LR014,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024-10-28-HCLI-Audit-Briefing-Book-Public.pdf,128,140,2,2122234.0,411504.0,1257.0,,test
+LI2021LR013,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2024/2024-10-28-HCLI-Audit-Briefing-Book-Public.pdf,141,155,1,1079652.0,18754.0,18754.0,no,tune
+HC2023LR003,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-01-27-HCLI-Audit-Briefing-Book-Public.pdf,3,18,2,1624260.0,21475.0,21475.0,no,test
+HC2023LR023,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-01-27-HCLI-Audit-Briefing-Book-Public.pdf,19,46,3,2530056.0,-502113.0,0.0,partly,test
+HC2024LR021,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-01-27-HCLI-Audit-Briefing-Book-Public.pdf,57,62,0,404688.0,0.0,0.0,,test
+LI2021LR011,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-01-27-HCLI-Audit-Briefing-Book-Public.pdf,63,73,1,8062591.0,2751.0,2751.0,no,test
+LI2021LR012,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-01-27-HCLI-Audit-Briefing-Book-Public.pdf,74,80,4,6590513.0,69314.0,69314.0,partly,test
+LI2021LR015,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-01-27-HCLI-Audit-Briefing-Book-Public.pdf,106,116,1,4513275.0,39521.0,39521.0,no,test
+HC2021MO038,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-07-28-HCLI-Audit-Briefing-Book-Public.pdf,3,49,2,103700208.0,0.0,0.0,partly,test
+HC2024LR034,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-07-28-HCLI-Audit-Briefing-Book-Public.pdf,91,104,1,1020378.0,-7451.0,0.0,no,test
+HC2025LR006,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-07-28-HCLI-Audit-Briefing-Book-Public.pdf,105,110,0,177072.0,0.0,0.0,,test
+HC2022MO038,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-07-28-HCLI-Audit-Briefing-Book-Public.pdf,111,151,2,14882998.0,0.0,0.0,no,test
+HC2022MO033,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-07-28-HCLI-Audit-Briefing-Book-Public.pdf,152,195,2,29821738.0,0.0,0.0,no,test
+HC2024LR027,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-07-28-HCLI-Audit-Briefing-Book-Public.pdf,285,294,0,102378.0,0.0,0.0,,tune
+LI2024LR001,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-07-28-HCLI-Audit-Briefing-Book-Public.pdf,295,304,1,90972.0,320.0,320.0,no,test
+LI2022LR016,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2025/2025-07-28-HCLI-Audit-Briefing-Book-Public.pdf,305,320,3,1043927.0,10867.0,10867.0,no,test
+HC2021MO039,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026.01.26-HCLI-Audit-Briefing-Book.pdf,4,34,2,1831200.0,2394.0,0,,test
+HC2024LR022,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026.01.26-HCLI-Audit-Briefing-Book.pdf,35,41,0,1610895.0,0.0,0.0,,test
+HC2024LR006,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026.01.26-HCLI-Audit-Briefing-Book.pdf,42,69,4,7375599.0,-24973.0,0.0,partly,test
+HC2025LR013,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026.01.26-HCLI-Audit-Briefing-Book.pdf,133,141,0,392274.0,0.0,0.0,,test
+HC2025LR017,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026.01.26-HCLI-Audit-Briefing-Book.pdf,142,150,0,163590.0,0.0,0.0,,test
+HC2024LR025,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026.01.26-HCLI-Audit-Briefing-Book.pdf,151,165,2,767538.0,-68809.0,0.0,no,test
+HC2023LR027,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026.01.26-HCLI-Audit-Briefing-Book.pdf,166,231,15,7243101.0,-214975.0,0.0,partly,tune
+LI2024LR004,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026-04-27-HCLI-Audit-Reports-Briefing-Book-Public.pdf,3,16,2,179381.0,2830.0,2830.0,partly,test
+HC2025LR008,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026-07-27-HCLI-Audit-Briefing-Book-Public.pdf,3,11,1,374496.0,-19690.0,0.0,no,test
+HC2025LR007,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026-07-27-HCLI-Audit-Briefing-Book-Public.pdf,12,19,0,876060.0,0.0,0.0,,test
+HC2025LR010,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026-07-27-HCLI-Audit-Briefing-Book-Public.pdf,20,32,2,785460.0,14076.0,14076.0,no,test
+HC2024LR029,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026-10-26-HCLI-Audit-Briefing-Book-Public.pdf,3,21,2,8455620.0,-432768.0,0.0,no,test
+HC2025LR019,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026-10-26-HCLI-Audit-Briefing-Book-Public.pdf,22,35,1,115242.0,3472.0,3472.0,no,test
+HC2025LR012,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026-10-26-HCLI-Audit-Briefing-Book-Public.pdf,69,77,0,173664.0,0.0,0.0,,test
+HC2025LR018,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026-10-26-HCLI-Audit-Briefing-Book-Public.pdf,78,89,1,3886304.0,13308.0,13308.0,no,test
+HC2026LR001,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026-10-26-HCLI-Audit-Briefing-Book-Public.pdf,90,96,0,3318678.0,0.0,0.0,,test
+HC2024LR028,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026-10-26-HCLI-Audit-Briefing-Book-Public.pdf,97,141,7,12029928.0,-730315.0,0.0,partly,test
+HC2019MO029,High Cost,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026-10-26-HCLI-Audit-Briefing-Book-Public.pdf,142,185,2,1230090793.0,695936.0,695936.0,partly,test
+LI2024LR005,Lifeline,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/hcli/2026/2026-10-26-HCLI-Audit-Briefing-Book-Public.pdf,207,217,1,135078.0,5081.0,5081.0,no,test
+RH2016HC003,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2019/2019-04-RHC-Audit-Briefing-Book.pdf,3,17,1,2674531.0,10272.0,10272.0,yes,test
+RH2019BE010,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2021/2021-07-RHC-Audit-Reports-Briefing-Book.pdf,3,10,0,136890.0,0.0,0.0,no,test
+RH2019BE009,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2021/2021-07-RHC-Audit-Reports-Briefing-Book.pdf,11,19,0,146036.0,0.0,0.0,no,test
+RH2019SP004,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.01.24-RHC-Audit-Briefing-Book.pdf,3,15,1,4729441.0,0.0,0.0,no,test
+RH2019BE002,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.04.25-RHC-Audit-Briefing-Book.pdf,3,9,0,1405398.0,0.0,0.0,no,test
+RH2019BE008,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.04.25-RHC-Audit-Briefing-Book.pdf,10,27,2,211781.0,29957.0,29902.0,no,test
+RH2021LR010,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.04.25-RHC-Audit-Briefing-Book.pdf,28,37,0,4150797.0,0.0,0.0,no,test
+RH2021LR008,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.04.25-RHC-Audit-Briefing-Book.pdf,38,48,0,2137127.0,0.0,0.0,no,test
+RH2021LR006,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.07.25-RHC-Audit-Briefing-Book.pdf,3,10,0,130997.0,0.0,0.0,no,test
+RH2019BE006,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.07.25-RHC-Audit-Briefing-Book.pdf,11,23,2,2006123.0,87750.0,87750.0,no,test
+RH2021LR016,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.07.25-RHC-Audit-Briefing-Book.pdf,24,34,0,3313943.0,0.0,0.0,no,test
+RH2019BE007,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.10.24-RHC-Audit-Briefing-Book.pdf,4,17,2,1933798.0,407999.0,20204.0,no,test
+RH2021LR011,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.10.24-RHC-Audit-Briefing-Book.pdf,18,27,0,3830684.0,0.0,0.0,no,test
+RH2018SP001,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.10.24-RHC-Audit-Briefing-Book.pdf,45,58,1,688452.0,163508.0,163508.0,yes,test
+RH2021LR009,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.10.24-RHC-Audit-Briefing-Book.pdf,59,70,1,2152156.0,18446.0,18466.0,no,test
+RH2021LR007,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2022/2022.10.24-RHC-Audit-Briefing-Book.pdf,71,83,1,4790132.0,5771.0,5771.0,no,test
+RH2019SP006,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2023/2023.01.30-RHC-Audit-Briefing-Book.pdf,4,29,2,446833.0,89255.0,83561.0,yes,test
+RH2019SP005,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2023/2023.01.30-RHC-Audit-Briefing-Book.pdf,30,45,2,254193.0,24373.0,24373.0,yes,test
+RH2021LR004,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2023/2023.01.30-RHC-Audit-Briefing-Book.pdf,46,53,0,1433151.0,0.0,0.0,,test
+RH2021SP015,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2023/2023.01.30-RHC-Audit-Briefing-Book.pdf,98,105,0,126637.0,0.0,0.0,,test
+RH2018SP002,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2023/2023.04.20-RHC-Audit-Briefing-Book.pdf,3,42,6,24070887.0,2473434.0,0.0,yes,test
+RH2021LR001,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2023/2023.07.24-RHC-Audit-Briefing-Book-Open-Session.pdf,3,17,1,1643717.0,230256.0,230256.0,yes,test
+RH2021LR002,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2023/2023.07.24-RHC-Audit-Briefing-Book-Open-Session.pdf,18,35,2,1784107.0,146178.0,112987.0,yes,test
+RH2019BE004,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2023/2023.07.24-RHC-Audit-Briefing-Book-Open-Session.pdf,36,51,2,3188033.0,137002.0,137002.0,partly,test
+RH2019SP008,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2023/2023.07.24-RHC-Audit-Briefing-Book-Open-Session.pdf,52,98,3,1836948.0,2151747.0,1836948.0,yes,test
+RH2021LR005,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2023/2023.07.24-RHC-Audit-Briefing-Book-Open-Session.pdf,99,121,3,674582.0,427922.0,427922.0,yes,test
+RH2019BE005,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2023/2023.10.30-RHC-Audit-Briefing-Book-Public.pdf,3,25,4,2853717.0,130363.0,105163.0,partly,test
+RH2022LR001,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024.01.29-RHC-Audit-Briefing-Book_Public.pdf,4,11,0,591983.0,0.0,0.0,,tune
+RH2022LR003,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024.01.29-RHC-Audit-Briefing-Book_Public.pdf,12,18,0,228748.0,0.0,0.0,,test
+RH2023LR002,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024.01.29-RHC-Audit-Briefing-Book_Public.pdf,19,25,0,229190.0,0.0,0.0,,test
+RH2022LR002,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024.01.29-RHC-Audit-Briefing-Book_Public.pdf,26,33,0,743921.0,0.0,0.0,,test
+RH2022SP011,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024.01.29-RHC-Audit-Briefing-Book_Public.pdf,34,40,0,345720.0,0.0,0.0,,test
+RH2023LR004,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024.01.29-RHC-Audit-Briefing-Book_Public.pdf,41,48,0,129790.0,0.0,0.0,,test
+RH2021LR003,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-04-29-RHC-Audit-Reports-Briefing-Book-Public.pdf,4,21,3,480215.0,1170228.0,468170.0,yes,test
+RH2022LR004,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-07-29-RHC-Audit-Reports-Briefing-Book-Public.pdf,4,11,0,1864004.0,0.0,0.0,,test
+RH2022LR005,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-07-29-RHC-Audit-Reports-Briefing-Book-Public.pdf,12,19,0,1168962.0,0.0,0.0,,test
+RH2022LR006,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-07-29-RHC-Audit-Reports-Briefing-Book-Public.pdf,20,27,0,7683607.0,0.0,0.0,,test
+RH2022LR008,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-07-29-RHC-Audit-Reports-Briefing-Book-Public.pdf,28,35,0,4088453.0,0.0,0.0,,test
+RH2022LR009,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-07-29-RHC-Audit-Reports-Briefing-Book-Public.pdf,36,43,0,4179178.0,0.0,0.0,,test
+RH2021SP012,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-07-29-RHC-Audit-Reports-Briefing-Book-Public.pdf,44,53,0,674359.0,0.0,0.0,,test
+RH2019BE001,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-07-29-RHC-Audit-Reports-Briefing-Book-Public.pdf,54,86,5,12482096.0,725675.0,725675.0,partly,test
+RH2022SP013,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-07-29-RHC-Audit-Reports-Briefing-Book-Public.pdf,87,95,0,3362873.0,0.0,0.0,,test
+RH2023LR006,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-10-28-RHC-Audit-Briefing-Book-Public.pdf,3,10,0,3296766.0,0.0,0.0,,test
+RH2023LR008,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-10-28-RHC-Audit-Briefing-Book-Public.pdf,11,20,0,1920176.0,0.0,0.0,,test
+RH2019BE003,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-10-28-RHC-Audit-Briefing-Book-Public.pdf,21,48,5,5856906.0,197659.0,187803.0,partly,test
+RH2023SP012,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-10-28-RHC-Audit-Briefing-Book-Public.pdf,49,62,2,198119.0,38052.0,38052.0,no,test
+RH2023LR003,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2024/2024-10-28-RHC-Audit-Briefing-Book-Public.pdf,63,77,2,145551.0,13290.0,13290.0,no,test
+RH2023LR001,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-01-27-RHC-Audit-Briefing-Book-Public.pdf,13,24,1,308442.0,2066285.0,0.0,no,test
+RH2024SP003,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-01-27-RHC-Audit-Briefing-Book-Public.pdf,25,31,0,104226.0,0.0,0.0,,test
+RH2024SP008,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-01-27-RHC-Audit-Briefing-Book-Public.pdf,32,39,0,166154.0,0.0,0.0,,test
+RH2024LR004,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-04-28-RHC-Audit-Briefing-Book-Public.pdf,3,15,1,50912.0,16613.0,16613.0,partly,test
+RH2022LR010,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-04-28-RHC-Audit-Briefing-Book-Public.pdf,16,28,1,2816331.0,2488.0,2488.0,no,test
+RH2023LR007,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-04-28-RHC-Audit-Briefing-Book-Public.pdf,29,37,0,2089783.0,0.0,0.0,,test
+RH2023SP011,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-07-28-RHC-Audit-Briefing-Book-Public.pdf,3,10,0,8347234.0,0.0,0.0,,test
+RH2024LR003,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-07-28-RHC-Audit-Briefing-Book-Public.pdf,11,24,1,612996.0,92339.0,27999.0,partly,test
+RH2023LR005,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-07-28-RHC-Audit-Briefing-Book-Public.pdf,25,32,0,4071013.0,0.0,0.0,,test
+RH2023SP016,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-07-28-RHC-Audit-Briefing-Book-Public.pdf,33,41,0,39837616.0,0.0,0.0,,test
+RH2024SP007,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-10-27-RHC-Audit-Briefing-Book-Public.pdf,3,11,0,53183.0,0.0,0.0,,test
+RH2022SP014,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-10-27-RHC-Audit-Briefing-Book-Public.pdf,12,24,1,310487.0,162799.0,151106.0,no,test
+RH2022SP015,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2025/2025-10-27-RHC-Audit-Briefing-Book-Public.pdf,25,36,1,389477.0,900.0,900.0,no,test
+RH2025LR002,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2026/2026.01.26-RHC-Audit-Briefing-Book.pdf,3,10,0,551561.0,0.0,0.0,,test
+RH2024LR001,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2026/2026-07-27-RHC-Audit-Briefing-Book-Public.pdf,3,19,1,7028370.0,3769633.0,3769633.0,partly,test
+RH2025SP001,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2026/2026-07-27-RHC-Audit-Briefing-Book-Public.pdf,20,27,0,766230.0,0.0,0.0,,test
+RH2025LR003,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2026/2026-07-27-RHC-Audit-Briefing-Book-Public.pdf,28,36,0,123052.0,0.0,0.0,,test
+RH2022LR007,Rural Health Care,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/rhc/2026/2026-07-27-RHC-Audit-Briefing-Book-Public.pdf,37,51,1,6648321.0,71292.0,71292.0,yes,test
+SL2017LR075,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2019/2019-04-SL-Audit-Briefing-Book.pdf,3,22,1,39494.0,4931.0,4931.0,yes,test
+SL2017LR042,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2019/2019-04-SL-Audit-Briefing-Book.pdf,23,28,0,180000.0,0.0,0.0,no,test
+SL2017LR041,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2019/2019-04-SL-Audit-Briefing-Book.pdf,42,56,1,821681.0,4110.0,4110.0,yes,tune
+SL2017LR071,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2019/2019-04-SL-Audit-Briefing-Book.pdf,57,62,0,57825.0,0.0,0.0,no,test
+SL2017SP081,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2019/2019-04-SL-Audit-Briefing-Book.pdf,63,69,0,2691622.0,0.0,0.0,no,test
+SL2017LR014,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2019/2019-07-SL-Audit-Briefing-Book.pdf,5,16,1,0.0,6000.0,6000.0,yes,test
+SL2017LR070,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2019/2019-07-SL-Audit-Briefing-Book.pdf,17,27,1,55913.0,5477.0,5477.0,yes,test
+SL2017LR073,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2019/2019-07-SL-Audit-Briefing-Book.pdf,28,41,3,34783.0,176692.0,0,,test
+SL2017LR076,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2019/2019-07-SL-Audit-Briefing-Book.pdf,42,62,3,72587.0,120111.0,0,,test
+SL2017LR045,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2019/2019-07-SL-Audit-Briefing-Book.pdf,86,96,1,1035328.0,66168.0,66168.0,no,test
+SL2018LR005,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-01-SL-Audit-Briefing-Book.pdf,66,83,3,123899.0,6153.0,6153.0,no,test
+SL2017LR072,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-01-SL-Audit-Briefing-Book.pdf,102,124,1,46537.0,715597.0,0.0,yes,test
+SL2018LR001,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-01-SL-Audit-Briefing-Book.pdf,188,206,2,93404.0,23815.0,23815.0,yes,test
+SL2017LR007,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-04-SL-Audit-Briefing-Book-Public-Final.pdf,4,26,4,16871.0,48694.0,28334.0,yes,test
+SL2017LR074,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-04-SL-Audit-Briefing-Book-Public-Final.pdf,27,46,3,42282.0,55588.0,27744.0,yes,test
+SL2017LR009,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-07-SL-Audit-Briefing-Book.pdf,22,37,2,454.0,68916.0,9699.0,no,test
+SL2018LS026,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-07-SL-Audit-Briefing-Book.pdf,38,50,1,72157.0,8678.0,8678.0,no,tune
+SL2018LS028,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-07-SL-Audit-Briefing-Book.pdf,51,66,3,0.0,170644.0,19159.0,no,test
+SL2019BE027,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-07-SL-Audit-Briefing-Book.pdf,67,73,0,271470.0,0.0,0.0,no,test
+SL2019BE036,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-10-SL-Audit-Report-Briefing-Book.pdf,4,9,0,31164.0,0.0,0.0,no,tune
+SL2019BE038,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-10-SL-Audit-Report-Briefing-Book.pdf,10,15,0,239361.0,0.0,0.0,no,test
+SL2016LR001,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-10-SL-Audit-Report-Briefing-Book.pdf,16,31,2,804914.0,284587.0,243038.0,yes,test
+SL2019LS001,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2020/2020-10-SL-Audit-Report-Briefing-Book.pdf,62,68,0,0.0,0.0,0.0,no,test
+SL2017LR066,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,24,35,1,3021015.0,3890.0,316.0,yes,tune
+SL2019LS004,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,36,42,0,791251.0,0.0,0.0,no,test
+SL2017LR047,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,53,70,2,2566543.0,49457.0,49457.0,yes,test
+SL2019BE021,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,71,84,2,390465.0,5630.0,5630.0,no,test
+SL2018LR003,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,85,106,3,215562.0,155991.0,155816.0,yes,test
+SL2019BE030,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,107,119,1,146154.0,146154.0,146154.0,no,test
+SL2019BE024,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,120,131,2,527596.0,2513.0,2513.0,no,tune
+SL2019BE025,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,132,145,1,1055264.0,15062.0,15062.0,yes,test
+SL2019LS003,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,146,152,0,2796214.0,0.0,0.0,no,test
+SL2019BE035,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,153,161,1,122900.0,0.0,0.0,no,test
+SL2019BE022,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,162,170,1,92367.0,0.0,0.0,no,test
+SL2019BE020,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,171,184,3,327134.0,57023.0,30455.0,no,test
+SL2018LR002,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,185,207,3,236220.0,432628.0,153385.0,yes,tune
+SL2019BE029,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,208,223,4,26338.0,30416.0,26338.0,no,test
+SL2019LS005,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,224,234,1,693893.0,0.0,0.0,no,test
+SL2019BE033,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,250,261,2,859314.0,4286.0,4286.0,no,test
+SL2019BE028,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,262,273,2,260463.0,0.0,0.0,no,test
+SL2019LS013,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,274,284,1,502313.0,0.0,0.0,no,test
+SL2018LS025,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,285,301,3,198710.0,13881.0,13881.0,yes,test
+SL2018LR008,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,302,316,3,1930443.0,113000.0,106440.0,no,test
+SL2017SP078,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-01-SL-Audit-Reports-Briefing-Book.pdf,317,329,1,2018622.0,9117.0,9117.0,no,test
+SL2020SP003,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-07-SL-Audit-Reports-Briefing-Book.pdf,4,9,0,28404759.0,0.0,0.0,no,test
+SL2020LS005,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-07-SL-Audit-Reports-Briefing-Book.pdf,10,16,0,674718.0,0.0,0.0,no,tune
+SL2020LS001,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2021/2021-07-SL-Audit-Reports-Briefing-Book.pdf,17,23,0,422043.0,0.0,0.0,no,test
+SL2021LR024,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.01.24-SL-Audit-Briefing-Book.pdf,4,9,0,2959454.0,0.0,0.0,no,test
+SL2021LR009,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.01.24-SL-Audit-Briefing-Book.pdf,10,16,0,341564.0,0.0,0.0,no,test
+SL2021SP034,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.01.24-SL-Audit-Briefing-Book.pdf,17,23,0,314525.0,0.0,0.0,no,test
+SL2021LR010,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.01.24-SL-Audit-Briefing-Book.pdf,31,39,0,283788.0,0.0,0.0,no,test
+SL2019BE026,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.01.24-SL-Audit-Briefing-Book.pdf,40,47,1,180387.0,2676.0,0.0,no,test
+SL2021LR017,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.01.24-SL-Audit-Briefing-Book.pdf,48,53,0,9614305.0,0.0,0.0,no,test
+SL2018LS029,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.01.24-SL-Audit-Briefing-Book.pdf,54,65,1,5195304.0,20146.0,20146.0,yes,test
+SL2020SP004,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.01.24-SL-Audit-Briefing-Book.pdf,66,82,4,221146.0,61007.0,35427.0,yes,test
+SL2021LR008,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.01.24-SL-Audit-Briefing-Book.pdf,83,89,0,379782.0,0.0,0.0,no,test
+SL2021LR006,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.01.24-SL-Audit-Briefing-Book.pdf,90,96,0,2221811.0,0.0,0.0,no,test
+SL2021LR005,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.01.24-SL-Audit-Briefing-Book.pdf,97,104,0,3342531.0,0.0,0.0,no,test
+SL2021LR007,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.04.25-SL-Audit-Briefing-Book.pdf,3,9,0,513675.0,0.0,0.0,no,tune
+SL2020LS008,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.04.25-SL-Audit-Briefing-Book.pdf,10,23,2,1177875.0,12169.0,6101.0,yes,test
+SL2021LR018,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.04.25-SL-Audit-Briefing-Book.pdf,24,29,0,45508.0,0.0,0.0,no,test
+SL2021LR011,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.04.25-SL-Audit-Briefing-Book.pdf,30,37,0,299434.0,0.0,0.0,no,test
+SL2018LS027,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.04.25-SL-Audit-Briefing-Book.pdf,38,51,2,3750120.0,28890.0,28890.0,no,test
+SL2020LS006,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.04.25-SL-Audit-Briefing-Book.pdf,52,65,2,522822.0,72386.0,72386.0,no,test
+SL2021LR013,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.04.25-SL-Audit-Briefing-Book.pdf,66,73,0,257469.0,0.0,0.0,no,test
+SL2021LR023,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.04.25-SL-Audit-Briefing-Book.pdf,74,80,0,12413712.0,0.0,0.0,no,test
+SL2019SP001,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.07.25-SL-Audit-Briefing-Book.pdf,5,22,4,1440148.0,58083.0,54666.0,yes,test
+SL2019SP006,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.07.25-SL-Audit-Briefing-Book.pdf,23,40,5,21617.0,199557.0,199557.0,no,test
+SL2021LR001,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.07.25-SL-Audit-Briefing-Book.pdf,41,51,1,4214063.0,34742.0,34742.0,no,test
+SL2021LR012,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.07.25-SL-Audit-Briefing-Book.pdf,52,62,1,248271.0,16257.0,16257.0,no,test
+SL2020LS007,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.10.24-SL-Audit-Briefing-Book.pdf,3,21,3,349422.0,122490.0,122490.0,partly,test
+SL2019SP008,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.10.24-SL-Audit-Briefing-Book.pdf,22,43,3,314459.0,197113.0,197113.0,partly,test
+SL2021LR003,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.10.24-SL-Audit-Briefing-Book.pdf,44,65,2,1100386.0,2633018.0,25294.0,yes,test
+SL2021LR014,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.10.24-SL-Audit-Briefing-Book.pdf,66,76,1,149396.0,0.0,0.0,yes,test
+SL2021LR022,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.10.24-SL-Audit-Briefing-Book.pdf,77,89,2,29449897.0,6672.0,6672.0,partly,test
+SL2022LR022,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2022/2022.10.24-SL-Audit-Briefing-Book.pdf,90,96,0,1568483.0,0.0,0.0,,tune
+SL2022SP035,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2023/2023.01.30-SL-Audit-Briefing-Book.pdf,3,9,0,1642818.0,0.0,0.0,,test
+SL2022LR013,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2023/2023.01.30-SL-Audit-Briefing-Book.pdf,10,16,0,4863569.0,0.0,0.0,,test
+SL2022LR030,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2023/2023.04.20-SL-Audit-Briefing-Book.pdf,3,9,0,710563.0,0.0,0.0,,tune
+SL2021SP033,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2023/2023.10.30-SL-Audit-Briefing-Book-Public.pdf,3,15,1,1227386.0,39096.0,39096.0,,tune
+SL2021LR040,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2023/2023.10.30-SL-Audit-Briefing-Book-Public.pdf,16,24,1,2717796.0,1199330.0,0.0,no,test
+SL2021SP039,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2023/2023.10.30-SL-Audit-Briefing-Book-Public.pdf,25,36,2,60897229.0,7788.0,900.0,partly,tune
+SL2021LR019,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2023/2023.10.30-SL-Audit-Briefing-Book-Public.pdf,37,47,2,3325753.0,4032.0,4032.0,no,tune
+SL2021LR026,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2023/2023.10.30-SL-Audit-Briefing-Book-Public.pdf,48,57,1,12769256.0,1535098.0,0.0,yes,test
+SL2022LR025,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2023/2023.10.30-SL-Audit-Briefing-Book-Public.pdf,58,67,1,1772535.0,527.0,0.0,yes,test
+SL2021LR029,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2023/2023.10.30-SL-Audit-Briefing-Book-Public.pdf,68,94,6,11308827.0,128439.0,79177.0,partly,test
+SL2022SP038,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2023/2023.10.30-SL-Audit-Briefing-Book-Public.pdf,95,105,2,3402791.0,12164.0,0.0,no,test
+SL2022LR014,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2023/2023.10.30-SL-Audit-Briefing-Book-Public.pdf,106,115,1,4180192.0,300.0,300.0,no,test
+SL2022LR020,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024.01.29-SL-Audit-Briefing-Book_Public.pdf,3,13,2,1435784.0,20362.0,20362.0,no,test
+SL2023SP036,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024.01.29-SL-Audit-Briefing-Book_Public.pdf,14,21,0,750416.0,0.0,0.0,,tune
+SL2021LR025,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024.01.29-SL-Audit-Briefing-Book_Public.pdf,43,59,4,12648846.0,685496.0,56837.0,partly,test
+SL2022LR026,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024.01.29-SL-Audit-Briefing-Book_Public.pdf,60,68,1,1195611.0,151073.0,0.0,yes,test
+SL2023LR025,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024.01.29-SL-Audit-Briefing-Book_Public.pdf,69,75,0,5658954.0,0.0,0.0,,test
+SL2022LR012,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024.01.29-SL-Audit-Briefing-Book_Public.pdf,76,91,4,7344083.0,247136.0,152771.0,no,test
+SL2023SP040,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024.01.29-SL-Audit-Briefing-Book_Public.pdf,92,102,1,14222141.0,0.0,0.0,partly,tune
+SL2022LR021,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-04-29-SL-Audit-Reports-Briefing-Book-Public.pdf,3,31,2,1665104.0,158999.0,158999.0,no,test
+SL2022LR029,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-04-29-SL-Audit-Reports-Briefing-Book-Public.pdf,32,39,0,6918724.0,0.0,0.0,,test
+SL2023LR027,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-04-29-SL-Audit-Reports-Briefing-Book-Public.pdf,40,49,1,1637854.0,25055.0,25055.0,yes,test
+SL2023LR001,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-04-29-SL-Audit-Reports-Briefing-Book-Public.pdf,50,56,0,431165.0,0.0,0.0,,test
+SL2022LR015,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-04-29-SL-Audit-Reports-Briefing-Book-Public.pdf,57,64,0,3951493.0,0.0,0.0,,test
+SL2022LR017,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-04-29-SL-Audit-Reports-Briefing-Book-Public.pdf,65,72,0,1992992.0,0.0,0.0,,tune
+SL2022LR018,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-04-29-SL-Audit-Reports-Briefing-Book-Public.pdf,73,82,0,2898235.0,0.0,0.0,,test
+SL2022LR016,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-04-29-SL-Audit-Reports-Briefing-Book-Public.pdf,83,89,0,2352187.0,0.0,0.0,,test
+SL2023LR005,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-04-29-SL-Audit-Reports-Briefing-Book-Public.pdf,90,95,0,3839562.0,0.0,0.0,,test
+SL2023LR008,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-04-29-SL-Audit-Reports-Briefing-Book-Public.pdf,96,102,0,4076025.0,0.0,0.0,,test
+SL2022LR011,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-07-29-SL-Audit-Reports-Briefing-Book-Public.pdf,3,10,0,11176523.0,0.0,0.0,,test
+SL2022LR027,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-07-29-SL-Audit-Reports-Briefing-Book-Public.pdf,11,19,0,2730985.0,0.0,0.0,,test
+SL2022LR019,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-07-29-SL-Audit-Reports-Briefing-Book-Public.pdf,20,27,0,2500748.0,0.0,0.0,,test
+SL2022LR023,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-07-29-SL-Audit-Reports-Briefing-Book-Public.pdf,28,35,0,5302901.0,0.0,0.0,,test
+SL2023LR023,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-07-29-SL-Audit-Reports-Briefing-Book-Public.pdf,36,41,0,6656731.0,0.0,0.0,,test
+SL2024SP012,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-07-29-SL-Audit-Reports-Briefing-Book-Public.pdf,42,49,0,391182.0,0.0,0.0,,test
+SL2022SP031,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-07-29-SL-Audit-Reports-Briefing-Book-Public.pdf,50,57,0,19347318.0,0.0,0.0,,tune
+SL2022SP032,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-07-29-SL-Audit-Reports-Briefing-Book-Public.pdf,58,70,2,13596089.0,175497.0,19989.0,no,test
+SL2022SP033,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-07-29-SL-Audit-Reports-Briefing-Book-Public.pdf,71,78,0,20657942.0,0.0,0.0,,test
+SL2022SP034,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-07-29-SL-Audit-Reports-Briefing-Book-Public.pdf,79,86,0,25120480.0,0.0,0.0,,test
+SL2023LR004,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-07-29-SL-Audit-Reports-Briefing-Book-Public.pdf,87,100,3,3368293.0,10395.0,10395.0,no,test
+SL2023LR026,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,4,10,0,1303776.0,0.0,0.0,,tune
+SL2024LR004,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,11,17,0,1318892.0,0.0,0.0,,tune
+SL2023SP038,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,18,34,4,13124664.0,56765.0,5153.0,partly,test
+SL2023SP033,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,35,41,0,5758042.0,0.0,0.0,,test
+SL2022LR024,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,42,66,4,4310745.0,3731131.0,11811.0,partly,test
+SL2022LR005,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,67,83,3,320246.0,314226.0,211579.0,partly,test
+SL2023LR002,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,84,94,1,2485254.0,81759.0,0.0,no,test
+SL2023LR011,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,95,101,0,4672140.0,0.0,0.0,,test
+SL2023LR016,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,102,108,0,6411393.0,0.0,0.0,,test
+SL2023LR022,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,109,122,3,4488946.0,201606.0,1326.0,no,test
+SL2023SP037,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,123,130,1,111095.0,573.0,0.0,no,test
+SL2024LR016,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,140,145,0,4104659.0,0.0,0.0,,test
+SL2024SP010,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2024/2024-10-28-SL-Audit-Briefing-Book-Public.pdf,146,152,0,174423.0,0.0,0.0,,test
+SL2023LR007,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-01-27-SL-Audit-Briefing-Book-Public.pdf,3,12,1,524130.0,4252.0,0.0,no,test
+SL2023LR009,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-01-27-SL-Audit-Briefing-Book-Public.pdf,13,20,0,1247335.0,0.0,0.0,,test
+SL2023LR010,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-01-27-SL-Audit-Briefing-Book-Public.pdf,21,26,0,808174.0,0.0,0.0,,test
+SL2024LR008,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-01-27-SL-Audit-Briefing-Book-Public.pdf,27,32,0,20384.0,0.0,0.0,,test
+SL2024SP007,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-01-27-SL-Audit-Briefing-Book-Public.pdf,33,40,0,5032022.0,0.0,0.0,,test
+SL2022LR028,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-01-27-SL-Audit-Briefing-Book-Public.pdf,41,52,1,7091591.0,41490.0,0.0,no,test
+SL2022SP040,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-01-27-SL-Audit-Briefing-Book-Public.pdf,53,65,2,1345699.0,51453.0,51453.0,no,test
+SL2023SP034,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,3,9,0,404051.0,0.0,0.0,,tune
+SL2023SP031,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,10,16,0,556957.0,0.0,0.0,,test
+SL2023LR017,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,17,24,0,1479013.0,0.0,0.0,,test
+SL2021LR016,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,25,62,1,11554019.0,15660.0,0.0,partly,test
+SL2022LR002,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,63,74,0,425443.0,0.0,0.0,,tune
+SL2023LR003,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,75,87,0,3819732.0,0.0,0.0,,test
+SL2024LR013,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,88,101,1,737212.0,32571.0,32571.0,no,tune
+SL2023LR019,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,102,108,0,4896961.0,0.0,0.0,,test
+SL2023LR014,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,109,122,1,29796.0,0.0,0.0,no,test
+SL2021LR020,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,123,140,1,6180518.0,609369.0,0.0,partly,test
+SL2021LR021,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,141,161,2,3829342.0,1378092.0,0.0,no,test
+SL2021LR027,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,162,175,1,20609.0,20609.0,0.0,partly,test
+SL2022LR001,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,176,193,1,696529.0,68979.0,68979.0,partly,test
+SL2023LR021,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,194,207,1,1126070.0,1690.0,0.0,yes,test
+SL2024LR020,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,220,233,1,183450.0,3237.0,3237.0,no,test
+SL2023LR029,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-07-28-SL-Audit-Briefing-Book-Public.pdf,234,255,7,289234.0,53583.0,47930.0,no,test
+SL2022SP037,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,4,23,5,493527.0,18172.0,17350.0,partly,test
+SL2023LR020,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,24,35,1,480620.0,463494.0,463494.0,yes,test
+SL2023LR024,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,36,49,3,109152.0,20994.0,28752.0,partly,test
+SL2023LR028,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,50,61,1,1954382.0,10401.0,0.0,yes,test
+SL2024LR015,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,62,72,1,4273833.0,10085.0,10085.0,yes,test
+SL2024SP023,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,73,78,0,438689.0,0.0,0.0,,test
+SL2024SP029,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,79,89,1,23166995.0,4599.0,0.0,no,test
+SL2023LR014,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,90,101,1,29796.0,0.0,0.0,no,test
+SL2023LR015,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,102,114,2,2855088.0,319299.0,284825.0,partly,test
+SL2024LR019,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,115,126,1,42163.0,4288.0,4288.0,partly,test
+SL2024SP009,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,127,136,1,63593.0,1788.0,1788.0,no,test
+SL2023LR012,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,137,148,1,8739031.0,369366.0,369366.0,partly,test
+SL2021LR028,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,149,190,3,12459743.0,229503.0,64256.0,yes,test
+SL2025LR001,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2025/2025-10-27-SL-Audit-Briefing-Book-Public.pdf,191,200,1,65652.0,0.0,0.0,no,test
+SL2025LR011,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-04-27-SL-Audit-Reports-Briefing-Book-Public.pdf,3,10,0,243000.0,0.0,0.0,,test
+SL2025LR004,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-07-27-SL-Audit-Briefing-Book-Public.pdf,3,21,1,221157.0,19465.0,7153.0,partly,test
+SL2025LR010,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-07-27-SL-Audit-Briefing-Book-Public.pdf,22,34,1,301904.0,97.0,0.0,no,test
+SL2025SP017,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-07-27-SL-Audit-Briefing-Book-Public.pdf,35,46,1,1516661.0,34537.0,0.0,no,tune
+SL2024SP027,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-07-27-SL-Audit-Briefing-Book-Public.pdf,47,79,5,4884913.0,402277.0,361129.0,partly,tune
+SL2024LR017,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-07-27-SL-Audit-Briefing-Book-Public.pdf,80,94,1,9561733.0,79542.0,79542.0,yes,test
+SL2025LR020,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-10-26-SL-Audit-Briefing-Book-Public.pdf,3,12,0,9169042.0,0.0,0.0,,test
+SL2025SP026,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-10-26-SL-Audit-Briefing-Book-Public.pdf,13,19,0,110672.0,0.0,0.0,,test
+SL2025SP016,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-10-26-SL-Audit-Briefing-Book-Public.pdf,20,32,1,489893.0,46283.0,0.0,,test
+SL2025SP014,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-10-26-SL-Audit-Briefing-Book-Public.pdf,33,43,1,3009851.0,4807.0,0.0,,test
+SL2024LR028,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-10-26-SL-Audit-Briefing-Book-Public.pdf,44,91,4,4604853.0,530418.0,524523.0,yes,test
+SL2024LR001,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-10-26-SL-Audit-Briefing-Book-Public.pdf,92,118,4,193410.0,369780.0,193410.0,partly,test
+SL2025LR021,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-10-26-SL-Audit-Briefing-Book-Public.pdf,119,129,1,0.0,37430.0,0.0,no,test
+SL2025SP025,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-10-26-SL-Audit-Briefing-Book-Public.pdf,130,137,0,17183719.0,0.0,0.0,,test
+SL2025SP005,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-10-26-SL-Audit-Briefing-Book-Public.pdf,138,158,0,7617214.0,25702332.0,0.0,,test
+SL2024SP021,E-Rate,https://www.usac.org/wp-content/uploads/about/documents/leadership/materials/sl/2026/2026-10-26-SL-Audit-Briefing-Book-Public.pdf,159,177,0,239220.0,0.0,0.0,,test

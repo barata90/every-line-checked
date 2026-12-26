@@ -1,0 +1,21 @@
+[project]
+name = "every-line-checked"
+version = "1.0.0"
+description = "Audit analytics on 3.26 million real telecom invoice lines"
+requires-python = ">=3.12"
+dependencies = ["duckdb>=1.4", "pyarrow>=18", "pandas>=2.2", "numpy>=2", "lxml>=5"]
+
+[project.optional-dependencies]
+ai = ["lightgbm>=4.5", "scikit-learn>=1.5"]
+reports = ["openpyxl>=3.1", "pillow>=11"]
+dev = ["pytest>=8", "ruff>=0.8", "jsonschema>=4", "playwright>=1.49"]
+
+[tool.setuptools]
+packages = ["audit", "ai", "nusabi", "powerbi", "reports", "pages"]
+
+[tool.ruff]
+line-length = 220
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["warehouse: needs the 1.5 GB of raw files", "browser: needs Chrome", "online: reads the live site"]

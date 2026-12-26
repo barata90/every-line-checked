@@ -1,0 +1,46 @@
+[
+ {
+  "excerpt": "Based on the test work performed, our examination disclosed two detailed audit findings (Findings), as discussed in the Audit Results section.\nAUDIT RESULTS AND RECOVERY ACTION\nAudit Results | Monetary Effect | Overlapping Recovery | Recommended Recovery\nFinding #1: Lack of Documentation. The Beneficiary did not keep the bills. | $5,100 | $0 | $5,100\nFinding #2: Improper Certification. | $900 | $400 | $500\nTotal Net Monetary Effect | $6,000 | $400 | $5,600",
+  "answer": {
+   "findings": 2,
+   "proof": "our examination disclosed two detailed audit findings",
+   "columns": "Monetary Effect, Overlapping Recovery, Recommended Recovery",
+   "totals": "$6,000, $400, $5,600",
+   "monetary_effect": 6000,
+   "recovery": 5600
+  }
+ },
+ {
+  "excerpt": "Based on the test work performed, our audit did not disclose any areas of non-compliance with the FCC Rules that were in effect during the audit period.",
+  "answer": {
+   "findings": 0,
+   "proof": "our audit did not disclose any areas of non-compliance",
+   "columns": "",
+   "totals": "",
+   "monetary_effect": 0,
+   "recovery": 0
+  }
+ },
+ {
+  "excerpt": "Based on the test work performed, our audit disclosed one detailed audit finding (Finding).\nAudit Results | Monetary Effect | Recommended\n| CAF BLS | HCL | Total | Recovery\nFinding No. 1: Inaccurate Depreciation. The Beneficiary used the wrong rate. | $4,000 | ($1,500) | $2,500 | $2,400\nTotal Net Monetary Effect | $4,000 | ($1,500) | $2,500 | $2,400",
+  "answer": {
+   "findings": 1,
+   "proof": "our audit disclosed one detailed audit finding (Finding)",
+   "columns": "CAF BLS, HCL, Total Monetary Effect, Recommended Recovery",
+   "totals": "$4,000, ($1,500), $2,500, $2,400",
+   "monetary_effect": 2500,
+   "recovery": 2400
+  }
+ },
+ {
+  "excerpt": "Based on the audit work performed, the audit disclosed one detailed audit finding and one other matter.\nAudit Results | Monetary Effect and Recommended Recovery\nFinding No. 1: Inaccurate Revenues. The Beneficiary reported too little revenue. | $12,345\nTotal | $12,345",
+  "answer": {
+   "findings": 1,
+   "proof": "the audit disclosed one detailed audit finding and one other matter",
+   "columns": "Monetary Effect and Recommended Recovery",
+   "totals": "$12,345",
+   "monetary_effect": 12345,
+   "recovery": 12345
+  }
+ }
+]

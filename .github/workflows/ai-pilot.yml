@@ -1,0 +1,56 @@
+# Runs the document-reading pilot on GitHub's machines, so that anybody can repeat the test. Started by hand.
+name: ai pilot
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Which model
+        type: choice
+        options: [granite, ministral]
+        default: granite
+      use:
+        description: tune (40 reports) or test (333 reports)
+        type: choice
+        options: [test, tune]
+        default: test
+      parts:
+        description: Machines side by side, as a list
+        default: "[1,2,3,4,5,6,7,8,9,10]"
+permissions:
+  contents: read
+env:
+  GRANITE: https://huggingface.co/ibm-granite/granite-4.2-3b-GGUF/resolve/main/granite-4.2-3b-Q4_K_M.gguf
+  MINISTRAL: https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512-GGUF/resolve/main/Ministral-3-3B-Instruct-2512-Q4_K_M.gguf
+jobs:
+  engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - uses: actions/cache@v6
+        id: wheel
+        with: { path: wheel, key: llama-cpp-python-0.3.38-avx2 }
+      - if: steps.wheel.outputs.cache-hit != 'true'
+        run: CMAKE_ARGS="-DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON" pip wheel -q llama-cpp-python==0.3.38 -w wheel
+      - uses: actions/upload-artifact@v4
+        with: { name: wheel, path: wheel }
+  read:
+    needs: engine
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJson(inputs.parts) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { name: wheel, path: wheel }
+      - run: pip install -q wheel/*.whl && sudo apt-get install -y -qq --no-install-recommends poppler-utils
+      - run: curl -sfL -o model.gguf "${{ inputs.model == 'granite' && env.GRANITE || env.MINISTRAL }}"
+      - run: python -m ai.read --model model.gguf --use ${{ inputs.use }} --part ${{ matrix.part }} --of ${{ strategy.job-total }} --out read-${{ inputs.model }}-${{ inputs.use }}-${{ matrix.part }}.jsonl
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: "read-${{ inputs.model }}-${{ inputs.use }}-${{ matrix.part }}", path: "read-*.jsonl" }
