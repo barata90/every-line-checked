@@ -84,6 +84,13 @@ def review_desk(review):
     save("review", out)
 
 
+def your_file():
+    from audit import your_file as y
+
+    text = lambda name: (y.FOLDER / f"{name}.sql").read_text()  # noqa: E731
+    save("your-file", {"lines": text("00_lines"), "tests": [head(y.FOLDER / f"{n}.sql") | {"sql": text(n)} for n in y.ORDER], "days": y.DAYS, "amounts": y.AMOUNTS, "weekends": y.WEEKENDS, "planted": json.loads((SITE / "sample" / "planted.json").read_text())})
+
+
 def ai_pages():
     """What the page about the three pilots needs: the curve of the first, some answers of the second, one letter of each kind of the third."""
     from ai.draft import ACCUSING, GUESSING, ask
@@ -129,6 +136,7 @@ def main():
     codes(con)
     review_desk(review)
     ai_pages()
+    your_file()
     save("evidence", json.loads((EVIDENCE / "files.json").read_text()))
     for f in sorted(OUT.glob("*.json")):
         print(f.name, f.stat().st_size)

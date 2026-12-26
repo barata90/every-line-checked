@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check your own payment list with twelve audit tests</title>
+<meta name="description" content="Drop a CSV or Excel file. Twelve tests run inside your browser: repeated invoices, near duplicates, split purchases, one person who enters and approves, and more. Nothing is uploaded.">
+<link rel="canonical" href="https://every-line-checked.vercel.app/your-file">
+<meta property="og:title" content="Check your own payment list with twelve audit tests"><meta property="og:description" content="Drop a CSV or Excel file. Twelve tests run inside your browser: repeated invoices, near duplicates, split purchases, one person who enters and approves, and more. Nothing is uploaded."><meta property="og:image" content="https://every-line-checked.vercel.app/img/card.png"><meta property="og:url" content="https://every-line-checked.vercel.app/your-file"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css"><script type="module" src="/js/your-file.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap"><a class="brand" href="/">Every Line Checked</a><nav aria-label="Main pages"><ul><li><a href="/">Start</a></li><li><a href="/report">Dashboard</a></li><li><a href="/tests">Tests</a></li><li><a href="/review">Review desk</a></li><li><a href="/ai">AI</a></li><li><a href="/your-file" aria-current=page>Your own file</a></li><li><a href="/skills">Skills</a></li></ul></nav></div></header>
+<main id="main">
+
+<section class="pagehead"><div class="wrap"><h1>Check your own payment list</h1>
+<p class="lead">Twelve tests for any list of invoices or payments, from any system. The file is read by this page, on this computer. It is not uploaded, and nobody else can see it.</p></div></section>
+
+<section class="tight"><div class="wrap">
+<div class="intake">
+<div class="drop" id="drop"><h3>Drop a file here</h3><p>CSV or Excel (.xlsx), up to 60 MB. The first line holds the names of the columns.</p><div class="row"><label class="button main" for="file">Choose a file</label><input type="file" id="file" accept=".csv,.tsv,.txt,.xlsx,.xlsm" class="unseen"></div></div>
+<div class="paste"><label for="cells">Or paste cells from a spreadsheet</label><textarea id="cells" rows="4" placeholder="Copy the cells together with the names of the columns"></textarea><button type="button" id="use-cells">Check these cells</button></div>
+<div class="try"><h3>No file at hand?</h3><p>Take an invented list of a telecom group in six countries. 99 problems were planted in its 2,336 lines, so you can see what the tests find and what they miss.</p><button type="button" id="sample">Use the invented list</button></div>
+</div>
+<div id="state" aria-live="polite" style="margin-top:22px"></div></div></section>
+
+<div id="work" hidden>
+<section class="tight"><div class="wrap">
+<div class="head wide"><h2 id="file-name"></h2><p>Which column holds what? The page guessed it from the names. Change what is wrong, and all results change at once.</p></div>
+<div class="choose" id="fields"></div><div class="choose" id="settings"></div>
+<div class="split even" style="margin-top:40px"><div class="says" id="total" aria-live="polite"></div><div id="where"></div></div>
+</div></section>
+
+<section class="tight"><div class="wrap library">
+<div class="side"><ul id="list" class="counts"></ul></div>
+<div class="pickone"><label for="pick-test">Test</label><select id="pick-test"></select></div>
+<article class="detail" id="one"></article>
+</div></section>
+
+<section id="planted" class="tight" hidden><div class="wrap split">
+<div class="head"><h2>How good are the tests?</h2></div>
+<div><div class="says" id="planted-says"></div><div class="scroll" style="margin-top:22px"><table class="bars"><thead><tr><th scope="col">Planted problem</th><th scope="col" class="r">Planted</th><th scope="col" class="r">Found</th><th scope="col" class="r">Other lines</th></tr></thead><tbody></tbody></table></div></div>
+</div></section>
+
+<section class="tight"><div class="wrap split">
+<div class="head"><h2>Take it with you</h2></div>
+<ul class="list"><li><div><h3>The lines to look at</h3><p>Your own columns, and next to each line the tests that point at it. Hints are left out.</p></div><button type="button" id="get-lines">Download CSV</button></li>
+<li><div><h3>The SQL for this file</h3><p>All twelve tests with the names of your columns, for your own database.</p></div><button type="button" id="get-sql">Download SQL</button></li></ul>
+</div></section>
+</div>
+
+<section><div class="wrap split">
+<div class="head"><h2>How can you be sure that nothing is sent?</h2></div>
+<div><p>This page may only talk to its own address. The browser enforces that rule, and you can read it in the header of the page (Content-Security-Policy, connect-src).</p><p>You can also test it: load the page, press the button for the invented list once, switch off the network, and then choose your file. It still works.</p>
+<p>The same tests run on a server or in a scheduled job with <a href="https://github.com/barata90/every-line-checked/blob/main/audit/your_file.py">one command</a>. The files are <a href="https://github.com/barata90/every-line-checked/blob/main/sql/your-file">plain SQL</a>, so a colleague can read and change them.</p></div>
+</div></section>
+
+</main>
+<footer><div class="wrap foot">
+<div><p class="by">Built by Amrin Barata, statistician and master's student in artificial intelligence.</p><p><a href="https://github.com/barata90/every-line-checked">All code on GitHub</a></p></div>
+<nav aria-label="More pages"><ul><li><a href="/plan">Plan</a></li><li><a href="/training">Training</a></li><li><a href="/evidence">Evidence</a></li><li><a href="/nusabi">NusaBI</a></li><li><a href="/downloads">Downloads</a></li></ul></nav>
+<div class="small"><p>Data: <a href="https://opendata.usac.org/d/jpiu-tj8h">USAC Open Data</a> (public domain) and <a href="https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1">BPI Challenge 2019</a> by B. van Dongen (CC BY 4.0). This is an independent study. Nobody at the fund, the regulator or the companies has reviewed it. A question on these pages is not a finding and not an accusation.</p></div>
+</div></footer>
+</body>
+</html>
