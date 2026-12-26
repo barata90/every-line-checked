@@ -20,11 +20,6 @@
   "paid_twice": {
    "found": 59118,
    "by_status": {
-    "open": {
-     "n": 2796,
-     "money": 19773054.11,
-     "requests": 1360
-    },
     "stopped": {
      "n": 45686,
      "money": 0.0,
@@ -44,6 +39,11 @@
      "n": 520,
      "money": 3595283.7,
      "requests": 268
+    },
+    "open": {
+     "n": 2796,
+     "money": 19773054.11,
+     "requests": 1360
     }
    },
    "why": [
@@ -809,6 +809,10 @@
    "lines": 79,
    "oldest": 1948,
    "newest": 2019
+  },
+  "any_question": {
+   "lines": 10727,
+   "value": 124226473.0
   },
   "late_orders": [
    {

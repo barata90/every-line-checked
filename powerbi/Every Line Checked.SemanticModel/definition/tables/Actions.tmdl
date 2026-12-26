@@ -1,0 +1,76 @@
+table Actions
+	lineageTag: 0bdf1e7e-4d73-5f67-8bf3-18f0aac2d88e
+
+	measure 'Actions proposed' = COUNTROWS(Actions)
+		formatString: "#,0"
+		lineageTag: 041e695c-1f29-59ae-84e9-9d4378715940
+
+	measure 'To start with' = CALCULATE([Actions proposed], Actions[Priority] = "First")
+		formatString: "#,0"
+		lineageTag: 6231005a-22a4-59b9-a83a-a52e04bdd45b
+
+	column Number
+		dataType: int64
+		formatString: 0
+		lineageTag: 6ce11971-91a4-58f5-848e-ff45caac7877
+		summarizeBy: none
+		sourceColumn: Number
+
+	column Action
+		dataType: string
+		lineageTag: 5163dc54-0aa8-5aa5-b46c-f1a9e355e188
+		summarizeBy: none
+		sourceColumn: Action
+
+	column Area
+		dataType: string
+		lineageTag: af9b517c-0f18-58df-95e7-aebb90ee747e
+		summarizeBy: none
+		sourceColumn: Area
+
+	column Owner
+		dataType: string
+		lineageTag: 4b0e48a9-1bac-5001-a964-09fb1482399f
+		summarizeBy: none
+		sourceColumn: Owner
+
+	column Priority
+		dataType: string
+		lineageTag: c36867cb-70fb-55cf-a619-6dd60605c74a
+		summarizeBy: none
+		sourceColumn: Priority
+		sortByColumn: 'Priority order'
+
+	column 'Priority order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3f6884a2-600e-5718-a600-020259035716
+		summarizeBy: none
+		sourceColumn: Priority order
+
+	column Why
+		dataType: string
+		lineageTag: aa2e8c25-f6eb-56aa-b8a5-cfcda6225219
+		summarizeBy: none
+		sourceColumn: Why
+
+	column 'First step'
+		dataType: string
+		lineageTag: 9b954b1e-19bc-56de-9cec-b92fa3b5bdff
+		summarizeBy: none
+		sourceColumn: First step
+
+	column Status
+		dataType: string
+		lineageTag: 99053c5c-43d7-5ffb-a87a-20d4c9976b9a
+		summarizeBy: none
+		sourceColumn: Status
+
+	partition Actions = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "actions.parquet"]))
+				in
+				    Source

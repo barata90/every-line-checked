@@ -1,0 +1,24 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table Years
+ref table States
+ref table Tests
+ref table Lines
+ref table Found
+ref table Requests
+ref table Months
+ref table Days
+ref table Coverage
+ref table Audits
+ref table Purchases
+ref table Areas
+ref table Paths
+ref table Actions
+ref table Ranking
+ref table Pilots

@@ -1,0 +1,43 @@
+table Tests
+	lineageTag: a520a9f0-6469-5e81-b7b2-030fab6a21fc
+
+	column Test
+		dataType: string
+		lineageTag: c4ec2057-70fc-562f-b718-c1a8ca271e55
+		summarizeBy: none
+		sourceColumn: Test
+		sortByColumn: 'Test order'
+
+	column 'Test order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d1dbc2e2-dfee-5e39-960f-892484f5243b
+		summarizeBy: none
+		sourceColumn: Test order
+
+	column Area
+		dataType: string
+		lineageTag: e0bfa33e-0fb7-555c-a537-ca2e93680393
+		summarizeBy: none
+		sourceColumn: Area
+
+	column Question
+		dataType: string
+		lineageTag: e6659eca-f2c5-5fdb-a23b-31989311aae9
+		summarizeBy: none
+		sourceColumn: Question
+
+	column 'What should be true'
+		dataType: string
+		lineageTag: 4370b9d8-623a-5197-b277-2504333d0837
+		summarizeBy: none
+		sourceColumn: What should be true
+
+	partition Tests = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "tests.parquet"]))
+				in
+				    Source

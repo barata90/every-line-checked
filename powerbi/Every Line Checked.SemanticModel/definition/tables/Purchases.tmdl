@@ -1,0 +1,71 @@
+table Purchases
+	lineageTag: 40f8c334-292d-5189-b9db-9dbc1504b1f3
+
+	/// Writes the main point in words, from the numbers that are on the page.
+	measure 'The tests, in words (Purchases)' =
+			VAR items = FILTER(ADDCOLUMNS(VALUES(Tests[Test]), "@v", [Value to ask about]), [@v] <> BLANK())
+			VAR best = TOPN(1, items, [@v], DESC)
+			VAR name = CONCATENATEX(best, Tests[Test], " and ")
+			RETURN "The highest is " & name & " with " & FORMAT(MAXX(best, [@v]), """\u20ac""#,0.0,,""M""") & "."
+		lineageTag: f6c06239-0c37-5e77-8362-f7c1daa7fed1
+
+	measure 'Purchase lines to ask about' = CALCULATE(SUM(Purchases[Purchase count]), Purchases[Status] = "Question to ask")
+		formatString: "#,0"
+		lineageTag: 4b2eb892-9133-5974-8588-bcaec9e59ca9
+
+	/// The publisher multiplied all amounts by one hidden number, so only the proportions are real.
+	measure 'Value to ask about' = CALCULATE(SUM(Purchases[Purchase value]), Purchases[Status] = "Question to ask")
+		formatString: """€""#,0.0,,""M"""
+		lineageTag: 54f72826-8f30-52f1-9a6a-51d3c4e16032
+
+	measure 'Purchase lines found' = SUM(Purchases[Purchase count])
+		formatString: "#,0"
+		lineageTag: 4c420a32-8bb2-5837-8aeb-28ef68cb2471
+
+	column Test
+		dataType: string
+		lineageTag: ea664c3e-4d7b-5c5f-9353-103b1ccebcc5
+		summarizeBy: none
+		sourceColumn: Test
+
+	column Status
+		dataType: string
+		lineageTag: c13da936-7f88-5e37-9646-b9b960663955
+		summarizeBy: none
+		sourceColumn: Status
+		sortByColumn: 'Status order'
+
+	column 'Status order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a9efe878-703e-55c1-8809-72b3762d2734
+		summarizeBy: none
+		sourceColumn: Status order
+
+	column Reason
+		dataType: string
+		lineageTag: 029d591b-756a-54b7-b21d-abc09cfcdc06
+		summarizeBy: none
+		sourceColumn: Reason
+
+	column 'Purchase count'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1504cd48-1df1-529f-a16c-1be68e319bd1
+		summarizeBy: none
+		sourceColumn: Purchase count
+
+	column 'Purchase value'
+		dataType: double
+		lineageTag: fd453e7a-c081-548f-aa2a-638271e0d9fb
+		summarizeBy: none
+		sourceColumn: Purchase value
+
+	partition Purchases = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "purchases.parquet"]))
+				in
+				    Source

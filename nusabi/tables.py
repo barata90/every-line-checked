@@ -49,15 +49,15 @@ class Tables:
     # ------------------------------------------------ what the facts are measured against
 
     def years(self):
-        left = {y["year"]: y for y in self.plan["time_left"]["years"]}
         rows = []
         for y in [r[0] for r in self.con.execute("select distinct year from lines where year is not null order by 1").fetchall()]:
-            aim = pd.Timestamp(y + 6, 6, 30)
+            aim = pd.Timestamp(y + 6, 6, 30)  # the service of a funding year ends on 30 June of the next year
             days = (aim - pd.Timestamp(self.day)).days
-            band = "The five years have passed" if days < 0 else "Less than one year left" if days < 365 else "One to three years left" if days < 3 * 365 else "More than three years left"
-            rows.append((str(y), aim.date(), band, 1 if days < 0 else 2 if days < 365 else 3 if days < 3 * 365 else 4))
-        assert set(left) <= {int(r[0]) for r in rows}
-        return pd.DataFrame(rows, columns=["Funding year", "Five-year aim ends", "Time left", "Time order"])
+            band = 1 if days < 0 else 2 if days < 365 else 3 if days < 3 * 365 else 4
+            shown = str(y) if y >= 2015 else "Before 2015"
+            rows.append((str(y), shown, max(y, 2014), aim.date(), {1: "Time has passed", 2: "Less than 1 year", 3: "1 to 3 years", 4: "More than 3 years"}[band], band))
+        rows.append(("Not given", "Not given", 9999, None, "Not given", 9))
+        return pd.DataFrame(rows, columns=["Funding year", "Year", "Year order", "Five-year aim ends", "Time left", "Time order"])
 
     def states(self):
         return pd.DataFrame([(k, NAMES[k]) for k in sorted(NAMES)] + [("--", "Not given")], columns=["State", "State name"])
@@ -71,10 +71,10 @@ class Tables:
     def lines(self):
         d = self.q("""
             with twice as (select line, any_value(status) as status from t_paid_twice group by 1)
-            select l.year::varchar as 'Funding year', coalesce(l.state, '--') as State,
+            select coalesce(l.year::varchar, 'Not given') as 'Funding year', coalesce(l.state, '--') as State,
                 case when t.status in ('explained', 'returned') then 2 when t.status = 'cannot be checked' then 3 when t.status = 'open' then 4 when l.paid < l.asked then 1 else 5 end as k,
                 count(*)::bigint as 'Line count', sum(l.asked)::double as 'Asked amount', sum(l.paid)::double as 'Paid amount'
-            from lines l left join twice t using (line) where l.year is not null group by all order by 1, 2, 3""")
+            from lines l left join twice t using (line) group by all order by 1, 2, 3""")
         d.insert(2, "Outcome", d["k"].map(OUTCOMES))
         return d.rename(columns={"k": "Outcome order"})
 
@@ -87,7 +87,7 @@ class Tables:
             parts.append(f"""select '{name}' as test, status, because, {known} as known, year::varchar as year, coalesce(state, '--') as state, supplier, date_trunc('month', received)::date as month, count(*) as n,
                 sum(at_stake)::double as stake, sum({asked})::double as asked from t_{t} group by all""")
         d = self.q(f"""with f as ({" union all ".join(parts)})
-            select f.test as Test, status, because as Reason, known as 'A record explains it', year as 'Funding year', state as State, c.code as Supplier, month as 'Month received', n::bigint as 'Found count', round(stake, 2) as 'Amount paid', round(asked, 2) as 'Amount asked'
+            select f.test as Test, status, because as Reason, known as 'A record explains it', year as 'Funding year', state as State, c.code as Supplier, month as 'Month received', year(month)::varchar as 'Year received', n::bigint as 'Found count', round(stake, 2) as 'Amount paid', round(asked, 2) as 'Amount asked'
             from f left join codes c on c.kind = 'S' and c.official = f.supplier order by all""")
         d.insert(2, "Status order", d["status"].map(lambda s: STATUS[s][0]))
         d["status"] = d["status"].map(lambda s: STATUS[s][1])
@@ -127,11 +127,16 @@ class Tables:
         return a.rename(columns=names)[[*names.values(), "Answer order", "Result", "Result order"]]
 
     def purchases(self):
-        parts = [f"select '{head(SQL / 'purchases' / f'{t}.sql')['name'].replace(chr(39), chr(39) * 2)}' as Test, status, because as Reason, coalesce(nullif(area, ''), 'Not given') as 'Spend area', count(*)::bigint as 'Purchase count', sum(value)::double as 'Purchase value' from p_{t} group by all" for t in TESTS]
+        parts = [f"select '{head(SQL / 'purchases' / f'{t}.sql')['name'].replace(chr(39), chr(39) * 2)}' as Test, status, because as Reason, count(*)::bigint as 'Purchase count', sum(value)::double as 'Purchase value' from p_{t} group by all" for t in TESTS]
         d = self.q(" union all ".join(parts) + " order by all")
         d.insert(2, "Status order", d["status"].map(lambda s: STATUS[s][0]))
         d["status"] = d["status"].map(lambda s: STATUS[s][1])
         return d.rename(columns={"status": "Status"})
+
+    def areas(self):
+        """Purchase lines with at least one open question, by kind of purchase. A line that fails three tests counts once here."""
+        any_test = " union ".join(f"select id from p_{t} where status = 'open'" for t in TESTS)
+        return self.q(f"select coalesce(nullif(area, ''), 'Not given') as 'Kind of purchase', count(*)::bigint as 'Area count', sum(value)::double as 'Area value' from purchases where id in ({any_test}) group by 1 order by 3 desc")
 
     def paths(self):
         d = self.q("""
@@ -150,6 +155,12 @@ class Tables:
         d.insert(4, "Path", d["Path order"].map({1: "Usual order", 2: "Needs a question"}))
         return d
 
+    def ranking(self):
+        """Pilot 1: what a team finds when it checks 5% of the lines of each month, for five ways to choose them."""
+        r = json.loads((DATA / "ai" / "rank.json").read_text())["ways"]
+        ways = {"largest": "Largest amounts first", "rule": "Repeated lines first", "model": "The model", "model_times_amount": "Model and amount together", "chance": "By chance"}
+        return pd.DataFrame([(name, i, r[k]["money_found"], r[k]["lines_found"], r[k]["hits"]) for i, (k, name) in enumerate(ways.items(), 1)], columns=["Way to choose", "Way order", "Money share", "Lines share", "Hit share"])
+
     def actions(self):
         order = {"First": 1, "Next": 2, "Watch": 3}
         rows = [(a["id"], a["action"], a["area"], a["owner"], a["priority"], order[a["priority"]], a["why"], a["first_step"], a["status"]) for a in self.plan["actions"]]
@@ -158,7 +169,7 @@ class Tables:
 
 if __name__ == "__main__":
     t = Tables()
-    for name in ("years", "states", "tests", "lines", "found", "requests", "months", "days", "coverage", "audits", "purchases", "paths", "actions"):
+    for name in ("years", "states", "tests", "lines", "found", "requests", "months", "days", "coverage", "audits", "purchases", "areas", "paths", "ranking", "actions"):
         d = getattr(t, name)()
         print("\n", name, d.shape)
         print(d.head(12 if name in ("paths", "years") else 4).to_string()[:2600])

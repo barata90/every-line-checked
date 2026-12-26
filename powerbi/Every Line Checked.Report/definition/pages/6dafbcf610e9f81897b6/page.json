@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "6dafbcf610e9f81897b6",
+  "displayName": "Audit coverage",
+  "displayOption": "FitToWidth",
+  "height": 1546,
+  "width": 1440
+}

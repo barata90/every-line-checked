@@ -1,0 +1,96 @@
+table Requests
+	lineageTag: c0f6e520-2f9c-55f4-87fb-eee97a9a1253
+
+	/// Writes the main point in words, from the numbers that are on the page.
+	measure 'The list, in words (Exceptions)' =
+			VAR items = FILTER(ADDCOLUMNS(VALUES(Requests[Request]), "@v", [Money in question]), [@v] <> BLANK())
+			VAR best = TOPN(1, items, [@v], DESC)
+			VAR name = CONCATENATEX(best, Requests[Request], " and ")
+			VAR total = [Money in question]
+			RETURN IF(ISBLANK(total), "Nothing is left with this selection.", name & " holds " & FORMAT(DIVIDE(MAXX(best, [@v]), total), "0%") & " of the money in question. In total " & FORMAT(total, """$""#,0") & ", over " & COUNTROWS(items) & " requests.")
+		lineageTag: 94d2c3c2-d082-5026-8e5f-df563460672e
+
+	measure 'Money in question' = SUM(Requests[Question amount])
+		formatString: """$""#,0"
+		lineageTag: a5e9bdd1-bb9c-5ad9-ac20-c89b19222447
+
+	measure 'Repeated lines paid' = SUM(Requests[Repeated lines])
+		formatString: "#,0"
+		lineageTag: 197c9a66-871c-53ef-a6e2-626b1d696769
+
+	column Rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 61bdd512-fa1b-559f-89be-36708a070d14
+		summarizeBy: none
+		sourceColumn: Rank
+
+	column Request
+		dataType: string
+		lineageTag: 210c96f2-182f-5b0a-b83d-eeee90b0b7b8
+		summarizeBy: none
+		sourceColumn: Request
+
+	column 'Supplier code'
+		dataType: string
+		lineageTag: 92872506-ca0b-5cef-9de1-d34424ffb6fc
+		summarizeBy: none
+		sourceColumn: Supplier code
+
+	column State
+		dataType: string
+		lineageTag: 78b0bbac-e758-5c46-9f9f-67b8daa2516b
+		summarizeBy: none
+		sourceColumn: State
+
+	column 'Funding year'
+		dataType: string
+		lineageTag: 61ed097e-0bcd-506b-bf3c-0a74099abaf2
+		summarizeBy: none
+		sourceColumn: Funding year
+
+	column Service
+		dataType: string
+		lineageTag: 6a30eabc-76bc-5645-b474-d1ce3756ea38
+		summarizeBy: none
+		sourceColumn: Service
+
+	column 'Who sent the invoice'
+		dataType: string
+		lineageTag: 3d94c317-afbe-58c2-86b3-310d5230da41
+		summarizeBy: none
+		sourceColumn: Who sent the invoice
+
+	column 'Repeated lines'
+		dataType: int64
+		formatString: 0
+		lineageTag: d7dda137-44d0-5ecb-952e-a1873293f41c
+		summarizeBy: none
+		sourceColumn: Repeated lines
+
+	column 'Question amount'
+		dataType: double
+		lineageTag: e15e7009-b8ca-53a4-91ea-e5e3d64b3061
+		summarizeBy: none
+		sourceColumn: Question amount
+
+	column 'Last invoice'
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: 2e93f03d-2309-5c27-9831-09e6478a6972
+		summarizeBy: none
+		sourceColumn: Last invoice
+
+	column 'Step reached'
+		dataType: string
+		lineageTag: e91b5abf-7b05-5e19-a2da-72f03058b915
+		summarizeBy: none
+		sourceColumn: Step reached
+
+	partition Requests = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "requests.parquet"]))
+				in
+				    Source

@@ -1,0 +1,162 @@
+table Found
+	lineageTag: 7f290f74-f947-5231-a4bb-adf850e720dd
+
+	/// Writes the main point in words, from the numbers that are on the page.
+	measure 'The states, in words (Risk patterns)' =
+			VAR items = FILTER(ADDCOLUMNS(VALUES(States[State name]), "@v", [Money to ask about]), [@v] <> BLANK())
+			VAR best = TOPN(1, items, [@v], DESC)
+			VAR name = CONCATENATEX(best, States[State name], " and ")
+			VAR total = [Money to ask about]
+			RETURN IF(ISBLANK(total), "Nothing is left with this selection.", name & " holds " & FORMAT(DIVIDE(MAXX(best, [@v]), total), "0%") & " of the money to ask about. In total " & FORMAT(total, """$""#,0.0,,""M""") & ", over " & COUNTROWS(items) & " states.")
+		lineageTag: d34e1fa3-d716-509b-8db4-5066dd23c27b
+
+	/// Writes the main point in words, from the numbers that are on the page.
+	measure 'The suppliers, in words (Risk patterns)' =
+			VAR items = FILTER(ADDCOLUMNS(VALUES(Found[Supplier]), "@v", [Money to ask about]), [@v] <> BLANK())
+			VAR best = TOPN(1, items, [@v], DESC)
+			VAR name = CONCATENATEX(best, Found[Supplier], " and ")
+			VAR total = [Money to ask about]
+			RETURN IF(ISBLANK(total), "Nothing is left with this selection.", name & " holds " & FORMAT(DIVIDE(MAXX(best, [@v]), total), "0%") & " of the money to ask about. In total " & FORMAT(total, """$""#,0.0,,""M""") & ", over " & COUNTROWS(items) & " suppliers.")
+		lineageTag: d1d60afe-89e7-58d0-81da-4fb558fdc060
+
+	/// Writes the main point in words, from the numbers that are on the page.
+	measure 'The years, in words (Risk patterns)' =
+			VAR items = FILTER(ADDCOLUMNS(VALUES(Years[Year]), "@v", [Money to ask about]), [@v] <> BLANK())
+			VAR best = TOPN(1, items, [@v], DESC)
+			VAR name = CONCATENATEX(best, Years[Year], " and ")
+			VAR total = [Money to ask about]
+			RETURN IF(ISBLANK(total), "Nothing is left with this selection.", name & " holds " & FORMAT(DIVIDE(MAXX(best, [@v]), total), "0%") & " of the money to ask about. In total " & FORMAT(total, """$""#,0.0,,""M""") & ", over " & COUNTROWS(items) & " years.")
+		lineageTag: 523bd688-1f91-54c8-a2ea-992f204d85e5
+
+	/// Writes the main point in words, from the numbers that are on the page.
+	measure 'The control, in words (Is the control working?)' =
+			VAR items = FILTER(ADDCOLUMNS(VALUES(Found[Year received]), "@v", [Share stopped, repeats that no record explains]), [@v] <> BLANK())
+			VAR best = TOPN(1, items, [@v], DESC)
+			VAR name = CONCATENATEX(best, Found[Year received], " and ")
+			VAR worst = TOPN(1, items, [@v], ASC)
+			RETURN "It runs from " & FORMAT(MINX(items, [@v]), "0%") & " (" & CONCATENATEX(worst, Found[Year received], " and ") & ") to " & FORMAT(MAXX(items, [@v]), "0%") & " (" & name & ")."
+		lineageTag: f06272b6-aa75-54c3-b252-5a162cfb2f15
+
+	/// Lines that a test points at, whatever happened to them later.
+	measure 'Lines found' = SUM(Found[Found count])
+		formatString: "#,0"
+		lineageTag: 2e6dcc54-ca20-57b1-bbbf-b384a6cbb1a0
+
+	measure 'Lines stopped' = CALCULATE([Lines found], Found[Status] = "Stopped by the reviewer")
+		formatString: "#,0"
+		lineageTag: 6abbb49a-f444-513f-a4ca-b74746d489f7
+
+	/// Paid, and no record explains it. A question, not a finding.
+	measure 'Lines to ask about' = IF(HASONEVALUE(Tests[Test]), CALCULATE([Lines found], Found[Status] = "Question to ask"))
+		formatString: "#,0"
+		lineageTag: 79c756e9-ccc2-5fdc-b613-19fdfd6da9dc
+
+	/// Two tests can point at the same line, so this shows one test at a time.
+	measure 'Money to ask about' = IF(HASONEVALUE(Tests[Test]), CALCULATE(SUM(Found[Amount paid]), Found[Status] = "Question to ask"))
+		formatString: """$""#,0.0,,""M"""
+		lineageTag: 03b1c2f1-a194-51e8-8903-32cb76481b6f
+
+	measure 'Money paid on them' = SUM(Found[Amount paid])
+		formatString: """$""#,0"
+		lineageTag: 0a4a3988-7d8d-5baa-8fe7-ca6696ca1712
+
+	/// Looks worse than it is, because it also counts repeats that a record explains.
+	measure 'Share stopped, all repeats' = DIVIDE([Lines stopped], [Lines found])
+		formatString: "0%"
+		lineageTag: 94f0eec5-a04c-51c3-9b31-f409604c2df6
+
+	/// The fair measure of the control: how many of the unexplained repeats did the reviewer stop?
+	measure 'Share stopped, repeats that no record explains' = DIVIDE(CALCULATE([Lines stopped], Found[A record explains it] = "No"), CALCULATE([Lines found], Found[A record explains it] = "No"))
+		formatString: "0%"
+		lineageTag: a936c81e-71e0-5115-b37d-06d6d01404db
+
+	column Test
+		dataType: string
+		lineageTag: 4550b7d6-8555-5774-b998-82f2800631b2
+		summarizeBy: none
+		sourceColumn: Test
+
+	column Status
+		dataType: string
+		lineageTag: 2a54830a-142b-5752-9647-2c9b177a9c57
+		summarizeBy: none
+		sourceColumn: Status
+		sortByColumn: 'Status order'
+
+	column 'Status order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5327ff08-deb0-59c5-915a-87258f85e152
+		summarizeBy: none
+		sourceColumn: Status order
+
+	column Reason
+		dataType: string
+		lineageTag: 228504db-85cb-518e-807b-8bd237d39a4d
+		summarizeBy: none
+		sourceColumn: Reason
+
+	column 'A record explains it'
+		dataType: string
+		lineageTag: f7611599-187d-500d-be99-1d3f98a48488
+		summarizeBy: none
+		sourceColumn: A record explains it
+
+	column 'Funding year'
+		dataType: string
+		lineageTag: eee58eb4-4c39-571d-982f-1574a5c6e41e
+		summarizeBy: none
+		sourceColumn: Funding year
+
+	column State
+		dataType: string
+		lineageTag: 61bae716-838d-532d-bfed-f5926da05fa2
+		summarizeBy: none
+		sourceColumn: State
+
+	column Supplier
+		dataType: string
+		lineageTag: 4e63df43-63f0-5f39-bbf1-965e10bb7d43
+		summarizeBy: none
+		sourceColumn: Supplier
+
+	column 'Month received'
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: a1421943-4b11-59f3-bb2e-8daee6184cfb
+		summarizeBy: none
+		sourceColumn: Month received
+
+	column 'Year received'
+		dataType: string
+		lineageTag: f3a63776-6713-5deb-aa1f-4895575c2d76
+		summarizeBy: none
+		sourceColumn: Year received
+
+	column 'Found count'
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e2d221d-86bf-5a80-9bc6-c18e868b7270
+		summarizeBy: none
+		sourceColumn: Found count
+
+	column 'Amount paid'
+		dataType: double
+		lineageTag: 7342826c-34e4-534a-88e7-23e183645781
+		summarizeBy: none
+		sourceColumn: Amount paid
+
+	column 'Amount asked'
+		dataType: double
+		lineageTag: 4f01c33e-f127-5b1b-acb8-257cb9e0bc65
+		summarizeBy: none
+		sourceColumn: Amount asked
+
+	partition Found = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "found.parquet"]))
+				in
+				    Source

@@ -1,0 +1,59 @@
+table Days
+	lineageTag: 1827adf4-cc0c-5ed1-835f-e7d6213150e5
+	dataCategory: Time
+
+	/// Repeats that no record explains, by the day the invoice arrived.
+	measure 'Repeats paid that day' = SUM(Days[Repeats that day])
+		formatString: "#,0"
+		lineageTag: d9f59be8-e96e-57d7-99a5-d7863deae44f
+
+	measure 'Paid on those repeats' = SUM(Days[Repeat money that day])
+		formatString: """$""#,0"
+		lineageTag: 03f921d3-bf9c-52c2-83f2-fba5a139840b
+
+	measure 'Lines received' = SUM(Days[Lines that day])
+		formatString: "#,0"
+		lineageTag: 8d27b47b-ca9b-565e-9524-cf5766c9ccea
+
+	column Day
+		dataType: dateTime
+		isKey
+		formatString: d mmm yyyy
+		lineageTag: 296f4eab-8efa-578a-bccb-b25215a4b49b
+		summarizeBy: none
+		sourceColumn: Day
+
+	column 'Lines that day'
+		dataType: int64
+		formatString: 0
+		lineageTag: 549c7bcf-4e46-5109-bac5-072564f056e3
+		summarizeBy: none
+		sourceColumn: Lines that day
+
+	column 'Refused that day'
+		dataType: int64
+		formatString: 0
+		lineageTag: e24f4584-1e58-59a2-b27a-fc8320df3dec
+		summarizeBy: none
+		sourceColumn: Refused that day
+
+	column 'Repeats that day'
+		dataType: int64
+		formatString: 0
+		lineageTag: e47ed9fd-38b0-5c83-84cc-c936354e5507
+		summarizeBy: none
+		sourceColumn: Repeats that day
+
+	column 'Repeat money that day'
+		dataType: double
+		lineageTag: ef9ab46c-261c-5fa4-97ef-f7b75b7cb068
+		summarizeBy: none
+		sourceColumn: Repeat money that day
+
+	partition Days = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "days.parquet"]))
+				in
+				    Source

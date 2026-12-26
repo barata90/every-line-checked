@@ -1,0 +1,75 @@
+table Lines
+	lineageTag: 8f8cfe41-b28b-55df-be70-d0a64a46e9e4
+
+	/// Every invoice line in the file. No sample.
+	measure 'Lines checked' = SUM(Lines[Line count])
+		formatString: "#,0"
+		lineageTag: db96a25e-6160-557f-a629-85362fbf1bba
+
+	/// What the fund paid after its own review.
+	measure 'Money paid' = SUM(Lines[Paid amount])
+		formatString: """$""#,0.0,,""M"""
+		lineageTag: 18e45925-67c5-5e44-9601-9bb696dfa350
+
+	measure 'Money asked for' = SUM(Lines[Asked amount])
+		formatString: """$""#,0.0,,""M"""
+		lineageTag: 3e2af76c-9aad-5818-8c0e-07dadb9f18e6
+
+	/// The work of the official reviewer.
+	measure 'Share of lines refused or reduced' = DIVIDE(CALCULATE([Lines checked], Lines[Outcome] = "Refused or reduced by the reviewer"), [Lines checked])
+		formatString: "0.0%"
+		lineageTag: 6b3f1273-f191-5fd7-b167-01218a8497c8
+
+	column 'Funding year'
+		dataType: string
+		lineageTag: e6a9e69c-d43e-5eb0-8cb7-966a553fe461
+		summarizeBy: none
+		sourceColumn: Funding year
+
+	column State
+		dataType: string
+		lineageTag: b695e4ca-4f7c-5807-9688-21a4357d733d
+		summarizeBy: none
+		sourceColumn: State
+
+	column Outcome
+		dataType: string
+		lineageTag: 387c069a-801f-5571-b5ec-1a49ccd39108
+		summarizeBy: none
+		sourceColumn: Outcome
+		sortByColumn: 'Outcome order'
+
+	column 'Outcome order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 57609422-f82a-5034-ae58-542be7524ad5
+		summarizeBy: none
+		sourceColumn: Outcome order
+
+	column 'Line count'
+		dataType: int64
+		formatString: 0
+		lineageTag: 4cdec30a-9ff8-5b3e-86a7-7551c0364b32
+		summarizeBy: none
+		sourceColumn: Line count
+
+	column 'Asked amount'
+		dataType: double
+		lineageTag: a6bf85ab-ff47-5e08-ab7b-338d82adaff1
+		summarizeBy: none
+		sourceColumn: Asked amount
+
+	column 'Paid amount'
+		dataType: double
+		lineageTag: e7cc7cee-1527-5099-a4d1-5797b0bd2dcc
+		summarizeBy: none
+		sourceColumn: Paid amount
+
+	partition Lines = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "lines.parquet"]))
+				in
+				    Source

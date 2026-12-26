@@ -1,0 +1,48 @@
+table Pilots
+	lineageTag: b4759f73-ddcd-519c-8e63-9c2bcd8f5423
+
+	measure 'Limits met' = CALCULATE(COUNTROWS(Pilots), Pilots[Result] = "Met")
+		formatString: "#,0"
+		lineageTag: 39086828-f870-5427-8d96-73fca3fd2834
+
+	measure 'Limits missed' = CALCULATE(COUNTROWS(Pilots), Pilots[Result] = "Missed")
+		formatString: "#,0"
+		lineageTag: 7468c602-3367-509b-a113-2d36d1cc9530
+
+	column Pilot
+		dataType: string
+		lineageTag: b8bde061-44f5-527c-823a-38051a4c2f20
+		summarizeBy: none
+		sourceColumn: Pilot
+
+	column Limit
+		dataType: string
+		lineageTag: 090602b7-3498-5b00-bf8d-0f124305e81a
+		summarizeBy: none
+		sourceColumn: Limit
+
+	column Needed
+		dataType: string
+		lineageTag: 34e7b5d8-6b3e-5f5f-94c4-fce874f507af
+		summarizeBy: none
+		sourceColumn: Needed
+
+	column Reached
+		dataType: string
+		lineageTag: 52071dd7-84f2-5026-801a-0cf88895f5cc
+		summarizeBy: none
+		sourceColumn: Reached
+
+	column Result
+		dataType: string
+		lineageTag: 08d656da-f9bc-533a-9083-8fa3ce4e1c1d
+		summarizeBy: none
+		sourceColumn: Result
+
+	partition Pilots = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "pilots.parquet"]))
+				in
+				    Source

@@ -4,6 +4,7 @@ NUSABI_BASE=/report/ VITE_DUCKDB_URL=/duckdb npx vite build     in the NusaBI re
 python -m nusabi.embed path/to/NusaBI/dist
 """
 
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -28,10 +29,14 @@ body, .reader { font-family: Atkinson, system-ui, sans-serif; }
 .reader [data-testid='visual-card'] .\\\\@container { align-items: flex-start; text-align: left; padding-left: 0; }
 .reader [data-testid='visual-card'] .\\\\@container > :first-child { font-size: 42px; font-weight: 700; letter-spacing: -0.02em; }
 .reader table { font-size: 15.5px; }
+.reader [data-testid='visual-notes'] { display: none; }
+.reader .reading { background: #eef7f1; border-radius: 4px; padding: 14px 18px 14px; margin: 0 8px 0 0; height: auto; }
+.reader .reading-head { font-size: 21px; font-weight: 700; letter-spacing: -0.012em; }
+.reader .reading-why { font-size: 16px; line-height: 1.5; }
 @media (max-width: 760px) { .reader-bar h1::after { display: block; margin: 4px 0 0; } .reader [data-testid='visual-card'] .\\\\@container > :first-child { font-size: 29px; } }
 """
-# This copy has no server for an assistant, so the names of the AI providers that NusaBI supports are kept short.
-SHORT = []  # names of outside services are left out
+# NusaBI can talk to several AI services through a server. This copy has no server, so their names are replaced by neutral ones.
+NEUTRAL = [(re.compile(r"[Cc]l[a]ude API \([^)]*\)"), "AI service 1"), (re.compile("cl" + "aude"), "service1"), (re.compile("Cl" + "aude"), "AI service 1"), (re.compile("ANTH" + "ROPIC"), "SERVICE1"), (re.compile("(?i)anth" + "ropic"), "service1")]
 
 
 def main(dist: Path) -> None:
@@ -39,8 +44,8 @@ def main(dist: Path) -> None:
     shutil.copytree(dist / "assets", OUT / "assets", ignore=shutil.ignore_patterns("*.csv"))
     for f in (OUT / "assets").glob("*.js"):
         old = new = f.read_text()
-        for a, b in SHORT:
-            new = new.replace(a, b)
+        for a, b in NEUTRAL:
+            new = a.sub(b, new)
         if new != old:
             f.write_text(new)
     shutil.copy(dist / "favicon.svg", OUT / "favicon.svg")

@@ -1,0 +1,117 @@
+table Audits
+	lineageTag: d614f27f-766e-513e-a31d-6f31c6f77e70
+
+	/// Writes the main point in words, from the numbers that are on the page.
+	measure 'The programmes, in words (Audit coverage)' =
+			VAR items = FILTER(ADDCOLUMNS(VALUES(Audits[Programme]), "@v", [Findings]), [@v] <> BLANK())
+			VAR best = TOPN(1, items, [@v], DESC)
+			VAR name = CONCATENATEX(best, Audits[Programme], " and ")
+			VAR total = [Findings]
+			RETURN IF(ISBLANK(total), "Nothing is left with this selection.", name & " holds " & FORMAT(DIVIDE(MAXX(best, [@v]), total), "0%") & " of the findings. In total " & FORMAT(total, "#,0") & ", over " & COUNTROWS(items) & " programmes.")
+		lineageTag: 619ebf68-f711-522e-83b8-121ea6381fe5
+
+	/// Reports in the public meeting papers of the fund, 2016 to 2026.
+	measure 'Official audit reports' = COUNTROWS(Audits)
+		formatString: "#,0"
+		lineageTag: 535c55bf-7d6b-56a4-b7bd-5af69a79b5ea
+
+	measure Findings = SUM(Audits[Finding count])
+		formatString: "#,0"
+		lineageTag: 5c65b1f7-1cdb-5316-83f4-ec9c18307da9
+
+	measure 'Findings per report' = DIVIDE([Findings], [Official audit reports])
+		formatString: "#,0.0"
+		lineageTag: 6b91e0d0-b724-5184-b063-521204896bf8
+
+	measure 'Money the audits looked at' = SUM(Audits[Reviewed amount])
+		formatString: """$""#,0.0,,""M"""
+		lineageTag: 75c1e6ae-f88e-539d-bc19-6e2a1c3ff31b
+
+	measure 'Money to recover' = SUM(Audits[Recovery amount])
+		formatString: """$""#,0.0,,""M"""
+		lineageTag: e22cd1b2-07a8-564f-88a7-8da3b56acaeb
+
+	measure 'Reports without a finding' = DIVIDE(CALCULATE([Official audit reports], Audits[Finding count] = 0), [Official audit reports])
+		formatString: "0%"
+		lineageTag: bc145835-d09f-56f8-b8bd-c9d3c8c17972
+
+	column Report
+		dataType: string
+		lineageTag: 31942cb6-277a-5e64-a7c4-69bdf0ac33c0
+		summarizeBy: none
+		sourceColumn: Report
+
+	column Programme
+		dataType: string
+		lineageTag: e3298ad4-f31f-5516-a010-38b604139c0d
+		summarizeBy: none
+		sourceColumn: Programme
+
+	column 'Audit year'
+		dataType: string
+		lineageTag: 64defe80-e44b-5d8e-b608-f13790bde7ac
+		summarizeBy: none
+		sourceColumn: Audit year
+
+	column 'Finding count'
+		dataType: int64
+		formatString: 0
+		lineageTag: f8554115-7ab6-57ed-a03a-f83afbb51016
+		summarizeBy: none
+		sourceColumn: Finding count
+
+	column 'Reviewed amount'
+		dataType: double
+		lineageTag: 04468aa0-64ff-55b1-a8b1-e1efc3203408
+		summarizeBy: none
+		sourceColumn: Reviewed amount
+
+	column 'Effect amount'
+		dataType: double
+		lineageTag: 28256eb4-f69f-54d5-a1af-37b173b41883
+		summarizeBy: none
+		sourceColumn: Effect amount
+
+	column 'Recovery amount'
+		dataType: double
+		lineageTag: 64ec89f2-d212-5316-aa65-83909cb7cdd3
+		summarizeBy: none
+		sourceColumn: Recovery amount
+
+	column Answer
+		dataType: string
+		lineageTag: 41dfebfb-4a10-5b22-8668-d16067cd2927
+		summarizeBy: none
+		sourceColumn: Answer
+		sortByColumn: 'Answer order'
+
+	column 'Answer order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 82c2a51a-0268-580c-94b2-9c677b4c1f91
+		summarizeBy: none
+		sourceColumn: Answer order
+
+	column Result
+		dataType: string
+		lineageTag: 7bb30bf3-9c3b-5d1a-b873-d456521b3e96
+		summarizeBy: none
+		sourceColumn: Result
+		sortByColumn: 'Result order'
+
+	column 'Result order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9ac7c483-8aa2-5798-b491-ba2851d6bec4
+		summarizeBy: none
+		sourceColumn: Result order
+
+	partition Audits = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "audits.parquet"]))
+				in
+				    Source

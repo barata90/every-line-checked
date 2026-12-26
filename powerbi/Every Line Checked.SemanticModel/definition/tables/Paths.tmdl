@@ -1,0 +1,76 @@
+table Paths
+	lineageTag: 89687938-01bb-5a8e-b038-20314f300789
+
+	measure 'Purchase lines' = SUM(Paths[Path count])
+		formatString: "#,0"
+		lineageTag: d80dbc19-1c1f-53b6-8545-bd4c1c255288
+
+	measure Value = SUM(Paths[Path value])
+		formatString: """€""#,0.0,,""M"""
+		lineageTag: c2dace2f-00dc-57be-942f-eaf0059e9577
+
+	column From
+		dataType: string
+		lineageTag: d4b84c7a-4f08-52c2-9144-19eb9b5646ab
+		summarizeBy: none
+		sourceColumn: From
+		sortByColumn: 'From order'
+
+	column 'From order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 8c4d69fa-2f53-59b4-b782-f71ef8977f57
+		summarizeBy: none
+		sourceColumn: From order
+
+	column To
+		dataType: string
+		lineageTag: d5689941-b8fe-5183-89fa-01652dc2a67f
+		summarizeBy: none
+		sourceColumn: To
+		sortByColumn: 'To order'
+
+	column 'To order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: cea91f19-db83-59ed-a040-d2f262079efa
+		summarizeBy: none
+		sourceColumn: To order
+
+	column Path
+		dataType: string
+		lineageTag: f1a54a72-a644-5f3d-b07c-df274cbd1af2
+		summarizeBy: none
+		sourceColumn: Path
+		sortByColumn: 'Path order'
+
+	column 'Path order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 79552699-28ff-5ae1-b702-65b1abbe1954
+		summarizeBy: none
+		sourceColumn: Path order
+
+	column 'Path count'
+		dataType: int64
+		formatString: 0
+		lineageTag: 091a521c-982f-5475-8354-4f82d712fee8
+		summarizeBy: none
+		sourceColumn: Path count
+
+	column 'Path value'
+		dataType: double
+		lineageTag: e15a799b-00e8-5fc0-a025-d93eb91b9681
+		summarizeBy: none
+		sourceColumn: Path value
+
+	partition Paths = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "paths.parquet"]))
+				in
+				    Source

@@ -56,6 +56,8 @@ def purchases(con):
     blocks = one(con, f"select count(*) filter (account = '{rel[0]}'), count(*), count(distinct account) from steps where step = 'Remove Payment Block' and is_user")
     out["one_person"] = {"account": rel[0], "lines": rel[1], "value": rel[2], "minutes": wait, "blocks": blocks[0], "all_blocks": blocks[1], "people": blocks[2]}
     out["impossible_dates"] = dict(zip(("lines", "oldest", "newest"), one(con, "select count(*), min(year(billed)), max(year(billed)) from p_impossible_date"), strict=True))
+    any_test = " union ".join(f"select id from p_{t} where status = 'open'" for t in TESTS)
+    out["any_question"] = dict(zip(("lines", "value"), one(con, f"select count(*), sum(value) from purchases where id in ({any_test})"), strict=True))
     out["late_orders"] = rows(con, "select case when days <= 7 then '2 to 7 days' when days <= 30 then '8 to 30 days' when days <= 90 then '31 to 90 days' else 'more than 90 days' end as late, count(*) as n, sum(value) as value, min(days) as k from p_order_after_invoice group by 1 order by 4")
     return out
 

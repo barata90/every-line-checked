@@ -1,0 +1,22 @@
+table States
+	lineageTag: 936e21d1-4b08-59de-a74d-69b3897a60ea
+
+	column State
+		dataType: string
+		lineageTag: 35f76c06-bb4a-5ec3-9d3f-87f24faba8d9
+		summarizeBy: none
+		sourceColumn: State
+
+	column 'State name'
+		dataType: string
+		lineageTag: 4dcaa92a-f834-540f-9bf5-769196058ed5
+		summarizeBy: none
+		sourceColumn: State name
+
+	partition States = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "states.parquet"]))
+				in
+				    Source

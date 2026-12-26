@@ -1,0 +1,9 @@
+{
+  "report": "data/audit.nusabi.json",
+  "title": "Every Line Checked",
+  "lang": "en",
+  "home": {
+    "label": "Back to the site",
+    "href": "/"
+  }
+}

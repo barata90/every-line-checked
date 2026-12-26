@@ -1,0 +1,237 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "80e5fa6acb4ada4ef722",
+  "position": {
+    "x": 12,
+    "y": 688,
+    "z": 7000,
+    "width": 1404,
+    "height": 294,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Audits"
+                    }
+                  },
+                  "Property": "Programme"
+                }
+              },
+              "queryRef": "Audits.Programme",
+              "nativeQueryRef": "Programme",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Audits"
+                    }
+                  },
+                  "Property": "Official audit reports"
+                }
+              },
+              "queryRef": "Audits.Official audit reports",
+              "nativeQueryRef": "Official audit reports"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Audits"
+                    }
+                  },
+                  "Property": "Money the audits looked at"
+                }
+              },
+              "queryRef": "Audits.Money the audits looked at",
+              "nativeQueryRef": "Money the audits looked at"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Audits"
+                    }
+                  },
+                  "Property": "Findings"
+                }
+              },
+              "queryRef": "Audits.Findings",
+              "nativeQueryRef": "Findings"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Audits"
+                    }
+                  },
+                  "Property": "Findings per report"
+                }
+              },
+              "queryRef": "Audits.Findings per report",
+              "nativeQueryRef": "Findings per report"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Audits"
+                    }
+                  },
+                  "Property": "Reports without a finding"
+                }
+              },
+              "queryRef": "Audits.Reports without a finding",
+              "nativeQueryRef": "Reports without a finding"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Audits"
+                    }
+                  },
+                  "Property": "Money to recover"
+                }
+              },
+              "queryRef": "Audits.Money to recover",
+              "nativeQueryRef": "Money to recover"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'The five programmes'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0D3324'"
+                    }
+                  }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'The five programmes'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,3 @@
+/// Where the Parquet files are. For a private copy, point this at your own folder.
+expression DataFolder = "https://every-line-checked.vercel.app/bi/" meta [IsParameterQuery = true, IsParameterQueryRequired = true, Type = "Text"]
+	lineageTag: 409d1db1-9e5e-5d50-bb6e-97aacd8f7df9

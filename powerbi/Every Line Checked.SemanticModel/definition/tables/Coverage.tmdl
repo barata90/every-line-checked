@@ -1,0 +1,41 @@
+table Coverage
+	lineageTag: 57a935e9-55af-537d-aa81-ca8dfe955df5
+
+	/// Share of lines that carry every field the test needs.
+	measure 'Lines that can be checked' = DIVIDE(SUM(Coverage[Lines with all fields]), SUM(Coverage[Lines of the year]))
+		formatString: "0%"
+		lineageTag: daadf144-2a10-5c8f-a657-7e2e5d7ad402
+
+	column Test
+		dataType: string
+		lineageTag: 0b469264-a242-55a5-b6d4-729d2a2a6746
+		summarizeBy: none
+		sourceColumn: Test
+
+	column 'Funding year'
+		dataType: string
+		lineageTag: fa77f61f-59a9-5c30-ba8a-dc98b14ab55c
+		summarizeBy: none
+		sourceColumn: Funding year
+
+	column 'Lines of the year'
+		dataType: int64
+		formatString: 0
+		lineageTag: 0b018eae-4205-559a-a3c2-5f96609541b0
+		summarizeBy: none
+		sourceColumn: Lines of the year
+
+	column 'Lines with all fields'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3dc79e5a-eab2-528e-a9f3-7e79ef9e45ce
+		summarizeBy: none
+		sourceColumn: Lines with all fields
+
+	partition Coverage = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "coverage.parquet"]))
+				in
+				    Source

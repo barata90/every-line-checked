@@ -1,0 +1,53 @@
+table Years
+	lineageTag: 060bfe33-ea0e-5053-a360-b84819412964
+
+	column 'Funding year'
+		dataType: string
+		lineageTag: 876cee89-2f7d-5588-885e-e69bb7d4e7ae
+		summarizeBy: none
+		sourceColumn: Funding year
+
+	column Year
+		dataType: string
+		lineageTag: d09f4e43-6bc6-5dce-a65f-01824d91fb28
+		summarizeBy: none
+		sourceColumn: Year
+		sortByColumn: 'Year order'
+
+	column 'Year order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2f6b64a7-7d6b-5567-8e45-ec9807509e1d
+		summarizeBy: none
+		sourceColumn: Year order
+
+	column 'Five-year aim ends'
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: ef4dd423-ffc3-571a-a460-0d6f60d7e2e3
+		summarizeBy: none
+		sourceColumn: Five-year aim ends
+
+	column 'Time left'
+		dataType: string
+		lineageTag: e6aa6bea-55d5-5264-a13f-ecf0bb13fc93
+		summarizeBy: none
+		sourceColumn: Time left
+		sortByColumn: 'Time order'
+
+	column 'Time order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: cfe99ca0-fa54-5a6e-aa44-4badd4e507e8
+		summarizeBy: none
+		sourceColumn: Time order
+
+	partition Years = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "years.parquet"]))
+				in
+				    Source

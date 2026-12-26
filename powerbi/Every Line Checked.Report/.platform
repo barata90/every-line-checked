@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Every Line Checked",
+    "description": "Every invoice line of a telecom fund, checked."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ce769774-9780-5397-a852-a5eb13d85b17"
+  }
+}

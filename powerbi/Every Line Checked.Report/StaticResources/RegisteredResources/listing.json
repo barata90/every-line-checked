@@ -1,0 +1,36 @@
+{
+  "name": "Listing",
+  "dataColors": [
+    "#086B47",
+    "#4A8FD0",
+    "#BF8210",
+    "#DE2A78",
+    "#A9D3B9",
+    "#6D5BB0",
+    "#7B8A1F",
+    "#5C6B64"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#0D3324",
+  "tableAccent": "#086B47",
+  "good": "#086B47",
+  "neutral": "#5F766B",
+  "bad": "#DE2A78",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "color": "#0D3324",
+      "fontSize": 12
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#0D3324",
+      "fontSize": 10
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0D3324",
+      "fontSize": 26
+    }
+  }
+}

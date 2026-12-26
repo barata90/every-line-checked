@@ -1,0 +1,48 @@
+table Areas
+	lineageTag: 25d80929-0332-5c41-b3f5-52c1666ea6ec
+
+	/// Writes the main point in words, from the numbers that are on the page.
+	measure 'The kinds of purchase, in words (Purchases)' =
+			VAR items = FILTER(ADDCOLUMNS(VALUES(Areas[Kind of purchase]), "@v", [Value with a question]), [@v] <> BLANK())
+			VAR best = TOPN(1, items, [@v], DESC)
+			VAR name = CONCATENATEX(best, Areas[Kind of purchase], " and ")
+			VAR total = [Value with a question]
+			RETURN IF(ISBLANK(total), "Nothing is left with this selection.", name & " holds " & FORMAT(DIVIDE(MAXX(best, [@v]), total), "0%") & " of the value with a question. In total " & FORMAT(total, """\u20ac""#,0.0,,""M""") & ", over " & COUNTROWS(items) & " kinds.")
+		lineageTag: 0c3525b5-3acc-5595-8c92-795591755e5f
+
+	/// A line that fails three tests counts once.
+	measure 'Lines with a question' = SUM(Areas[Area count])
+		formatString: "#,0"
+		lineageTag: 90d779a8-5bac-5501-960b-2ef776510af1
+
+	/// A line that fails three tests counts once.
+	measure 'Value with a question' = SUM(Areas[Area value])
+		formatString: """€""#,0.0,,""M"""
+		lineageTag: f1de2fc2-6201-5cac-9910-5ebc15630efb
+
+	column 'Kind of purchase'
+		dataType: string
+		lineageTag: f017c586-387f-5b6e-8287-7a7477b76170
+		summarizeBy: none
+		sourceColumn: Kind of purchase
+
+	column 'Area count'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5fe0fd6f-ee5f-54d2-b9e3-cec47a530e6c
+		summarizeBy: none
+		sourceColumn: Area count
+
+	column 'Area value'
+		dataType: double
+		lineageTag: ebcd52c8-5e7a-540f-b4cc-1c72e89d5dc1
+		summarizeBy: none
+		sourceColumn: Area value
+
+	partition Areas = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "areas.parquet"]))
+				in
+				    Source

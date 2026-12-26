@@ -1,0 +1,53 @@
+table Ranking
+	lineageTag: f13a9a9a-c1eb-53f0-aa66-f0991760383a
+
+	/// Checking the first 5% of each month.
+	measure 'Share of the refused money' = SUM(Ranking[Money share])
+		formatString: "0%"
+		lineageTag: cc564900-5ebe-5dd4-9fef-0853563bdada
+
+	/// Checking the first 5% of each month.
+	measure 'Share of the refused lines' = SUM(Ranking[Lines share])
+		formatString: "0%"
+		lineageTag: c70e1f64-405c-5768-8b4b-9562d5d45ab2
+
+	column 'Way to choose'
+		dataType: string
+		lineageTag: 9d018b84-831b-5ce3-9756-b3bba37b0b1f
+		summarizeBy: none
+		sourceColumn: Way to choose
+		sortByColumn: 'Way order'
+
+	column 'Way order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 83c7c944-e0a7-558c-b88a-097ae55370af
+		summarizeBy: none
+		sourceColumn: Way order
+
+	column 'Money share'
+		dataType: double
+		lineageTag: b5715bf7-0421-543e-a309-5eb4394af906
+		summarizeBy: none
+		sourceColumn: Money share
+
+	column 'Lines share'
+		dataType: double
+		lineageTag: 4b2bd32d-9890-59a8-976c-944c7e30636c
+		summarizeBy: none
+		sourceColumn: Lines share
+
+	column 'Hit share'
+		dataType: double
+		lineageTag: 56ea65e2-f3cb-5367-a9bb-60cd208623ff
+		summarizeBy: none
+		sourceColumn: Hit share
+
+	partition Ranking = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(Web.Contents(DataFolder, [RelativePath = "ranking.parquet"]))
+				in
+				    Source
