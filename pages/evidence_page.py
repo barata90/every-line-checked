@@ -135,7 +135,7 @@ def main():
 <div><div class="says"><p class="main-point">About {each:.0f} lines a month would have reached a person.</p><p>{weak_text} So the run is small enough for one person, and it finds a weak month while it can still be repaired.</p></div>
 <div style="margin-top:22px">{table(("Month", "Lines received", "Unexplained repeats stopped by the reviewer", "New questions", "Amount", "Reasons to call"), replay, right=(1, 2, 3, 4, 5))}</div></div></div></section>
 
-<section><div class="wrap split">
+<section id="kept"><div class="wrap split">
 <div class="head"><h2>What is kept, where, and who can see it</h2></div>
 <div>{table(("What", "Where", "How long", "Who"), [(f"<b>{a}</b>", b, x, d) for a, b, x, d in keep], cls="folds named")}
 <p class="note" style="margin-top:16px">These are the rules for public data. Internal data needs more: a protected server, access by name, a log of every access, and a date on which it is deleted.</p></div></div></section>

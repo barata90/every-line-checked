@@ -22,14 +22,14 @@ def groups(r, ai):
             ("Extract, transform and reconcile data before testing", f"{n(i['lines'])} invoice lines, equal to the count and the sum of the publisher, to the cent. A second system was compared with the first.", [A("/evidence", "Evidence"), code("audit/control.py", "the check")]),
             ("Reproducible work in SQL and Python", "Seven commands repeat everything. The same SQL files run on a server and in your browser, with the same result.", [A("/tests", "Run a test"), code("audit", "Python")]),
             ("Test everything instead of a sample", f"All {n(i['lines'])} lines, drawn on one sheet. A sample of 25 almost always misses the {n(twice['by_status']['open']['n'])} open ones.", [A("/", "Start page")]),
-            ("Trends and unusual patterns", "Two pictures of the same control: the first one blames the wrong years, the second one is fair.", [A("/#trend", "The trend"), A("/report#control", "dashboard")]),
+            ("Trends, unusual patterns and weak controls", "Two pictures of the same control: the first one blames the wrong years, the second one is fair. Twelve more tests look for unusual amounts, days and numbers in any list.", [A("/#trend", "The trend"), A("/report#control", "dashboard"), A("/your-file", "any list")]),
             ("Check exceptions and false alarms, never call them findings", f"Five tested explanations removed {n(twice['paid_again']['n'] - twice['by_status']['open']['n'])} needless questions. A sixth was tried and thrown out.", [A("/#rules", "Switch the rules off"), A("/review", "Review desk")]),
             ("Dashboards for the people in charge", "Risk patterns, audit coverage, exceptions and action status, each with a text that rewrites itself.", [A("/report", "Dashboard"), A("/files/briefing.pptx", "slides for the board")]),
             ("Continuous auditing with approved tests, limits and a schedule", "A monthly job with five approved tests and written alarm limits. It stops if a file is not complete, and it reports to a person.", [A("/evidence#monthly", "Monthly run")]),
             ("Lineage, versions and evidence for an independent review", "Every number leads back to one file, every file has a fingerprint, and you can check it in the browser.", [A("/evidence", "Check a file"), A("/files/working-papers.xlsx", "working papers")]),
             ("Put a value on the exposure, with written assumptions", f"The same lines under three assumptions: {usd(low)}, {usd(mid)} or {usd(high)}.", [A("/#levels", "Three assumptions"), code("sql/30_exposure.sql", "SQL")]),
             ("Escalate limits of the data and large exceptions", f"One supplier with {usd(pair['money'])} goes to the head of audit on the same day. Six limits of the data have a named owner.", [A("/evidence", "Who hears about it")]),
-            ("Keep evidence under access control", "Names are replaced by codes, and rules say what is kept, where, how long and for whom.", [code("audit/codes.py", "Codes"), A("/evidence", "retention")]),
+            ("Keep evidence under access control", "Names are replaced by codes. Rules say what is kept, where, how long and for whom. The page for your own file may only talk to its own address, so nothing can leave it.", [code("audit/codes.py", "Codes"), A("/evidence#kept", "what is kept"), A("/your-file", "the proof")]),
         ]),
         ("Develop AI and keep it under control", [
             ("Try AI for planning, documents and reports", f"Three pilots: choose what to check first, read {ai['read']['summary']['reports']} audit reports, and draft {ai['draft']['drafts']} letters.", [A("/ai", "AI pilots")]),
@@ -39,6 +39,7 @@ def groups(r, ai):
         ]),
         ("Support every audit", [
             ("Data and dashboards for all parts of the business", "Invoices of a public fund, purchases of a large company, and any payment list that you bring.", [A("/report#purchases", "Purchases"), A("/your-file", "Your own file")]),
+            ("Analysis and reports for audit teams", "The report, the slides, the working papers and fifty letters are written from one file of results, so they always agree.", [A("/downloads", "All documents")]),
             ("Investigations and reviews across companies", "The invented list of a group in six countries shows where the odd lines sit. Evidence keeps its line number and its source.", [A("/your-file", "Six countries")]),
             ("Audits of data and AI controls", "Rights that do not fit together, accounts that act day and night, and AI tools without an owner.", [A("/tests#one_account_orders_and_receives", "Shared account"), A("/plan", "ideas")]),
             ("Help teams in other companies of the group", "Twelve tests that read CSV or Excel in any language, with day or month first, and with a Friday and Saturday weekend.", [A("/your-file", "Try it")]),
@@ -47,6 +48,8 @@ def groups(r, ai):
             ("Train and coach auditors", "Six lessons with decisions and a first SQL test, and a plan for one session.", [A("/training", "Training")]),
             ("Keep tests, guidance and examples ready for reuse", "One file for each test, a list of eight questions to print, and an example with 99 planted problems.", [code("sql/your-file", "Tests"), A("/training#eight", "eight questions")]),
             ("Explain it to people who do not work with data", "Every page begins with one sentence. The technical part opens on a click.", [A("/files/audit-report.pdf", "Report"), A("/files/briefing.pptx", "slides")]),
+            ("Documentation that others can follow", "Each test begins with its question, its rule and its limits in plain words. A fresh computer repeats all results, digit by digit.", [code("README.md", "Guide"), code("sql/invoices/too_late.sql", "a test")]),
+            ("Follow new tools and judge them for audit work", "Two new language models were compared on the same 40 reports before one was chosen. Three visuals were built where no good one existed.", [A("/ai", "The comparison"), A("/nusabi", "the visuals")]),
             ("Work with IT, owners of data and security", "Each action has an owner and a first step, and each limit of the data has somebody who must hear about it.", [A("/report#actions", "Twelve actions")]),
         ]),
         ("Tools", [
@@ -55,7 +58,7 @@ def groups(r, ai):
             ("Power BI", "A project with the same tables, DAX formulas and pages as the live dashboard.", [code("powerbi", "The project")]),
             ("My own version of Power BI", "NusaBI, built by me. Three new visuals were made for this project.", [A("/nusabi", "NusaBI")]),
             ("Machine learning and generative AI", "Gradient boosting on 2.5 million decisions, and two small language models compared on the same reports.", [code("ai/rank.py", "Ranking"), code("ai/draft.py", "drafting")]),
-            ("Large files", f"{p['steps'] / 1e6:.1f} million steps of a real purchasing system and {i['lines'] / 1e6:.1f} million invoice lines, in minutes on one computer.", [code("audit/purchases.py", "Purchases")]),
+            ("Large files and company systems", f"{p['steps'] / 1e6:.1f} million steps from the purchasing system of a large company and {i['lines'] / 1e6:.1f} million telecom invoice lines, in minutes on one computer.", [code("audit/purchases.py", "Purchases")]),
             ("Excel and PowerPoint", "Working papers with formulas that add up again, and six slides with notes.", [A("/files/working-papers.xlsx", "Workbook"), A("/files/briefing.pptx", "slides")]),
         ]),
     ]  # fmt: skip
